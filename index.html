@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CQUIZ</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:       #080c10;
+    --surface:  #0d1520;
+    --card:     #111d2e;
+    --border:   #1a3a5c;
+    --accent:   #00e5ff;
+    --accent2:  #39ff14;
+    --accent3:  #ff4757;
+    --gold:     #ffd700;
+    --muted:    #4a6fa5;
+    --text:     #c8dff5;
+    --white:    #e8f4ff;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Rajdhani', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* SCANLINE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 3px,
+      rgba(0,0,0,0.08) 3px,
+      rgba(0,0,0,0.08) 4px
+    );
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* GRID BACKGROUND */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ─── LAYOUT ─── */
+  .app { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: 0 16px 60px; }
+
+  /* ─── HEADER ─── */
+  header {
+    text-align: center;
+    padding: 32px 0 20px;
+    position: relative;
+  }
+  .logo {
+    font-family: 'Orbitron', monospace;
+    font-size: clamp(2.4rem, 7vw, 4rem);
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    text-shadow: 0 0 30px rgba(0,229,255,0.5), 0 0 80px rgba(0,229,255,0.2);
+    line-height: 1;
+  }
+  .logo span { color: var(--white); }
+  .tagline {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+
+  /* ─── STATS BAR ─── */
+  .stats-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+    opacity: 0.5;
+  }
+  .stat-card.streak-card::before { background: var(--gold); }
+  .stat-card.level-card::before { background: var(--accent2); }
+  .stat-icon { font-size: 1.4rem; margin-bottom: 2px; }
+  .stat-label {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .stat-val {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1;
+    margin-top: 2px;
+  }
+  .stat-card.streak-card .stat-val { color: var(--gold); }
+  .stat-card.level-card .stat-val { color: var(--accent2); }
+
+  /* XP BAR */
+  .xp-wrap { margin: 0 0 20px; }
+  .xp-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .xp-bar-bg {
+    height: 6px;
+    background: var(--surface);
+    border-radius: 99px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .xp-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    border-radius: 99px;
+    transition: width 0.6s cubic-bezier(.4,0,.2,1);
+    box-shadow: 0 0 8px rgba(0,229,255,0.6);
+  }
+
+  /* ─── UNIT SELECTOR ─── */
+  .unit-selector {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+  .unit-btn {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 10px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    outline: none;
+  }
+  .unit-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: 0 0 12px rgba(0,229,255,0.2);
+  }
+  .unit-btn.active {
+    background: rgba(0,229,255,0.08);
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: 0 0 16px rgba(0,229,255,0.25);
+  }
+
+  /* ─── GAME AREA ─── */
+  #game-area {
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* IDLE STATE */
+  .idle-msg {
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 0.5s ease;
+  }
+  .idle-msg .big-icon { font-size: 3.5rem; margin-bottom: 16px; }
+  .idle-msg h2 {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.2rem;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .idle-msg p { color: var(--muted); font-size: 1rem; }
+
+  /* QUESTION CARD */
+  .q-card {
+    width: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    animation: slideIn 0.35s cubic-bezier(.4,0,.2,1);
+    position: relative;
+    overflow: hidden;
+  }
+  .q-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+  .q-card.boss-card {
+    border-color: var(--accent3);
+    box-shadow: 0 0 30px rgba(255,71,87,0.2);
+  }
+  .q-card.boss-card::before {
+    background: linear-gradient(90deg, var(--accent3), var(--gold));
+    animation: pulseBorder 1.5s ease-in-out infinite;
+  }
+
+  /* BOSS BANNER */
+  .boss-banner {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .boss-banner .boss-title {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: var(--accent3);
+    letter-spacing: 0.1em;
+    text-shadow: 0 0 20px rgba(255,71,87,0.6);
+    animation: glitch 2s infinite;
+  }
+  .boss-banner .boss-sub {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--muted);
+    letter-spacing: 0.25em;
+    margin-top: 4px;
+  }
+
+  /* QUESTION HEADER */
+  .q-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .q-type-badge {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+  }
+  .badge-mcq { background: rgba(0,229,255,0.1); color: var(--accent); border: 1px solid rgba(0,229,255,0.3); }
+  .badge-fill { background: rgba(57,255,20,0.1); color: var(--accent2); border: 1px solid rgba(57,255,20,0.3); }
+  .badge-output { background: rgba(255,215,0,0.1); color: var(--gold); border: 1px solid rgba(255,215,0,0.3); }
+
+  .q-progress {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--muted);
+    margin-left: auto;
+  }
+
+  /* QUESTION TEXT */
+  .q-text {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+    color: var(--white);
+    line-height: 1.7;
+    margin-bottom: 24px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* MCQ OPTIONS */
+  .options-grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+  .option-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+    outline: none;
+    position: relative;
+    overflow: hidden;
+  }
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: rgba(0,229,255,0.05);
+    transform: translateX(3px);
+  }
+  .option-btn:disabled { cursor: not-allowed; }
+  .opt-key {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: var(--border);
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s;
+  }
+  .opt-text {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text);
+    line-height: 1.4;
+  }
+
+  /* OPTION STATES */
+  .option-btn.correct {
+    border-color: var(--accent2) !important;
+    background: rgba(57,255,20,0.08) !important;
+  }
+  .option-btn.correct .opt-key {
+    background: var(--accent2);
+    color: #000;
+  }
+  .option-btn.correct .opt-text { color: var(--accent2); }
+
+  .option-btn.wrong {
+    border-color: var(--accent3) !important;
+    background: rgba(255,71,87,0.08) !important;
+  }
+  .option-btn.wrong .opt-key {
+    background: var(--accent3);
+    color: #fff;
+  }
+  .option-btn.wrong .opt-text { color: var(--accent3); }
+
+  /* FILL / OUTPUT */
+  .fill-area { width: 100%; }
+  .fill-label {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .fill-input {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 1rem;
+    color: var(--white);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    margin-bottom: 14px;
+  }
+  .fill-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(0,229,255,0.1);
+  }
+  .fill-input.input-correct {
+    border-color: var(--accent2) !important;
+    box-shadow: 0 0 0 3px rgba(57,255,20,0.1) !important;
+    color: var(--accent2);
+  }
+  .fill-input.input-wrong {
+    border-color: var(--accent3) !important;
+    box-shadow: 0 0 0 3px rgba(255,71,87,0.1) !important;
+    color: var(--accent3);
+  }
+
+  /* FEEDBACK BOX */
+  .feedback-box {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    animation: fadeIn 0.3s ease;
+    display: none;
+  }
+  .feedback-box.show { display: block; }
+  .feedback-box.fb-correct {
+    background: rgba(57,255,20,0.08);
+    border: 1px solid rgba(57,255,20,0.3);
+    color: var(--accent2);
+  }
+  .feedback-box.fb-wrong {
+    background: rgba(255,71,87,0.08);
+    border: 1px solid rgba(255,71,87,0.3);
+    color: var(--accent3);
+  }
+
+  /* SUBMIT / NEXT BUTTONS */
+  .btn-row { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+  .cta-btn {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    outline: none;
+    text-transform: uppercase;
+  }
+  .btn-submit {
+    background: rgba(0,229,255,0.1);
+    border: 1px solid rgba(0,229,255,0.4);
+    color: var(--accent);
+  }
+  .btn-submit:hover { background: rgba(0,229,255,0.2); box-shadow: 0 0 16px rgba(0,229,255,0.2); }
+  .btn-next {
+    background: var(--accent);
+    color: #000;
+  }
+  .btn-next:hover { filter: brightness(1.1); box-shadow: 0 0 20px rgba(0,229,255,0.4); }
+  .btn-next.boss-next {
+    background: var(--accent3);
+    box-shadow: 0 0 20px rgba(255,71,87,0.3);
+  }
+
+  /* DONE SCREEN */
+  .done-screen {
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 0.5s ease;
+  }
+  .done-screen .big-icon { font-size: 3rem; margin-bottom: 12px; }
+  .done-screen h2 {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: var(--gold);
+    text-shadow: 0 0 20px rgba(255,215,0,0.4);
+    margin-bottom: 8px;
+  }
+  .done-screen p { color: var(--muted); font-size: 1rem; }
+  .done-screen .results {
+    margin: 20px auto;
+    max-width: 300px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .result-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .result-item .r-label {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .result-item .r-val {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-top: 2px;
+  }
+
+  /* LEVEL UP OVERLAY */
+  .levelup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.7);
+    animation: fadeIn 0.3s ease;
+  }
+  .levelup-box {
+    background: var(--card);
+    border: 2px solid var(--gold);
+    border-radius: 20px;
+    padding: 40px 50px;
+    text-align: center;
+    box-shadow: 0 0 60px rgba(255,215,0,0.3);
+    animation: popIn 0.4s cubic-bezier(.4,0,.2,1);
+  }
+  .levelup-box .lu-icon { font-size: 3.5rem; margin-bottom: 10px; }
+  .levelup-box h2 {
+    font-family: 'Orbitron', monospace;
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--gold);
+    text-shadow: 0 0 30px rgba(255,215,0,0.5);
+    margin-bottom: 6px;
+  }
+  .levelup-box p {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .levelup-box .new-level {
+    font-family: 'Orbitron', monospace;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1;
+    margin: 10px 0;
+  }
+
+  /* STREAK MILESTONE */
+  .boss-warning {
+    background: rgba(255,71,87,0.06);
+    border: 1px solid rgba(255,71,87,0.3);
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 16px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--accent3);
+    text-align: center;
+    animation: pulse 1s ease-in-out 3;
+  }
+
+  /* TOAST */
+  .toast-wrap {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 8000;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    pointer-events: none;
+  }
+  .toast {
+    background: var(--card);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    animation: toastIn 0.3s ease, toastOut 0.3s ease 1.8s forwards;
+  }
+  .toast.t-correct { border: 1px solid rgba(57,255,20,0.4); color: var(--accent2); }
+  .toast.t-wrong   { border: 1px solid rgba(255,71,87,0.4); color: var(--accent3); }
+  .toast.t-info    { border: 1px solid rgba(0,229,255,0.4); color: var(--accent); }
+
+  /* ─── KEYFRAMES ─── */
+  @keyframes fadeIn  { from { opacity:0 } to { opacity:1 } }
+  @keyframes slideIn {
+    from { opacity:0; transform: translateY(18px) }
+    to   { opacity:1; transform: translateY(0) }
+  }
+  @keyframes popIn {
+    from { transform: scale(0.8); opacity:0 }
+    to   { transform: scale(1);   opacity:1 }
+  }
+  @keyframes toastIn {
+    from { opacity:0; transform: translateY(10px) }
+    to   { opacity:1; transform: translateY(0) }
+  }
+  @keyframes toastOut {
+    from { opacity:1 } to { opacity:0; transform: translateY(10px) }
+  }
+  @keyframes pulse {
+    0%,100% { opacity:1 } 50% { opacity:0.5 }
+  }
+  @keyframes glitch {
+    0%,95%,100% { text-shadow: 0 0 20px rgba(255,71,87,0.6) }
+    96% { text-shadow: 3px 0 0 rgba(0,255,0,0.5), -3px 0 0 rgba(255,0,0,0.5), 0 0 20px rgba(255,71,87,0.6) }
+    98% { text-shadow: -3px 0 0 rgba(0,255,0,0.5), 3px 0 0 rgba(255,0,0,0.5), 0 0 20px rgba(255,71,87,0.6) }
+  }
+  @keyframes pulseBorder {
+    0%,100% { opacity:1 } 50% { opacity:0.4 }
+  }
+  @keyframes shake {
+    0%,100% { transform: translateX(0) }
+    20%     { transform: translateX(-6px) }
+    40%     { transform: translateX(6px) }
+    60%     { transform: translateX(-4px) }
+    80%     { transform: translateX(4px) }
+  }
+  .shake { animation: shake 0.4s ease !important; }
+
+  /* RESPONSIVE */
+  @media (max-width: 540px) {
+    .stats-bar { grid-template-columns: repeat(3,1fr); gap: 6px; }
+    .stat-val { font-size: 1.1rem; }
+    .stat-label { font-size: 0.55rem; }
+    .q-card { padding: 18px; }
+    .unit-btn { padding: 8px 12px; font-size: 0.7rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo"><span>C</span>QUIZ</div>
+    <div class="tagline">// master the C language · one question at a time //</div>
+  </header>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat-card streak-card">
+      <div class="stat-icon">🔥</div>
+      <div class="stat-label">Streak</div>
+      <div class="stat-val" id="stat-streak">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">⚡</div>
+      <div class="stat-label">XP</div>
+      <div class="stat-val" id="stat-xp">0</div>
+    </div>
+    <div class="stat-card level-card">
+      <div class="stat-icon">🎮</div>
+      <div class="stat-label">Level</div>
+      <div class="stat-val" id="stat-level">1</div>
+    </div>
+  </div>
+
+  <!-- XP BAR -->
+  <div class="xp-wrap">
+    <div class="xp-meta">
+      <span id="xp-cur">0 XP</span>
+      <span id="xp-next">Next level: 50 XP</span>
+    </div>
+    <div class="xp-bar-bg"><div class="xp-bar-fill" id="xp-fill" style="width:0%"></div></div>
+  </div>
+
+  <!-- UNIT SELECTOR -->
+  <div class="unit-selector">
+    <button class="unit-btn" onclick="loadUnit(1)">UNIT 1</button>
+    <button class="unit-btn" onclick="loadUnit(2)">UNIT 2</button>
+    <button class="unit-btn" onclick="loadUnit(3)">UNIT 3</button>
+    <button class="unit-btn" onclick="loadUnit(4)">UNIT 4</button>
+    <button class="unit-btn" onclick="loadUnit(5)">UNIT 5</button>
+  </div>
+
+  <!-- GAME AREA -->
+  <div id="game-area">
+    <div class="idle-msg">
+      <div class="big-icon">💾</div>
+      <h2>SELECT A UNIT TO BEGIN</h2>
+      <p>Choose a unit above and start your C programming quest.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- TOAST CONTAINER -->
+<div class="toast-wrap" id="toast-wrap"></div>
+
+<script>
+/* ─── STATE ─── */
+let questions    = [];
+let usedIndices  = [];
+let streak       = parseInt(localStorage.getItem('cquiz_streak')) || 0;
+let xp           = parseInt(localStorage.getItem('cquiz_xp'))     || 0;
+let level        = parseInt(localStorage.getItem('cquiz_level'))   || 1;
+let sessionRight = 0;
+let sessionWrong = 0;
+let activeUnit   = 0;
+let answered     = false;   // guard against double-clicks
+let isBoss       = false;
+let currentQ     = null;
+
+/* ─── SAVE ─── */
+function save() {
+  localStorage.setItem('cquiz_streak', streak);
+  localStorage.setItem('cquiz_xp',     xp);
+  localStorage.setItem('cquiz_level',  level);
+}
+
+/* ─── XP THRESHOLDS ─── */
+function xpForLevel(lvl) { return Math.floor(50 * Math.pow(lvl, 1.5)); }
+
+function gainXP(amount) {
+  xp += amount;
+  let levelled = false;
+  while (xp >= xpForLevel(level)) {
+    xp -= xpForLevel(level);
+    level++;
+    levelled = true;
+  }
+  save();
+  updateStats();
+  if (levelled) showLevelUp();
+}
+
+/* ─── RENDER STATS ─── */
+function updateStats() {
+  document.getElementById('stat-streak').textContent = streak;
+  document.getElementById('stat-xp').textContent     = xp;
+  document.getElementById('stat-level').textContent  = level;
+  const needed = xpForLevel(level);
+  document.getElementById('xp-cur').textContent  = xp + ' XP';
+  document.getElementById('xp-next').textContent = 'Next level: ' + needed + ' XP';
+  document.getElementById('xp-fill').style.width = Math.min(100, Math.round(xp / needed * 100)) + '%';
+}
+
+/* ─── UNIT LOAD ─── */
+function loadUnit(n) {
+  document.querySelectorAll('.unit-btn').forEach((b,i) => b.classList.toggle('active', i+1 === n));
+  activeUnit = n;
+  fetch('unit' + n + '.txt')
+    .then(r => {
+      if (!r.ok) throw new Error('File not found');
+      return r.text();
+    })
+    .then(data => {
+      parseQuestions(data);
+      if (questions.length === 0) {
+        showGameArea(`<div class="idle-msg"><div class="big-icon">⚠️</div><h2>NO QUESTIONS FOUND</h2><p>Check the format of unit${n}.txt</p></div>`);
+        return;
+      }
+      usedIndices  = [];
+      sessionRight = 0;
+      sessionWrong = 0;
+      nextQuestion();
+    })
+    .catch(() => {
+      showGameArea(`<div class="idle-msg"><div class="big-icon">📂</div><h2>FILE NOT FOUND</h2><p>Make sure unit${n}.txt is in the same folder as this HTML file.</p></div>`);
+    });
+}
+
+/* ─── PARSE ─── */
+function parseQuestions(raw) {
+  questions = [];
+  const blocks = raw.split(/---+/);
+  console.log("Questions loaded:", questions.length);
+  blocks.forEach(block => {
+    const obj = {};
+    block.split('\n').forEach(line => {
+      const trimmed = line.trim();
+      if (!trimmed) return;
+      const col = trimmed.indexOf(':');
+      if (col === -1) return;
+      const key = trimmed.slice(0, col).trim().toUpperCase();
+      const val = trimmed.slice(col + 1).trim();
+      if (key === 'TYPE') obj.type = val.toUpperCase();
+      else if (key === 'Q')   obj.q   = val;
+      else if (key === 'A')   obj.A   = val;
+      else if (key === 'B')   obj.B   = val;
+      else if (key === 'C')   obj.C   = val;
+      else if (key === 'D')   obj.D   = val;
+      else if (key === 'ANS') obj.ans = val;
+    });
+    if (obj.q && obj.type && obj.ans) questions.push(obj);
+  });
+}
+
+/* ─── FLOW ─── */
+function nextQuestion() {
+  answered = false;
+  isBoss   = false;
+
+  // Boss every 5 correct streak (only if streak > 0)
+  if (streak > 0 && streak % 5 === 0) {
+    showBossQuestion();
+    return;
+  }
+
+  if (usedIndices.length >= questions.length) {
+    showDone();
+    return;
+  }
+
+  let idx;
+  let attempts = 0;
+  do {
+    idx = Math.floor(Math.random() * questions.length);
+    attempts++;
+    if (attempts > questions.length * 3) break;
+  } while (usedIndices.includes(idx));
+
+  usedIndices.push(idx);
+  currentQ = questions[idx];
+  renderQuestion(currentQ, false);
+}
+
+function showBossQuestion() {
+  isBoss = true;
+  // Pick a random MCQ if available, else any
+  const mcqList = questions.filter(q => q.type === 'MCQ');
+  const pool = mcqList.length > 0 ? mcqList : questions;
+  currentQ = pool[Math.floor(Math.random() * pool.length)];
+  renderQuestion(currentQ, true);
+}
+
+/* ─── RENDER QUESTION ─── */
+function renderQuestion(q, boss) {
+  const progress = `${usedIndices.length}/${questions.length}`;
+  const typeBadge = q.type === 'MCQ'
+    ? `<span class="q-type-badge badge-mcq">MCQ</span>`
+    : q.type === 'OUTPUT'
+    ? `<span class="q-type-badge badge-output">OUTPUT</span>`
+    : `<span class="q-type-badge badge-fill">FILL</span>`;
+
+  let bossBanner = '';
+  if (boss) {
+    bossBanner = `<div class="boss-banner">
+      <div class="boss-title">👾 BOSS BATTLE 👾</div>
+      <div class="boss-sub">// defeat the boss to continue your streak //</div>
+    </div>`;
+  }
+
+  let body = '';
+  if (q.type === 'MCQ') {
+    const opts = ['A','B','C','D'].filter(k => q[k]);
+    const optHtml = opts.map(k => `
+      <button class="option-btn" id="opt-${k}" data-key="${k}" onclick="submitMCQ('${k}')">
+        <span class="opt-key">${k}</span>
+        <span class="opt-text">${escHtml(q[k])}</span>
+      </button>`).join('');
+    body = `<div class="options-grid">${optHtml}</div>`;
+  } else {
+    const lbl = q.type === 'OUTPUT' ? 'What is the output?' : 'Fill in the blank:';
+    body = `<div class="fill-area">
+      <div class="fill-label">${lbl}</div>
+      <input class="fill-input" id="fill-input" placeholder="Type your answer..." autocomplete="off" />
+      <div class="btn-row">
+        <button class="cta-btn btn-submit" onclick="submitFill()">Submit</button>
+      </div>
+    </div>`;
+  }
+
+  const cardClass = boss ? 'q-card boss-card' : 'q-card';
+  const html = `
+    <div class="${cardClass}" id="q-card">
+      <div style="background: linear-gradient(90deg,var(--accent),var(--accent2)); height:3px; border-radius:2px; margin:-28px -28px 24px; ${boss ? 'background: linear-gradient(90deg,var(--accent3),var(--gold))' : ''}"></div>
+      ${bossBanner}
+      <div class="q-header">
+        ${typeBadge}
+        ${!boss ? `<span class="q-progress">${progress}</span>` : ''}
+      </div>
+      <div class="q-text">${escHtml(q.q)}</div>
+      <div id="feedback" class="feedback-box"></div>
+      ${body}
+      <div class="btn-row" id="next-row" style="display:none">
+        <button class="cta-btn btn-next ${boss ? 'boss-next' : ''}" onclick="nextQuestion()">
+          ${boss ? 'CONTINUE →' : 'NEXT →'}
+        </button>
+      </div>
+    </div>`;
+
+  showGameArea(html);
+
+  // Auto-focus fill input
+  if (q.type !== 'MCQ') {
+    const inp = document.getElementById('fill-input');
+    if (inp) {
+      inp.focus();
+      inp.addEventListener('keydown', e => { if (e.key === 'Enter') submitFill(); });
+    }
+  }
+}
+
+/* ─── MCQ SUBMIT ─── */
+function submitMCQ(chosen) {
+  if (answered) return;
+  answered = true;
+
+  const correct = currentQ.ans.toUpperCase();
+  const allBtns = document.querySelectorAll('.option-btn');
+  allBtns.forEach(btn => { btn.disabled = true; });
+
+  const chosenBtn  = document.getElementById('opt-' + chosen);
+  const correctBtn = document.getElementById('opt-' + correct);
+
+  if (chosen === correct) {
+    chosenBtn.classList.add('correct');
+    handleCorrect(isBoss ? 50 : 10);
+  } else {
+    chosenBtn.classList.add('wrong');
+    if (correctBtn) correctBtn.classList.add('correct');
+    handleWrong(`Correct answer was ${correct}) ${escHtml(currentQ[correct] || '')}`);
+  }
+
+  showNextBtn();
+}
+
+/* ─── FILL/OUTPUT SUBMIT ─── */
+function submitFill() {
+  if (answered) return;
+  const inp = document.getElementById('fill-input');
+  if (!inp) return;
+  const val = inp.value.trim();
+  if (!val) { showToast('Type an answer first!', 't-info'); return; }
+  answered = true;
+  inp.disabled = true;
+
+  const correct = (currentQ.ans || '').trim();
+  if (normalise(val) === normalise(correct)) {
+    inp.classList.add('input-correct');
+    handleCorrect(isBoss ? 50 : 10);
+  } else {
+    inp.classList.add('input-wrong');
+    inp.classList.add('shake');
+    handleWrong(`Correct answer: ${escHtml(correct)}`);
+  }
+
+  showNextBtn();
+}
+
+/* Normalise strings for comparison */
+function normalise(s) {
+  return s.toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+/* ─── RESULT HANDLERS ─── */
+function handleCorrect(xpGain) {
+  streak++;
+  sessionRight++;
+  gainXP(xpGain);
+  updateStats();
+  showFeedback('correct', isBoss
+    ? `✅ BOSS DEFEATED! +${xpGain} XP`
+    : `✅ Correct! +${xpGain} XP · Streak: ${streak} 🔥`);
+  showToast(`+${xpGain} XP`, 't-correct');
+}
+
+function handleWrong(hint) {
+  streak = 0;
+  sessionWrong++;
+  save();
+  updateStats();
+  showFeedback('wrong', `❌ Wrong. ${hint}`);
+}
+
+function showFeedback(type, msg) {
+  const fb = document.getElementById('feedback');
+  if (!fb) return;
+  fb.className = `feedback-box show fb-${type}`;
+  fb.textContent = msg;
+}
+
+function showNextBtn() {
+  const row = document.getElementById('next-row');
+  if (row) row.style.display = 'flex';
+}
+
+/* ─── DONE ─── */
+function showDone() {
+  const pct = questions.length > 0
+    ? Math.round(sessionRight / questions.length * 100)
+    : 0;
+  const html = `<div class="done-screen">
+    <div class="big-icon">🏆</div>
+    <h2>UNIT COMPLETE!</h2>
+    <p>You finished all ${questions.length} questions.</p>
+    <div class="results">
+      <div class="result-item"><div class="r-label">Correct</div><div class="r-val" style="color:var(--accent2)">${sessionRight}</div></div>
+      <div class="result-item"><div class="r-label">Wrong</div><div class="r-val" style="color:var(--accent3)">${sessionWrong}</div></div>
+      <div class="result-item"><div class="r-label">Score</div><div class="r-val" style="color:var(--gold)">${pct}%</div></div>
+      <div class="result-item"><div class="r-label">Level</div><div class="r-val">${level}</div></div>
+    </div>
+    <button class="cta-btn btn-next" style="margin-top:10px" onclick="loadUnit(${activeUnit})">RETRY UNIT ${activeUnit}</button>
+  </div>`;
+  showGameArea(html);
+}
+
+/* ─── LEVEL UP OVERLAY ─── */
+function showLevelUp() {
+  const overlay = document.createElement('div');
+  overlay.className = 'levelup-overlay';
+  overlay.innerHTML = `<div class="levelup-box">
+    <div class="lu-icon">🚀</div>
+    <h2>LEVEL UP!</h2>
+    <div class="new-level">${level}</div>
+    <p>You reached Level ${level}. Keep going!</p>
+  </div>`;
+  overlay.onclick = () => overlay.remove();
+  document.body.appendChild(overlay);
+  setTimeout(() => { if (overlay.parentNode) overlay.remove(); }, 2800);
+}
+
+/* ─── TOAST ─── */
+function showToast(msg, cls) {
+  const wrap = document.getElementById('toast-wrap');
+  const t = document.createElement('div');
+  t.className = `toast ${cls}`;
+  t.textContent = msg;
+  wrap.appendChild(t);
+  setTimeout(() => t.remove(), 2200);
+}
+
+/* ─── HELPERS ─── */
+function showGameArea(html) {
+  document.getElementById('game-area').innerHTML = html;
+}
+
+function escHtml(s) {
+  if (!s) return '';
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+/* ─── INIT ─── */
+updateStats();
+</script>
+</body>
+</html>

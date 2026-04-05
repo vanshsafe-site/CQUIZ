@@ -1,0 +1,3016 @@
+TYPE:MCQ
+Q:Which statement is used for decision making?
+A:for
+B:if
+C:while
+D:switch
+ANS:B
+---
+TYPE:MCQ
+Q:Which loop executes at least once?
+A:for
+B:while
+C:do-while
+D:none
+ANS:C
+---
+TYPE:FILL
+Q:Keyword used to exit loop is ___
+ANS:break
+---
+TYPE:MCQ
+Q:Which is used for multiple conditions?
+A:if
+B:if-else
+C:switch
+D:goto
+ANS:C
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=3){printf("%d",i);i++;}
+ANS:123
+---
+TYPE:MCQ
+Q:Continue statement does?
+A:Ends loop
+B:Skips iteration
+C:Repeats loop
+D:Stops program
+ANS:B
+---
+TYPE:FILL
+Q:Infinite loop condition is ___
+ANS:1
+---
+TYPE:MCQ
+Q:Which is entry controlled loop?
+A:do-while
+B:for
+C:goto
+D:switch
+ANS:B
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=3;i++) printf("%d",i);
+ANS:123
+---
+TYPE:MCQ
+Q:goto is considered?
+A:Structured
+B:Unstructured
+C:Loop
+D:Function
+ANS:B
+---
+TYPE:MCQ
+Q:What is the syntax of a simple if statement?
+A:if(condition) else {}
+B:if condition then {}
+C:if(condition) { statements; }
+D:if{condition}()
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is NOT a loop in C?
+A:for
+B:while
+C:repeat
+D:do-while
+ANS:C
+---
+TYPE:FILL
+Q:The ___ statement skips the rest of loop body and goes to next iteration.
+ANS:continue
+---
+TYPE:MCQ
+Q:In an if-else statement, the else block executes when condition is?
+A:True
+B:False
+C:Zero or positive
+D:Always
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=10; if(x>5) printf("Yes"); else printf("No");
+ANS:Yes
+---
+TYPE:MCQ
+Q:What is the exit condition of a do-while loop placed?
+A:Before loop body
+B:After loop body
+C:Inside loop body
+D:No condition needed
+ANS:B
+---
+TYPE:FILL
+Q:A switch statement uses ___ to mark end of each case.
+ANS:break
+---
+TYPE:MCQ
+Q:Nested if means?
+A:if inside another if
+B:if after else
+C:if with switch
+D:Multiple else
+ANS:A
+---
+TYPE:OUTPUT
+Q:int a=5,b=10; if(a>b) printf("a"); else printf("b");
+ANS:b
+---
+TYPE:MCQ
+Q:Which loop is best when number of iterations is known?
+A:while
+B:do-while
+C:for
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:What does break do inside a switch?
+A:Continues to next case
+B:Exits the switch
+C:Restarts switch
+D:Skips current case
+ANS:B
+---
+TYPE:FILL
+Q:The ___ statement transfers control to a labeled statement.
+ANS:goto
+---
+TYPE:MCQ
+Q:Ladder if-else is also called?
+A:Nested if
+B:if-else-if chain
+C:Switch chain
+D:Loop chain
+ANS:B
+---
+TYPE:OUTPUT
+Q:int i=0; do{printf("%d",i); i++;}while(i<3);
+ANS:012
+---
+TYPE:MCQ
+Q:In a for loop, which part executes only once?
+A:Condition
+B:Increment
+C:Initialization
+D:Body
+ANS:C
+---
+TYPE:MCQ
+Q:Default case in switch executes when?
+A:All cases match
+B:No case matches
+C:First case fails
+D:break is missing
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop checks the condition before executing the body.
+ANS:while
+---
+TYPE:MCQ
+Q:Which of these creates an infinite loop?
+A:for(i=0;i<10;i++)
+B:while(1)
+C:do{}while(0)
+D:for(i=0;i==0;i++)
+ANS:B
+---
+TYPE:OUTPUT
+Q:for(int i=5;i>2;i--) printf("%d",i);
+ANS:543
+---
+TYPE:MCQ
+Q:What is the correct syntax of switch?
+A:switch{case x:}
+B:switch(expression){case value: break;}
+C:switch(expression): case value;
+D:switch case(value){}
+ANS:B
+---
+TYPE:MCQ
+Q:If condition in if statement is 0, the body?
+A:Executes
+B:Does not execute
+C:Executes twice
+D:Causes error
+ANS:B
+---
+TYPE:FILL
+Q:In a for loop, the three parts are initialization, condition, and ___.
+ANS:increment/update
+---
+TYPE:OUTPUT
+Q:int x=3; switch(x){case 1:printf("one"); break; case 3:printf("three"); break; default:printf("other");}
+ANS:three
+---
+TYPE:MCQ
+Q:Which statement can replace a series of if-else-if?
+A:while
+B:for
+C:switch
+D:do-while
+ANS:C
+---
+TYPE:MCQ
+Q:Continue can be used with which statements?
+A:if only
+B:switch only
+C:Loops only
+D:switch and loops
+ANS:C
+---
+TYPE:FILL
+Q:The body of do-while loop always executes at least ___ time(s).
+ANS:one
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=5){if(i==3) break; printf("%d",i); i++;}
+ANS:12
+---
+TYPE:MCQ
+Q:What is the value of expression (5>3)?
+A:5
+B:3
+C:1
+D:0
+ANS:C
+---
+TYPE:MCQ
+Q:Which loop is exit-controlled?
+A:for
+B:while
+C:do-while
+D:goto
+ANS:C
+---
+TYPE:FILL
+Q:In if-else, only ___ block executes at a time.
+ANS:one
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=4;i++){if(i%2==0) continue; printf("%d",i);}
+ANS:13
+---
+TYPE:MCQ
+Q:What happens if break is missing in a switch case?
+A:Compilation error
+B:Fall-through to next case
+C:Program crashes
+D:Default executes
+ANS:B
+---
+TYPE:MCQ
+Q:The for loop syntax is?
+A:for(init; increment; condition)
+B:for(init; condition; increment)
+C:for(condition; init; increment)
+D:for(condition; increment; init)
+ANS:B
+---
+TYPE:FILL
+Q:___ is used to jump out of a loop prematurely.
+ANS:break
+---
+TYPE:OUTPUT
+Q:int a=0; if(a) printf("true"); else printf("false");
+ANS:false
+---
+TYPE:MCQ
+Q:How many else can an if statement have?
+A:0
+B:1
+C:Many
+D:As needed
+ANS:B
+---
+TYPE:MCQ
+Q:In nested if, inner if executes when?
+A:Outer if is false
+B:Outer if is true
+C:Both false
+D:Always
+ANS:B
+---
+TYPE:FILL
+Q:The keyword ___ is used in C for multi-way branching.
+ANS:switch
+---
+TYPE:OUTPUT
+Q:int x=2; if(x==1) printf("one"); else if(x==2) printf("two"); else printf("other");
+ANS:two
+---
+TYPE:MCQ
+Q:Which operator is used for logical AND in C?
+A:&
+B:&&
+C:and
+D:||
+ANS:B
+---
+TYPE:MCQ
+Q:goto requires a ___?
+A:Function
+B:Label
+C:Loop
+D:Condition
+ANS:B
+---
+TYPE:FILL
+Q:In a while loop, if condition is false initially, body executes ___ times.
+ANS:zero
+---
+TYPE:OUTPUT
+Q:int i=1,sum=0; while(i<=3){sum+=i; i++;} printf("%d",sum);
+ANS:6
+---
+TYPE:MCQ
+Q:What is the result of (3==3)?
+A:3
+B:0
+C:1
+D:true
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a valid label for goto?
+A:1label:
+B:label1:
+C:@label:
+D:#label:
+ANS:B
+---
+TYPE:FILL
+Q:In switch, the ___ case handles unmatched values.
+ANS:default
+---
+TYPE:OUTPUT
+Q:for(int i=0;i<3;i++) printf("Hi ");
+ANS:Hi Hi Hi 
+---
+TYPE:MCQ
+Q:Which is NOT a decision-making statement in C?
+A:if
+B:switch
+C:while
+D:if-else
+ANS:C
+---
+TYPE:MCQ
+Q:An if statement without else is called?
+A:Complete if
+B:Simple if
+C:Nested if
+D:Ladder if
+ANS:B
+---
+TYPE:FILL
+Q:The condition in a while loop is enclosed in ___.
+ANS:parentheses
+---
+TYPE:OUTPUT
+Q:int x=7; if(x%2==0) printf("even"); else printf("odd");
+ANS:odd
+---
+TYPE:MCQ
+Q:How many times does a do-while loop execute if condition is false from start?
+A:0
+B:1
+C:2
+D:Infinite
+ANS:B
+---
+TYPE:MCQ
+Q:Which is true about the for loop?
+A:Condition is checked after body
+B:Initialization runs every iteration
+C:Increment runs after each iteration
+D:It always runs at least once
+ANS:C
+---
+TYPE:FILL
+Q:___ statement is used to skip remaining statements of current loop iteration.
+ANS:continue
+---
+TYPE:OUTPUT
+Q:int i=10; while(i>7){printf("%d ",i); i--;}
+ANS:10 9 8 
+---
+TYPE:MCQ
+Q:In C, what is the value of false?
+A:false
+B:-1
+C:0
+D:NULL
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is NOT valid in a switch expression?
+A:int
+B:char
+C:float
+D:enum
+ANS:C
+---
+TYPE:FILL
+Q:The ___ part of a for loop can be omitted but semicolons must remain.
+ANS:any
+---
+TYPE:OUTPUT
+Q:int a=1,b=2,c=3; if(a<b && b<c) printf("sorted"); else printf("not sorted");
+ANS:sorted
+---
+TYPE:MCQ
+Q:What is the scope of a variable declared inside an if block?
+A:Entire program
+B:Only inside that block
+C:Only in main
+D:Entire function
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement is true about break?
+A:It exits only the innermost loop
+B:It exits all loops
+C:It skips one iteration
+D:It restarts the loop
+ANS:A
+---
+TYPE:FILL
+Q:A ___ loop is used when condition is checked after loop body.
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=3;i++) for(int j=1;j<=2;j++) printf("%d%d ",i,j);
+ANS:11 12 21 22 31 32 
+---
+TYPE:MCQ
+Q:In ladder if-else, conditions are checked?
+A:All at once
+B:Simultaneously
+C:Sequentially from top
+D:From bottom up
+ANS:C
+---
+TYPE:MCQ
+Q:What is fall-through in switch?
+A:Skipping a case
+B:Executing next case without break
+C:Jumping to default
+D:Re-running switch
+ANS:B
+---
+TYPE:FILL
+Q:The keyword ___ ends the current iteration of a loop.
+ANS:continue
+---
+TYPE:OUTPUT
+Q:int x=5; switch(x){case 5: printf("five"); case 6: printf("six"); break; default: printf("other");}
+ANS:fivesix
+---
+TYPE:MCQ
+Q:In C, any non-zero value is treated as?
+A:False
+B:Null
+C:True
+D:Error
+ANS:C
+---
+TYPE:MCQ
+Q:Which is the correct if-else syntax?
+A:if(x>0): print yes else: print no
+B:if(x>0){printf("yes");} else{printf("no");}
+C:if x>0 then printf("yes") else printf("no")
+D:if(x>0) then{} else{}
+ANS:B
+---
+TYPE:FILL
+Q:In a for loop with no condition, the loop runs ___.
+ANS:infinitely
+---
+TYPE:OUTPUT
+Q:int count=0; for(int i=1;i<=10;i++){if(i%3==0) count++;} printf("%d",count);
+ANS:3
+---
+TYPE:MCQ
+Q:What is the use of the default case in switch?
+A:Mandatory to have
+B:Handles all unmatched cases
+C:Runs first
+D:Runs if break is missing
+ANS:B
+---
+TYPE:MCQ
+Q:What happens when continue is encountered in a for loop?
+A:Loop ends
+B:Increment and condition check happen
+C:Initialization reruns
+D:Program exits
+ANS:B
+---
+TYPE:FILL
+Q:___ structured programming avoids uncontrolled jumps in code.
+ANS:goto
+---
+TYPE:OUTPUT
+Q:int i=1; for(;i<=3;) {printf("%d",i); i++;}
+ANS:123
+---
+TYPE:MCQ
+Q:Which loop is best when condition depends on user input inside loop?
+A:for
+B:do-while
+C:while
+D:goto
+ANS:B
+---
+TYPE:MCQ
+Q:A label in goto is followed by?
+A:Semicolon
+B:Colon
+C:Arrow
+D:Dot
+ANS:B
+---
+TYPE:FILL
+Q:switch expression is evaluated and matched with ___ values.
+ANS:case
+---
+TYPE:OUTPUT
+Q:int x=0; if(x==0) printf("zero"); else if(x>0) printf("positive"); else printf("negative");
+ANS:zero
+---
+TYPE:MCQ
+Q:What is the output when no case matches and there's no default in switch?
+A:Error
+B:Zero
+C:Nothing
+D:Undefined
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a valid for loop?
+A:for(i=0, i<5, i++)
+B:for(i=0; i<5; i++)
+C:for(i=0: i<5: i++)
+D:for[i=0; i<5; i++]
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop syntax ends with a semicolon after the condition.
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:int n=4; int fact=1; for(int i=1;i<=n;i++) fact*=i; printf("%d",fact);
+ANS:24
+---
+TYPE:MCQ
+Q:The body of a while loop is enclosed in?
+A:()
+B:[]
+C:{}
+D:<>
+ANS:C
+---
+TYPE:MCQ
+Q:An else clause belongs to?
+A:Nearest if
+B:First if
+C:Last if
+D:Any if
+ANS:A
+---
+TYPE:FILL
+Q:In C, the if condition must be enclosed in ___.
+ANS:parentheses
+---
+TYPE:OUTPUT
+Q:int i=5; while(i--) printf("%d ",i);
+ANS:4 3 2 1 0 
+---
+TYPE:MCQ
+Q:Which correctly represents nested if?
+A:if(a) if(b) stmt;
+B:if(a) while(b) stmt;
+C:while(a) if(b) stmt;
+D:Both A and C
+ANS:A
+---
+TYPE:MCQ
+Q:In do-while, what comes after the while(condition)?
+A:{}
+B::
+C:;
+D:nothing
+ANS:C
+---
+TYPE:FILL
+Q:The expression inside if() must evaluate to a ___ value.
+ANS:boolean/integer
+---
+TYPE:OUTPUT
+Q:for(int i=0;i<5;i++){if(i==3) break; printf("%d",i);}
+ANS:012
+---
+TYPE:MCQ
+Q:Multiple statements inside if are enclosed in?
+A:()
+B:[]
+C:{}
+D:''
+ANS:C
+---
+TYPE:MCQ
+Q:What is the purpose of the for loop's update expression?
+A:Initialize counter
+B:Check condition
+C:Modify loop variable
+D:Exit loop
+ANS:C
+---
+TYPE:FILL
+Q:When break is used in a nested loop, it exits ___ loop.
+ANS:innermost
+---
+TYPE:OUTPUT
+Q:int sum=0; for(int i=1;i<=100;i++) sum+=i; printf("%d",sum);
+ANS:5050
+---
+TYPE:MCQ
+Q:Which of the following best describes a control structure?
+A:A data type
+B:A statement that controls flow of execution
+C:A storage class
+D:A preprocessor directive
+ANS:B
+---
+TYPE:MCQ
+Q:switch can evaluate which type?
+A:float
+B:double
+C:int
+D:string
+ANS:C
+---
+TYPE:FILL
+Q:In a for loop, all three expressions are separated by ___.
+ANS:semicolons
+---
+TYPE:OUTPUT
+Q:char c='B'; switch(c){case 'A':printf("A"); break; case 'B':printf("B"); break; default:printf("other");}
+ANS:B
+---
+TYPE:MCQ
+Q:If two if-else are nested, how many conditions are checked?
+A:1
+B:2
+C:3
+D:4
+ANS:B
+---
+TYPE:MCQ
+Q:In C, what does if(0) mean?
+A:Condition is true
+B:Syntax error
+C:Condition is false
+D:Always executes
+ANS:C
+---
+TYPE:FILL
+Q:A while loop without a body change of loop variable will run ___.
+ANS:infinitely
+---
+TYPE:OUTPUT
+Q:int x=-5; if(x<0) printf("negative"); else printf("non-negative");
+ANS:negative
+---
+TYPE:MCQ
+Q:What is the output of: for(int i=1;i<=1;i++) printf("hello");?
+A:hello hello
+B:hello
+C:(nothing)
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:Can switch cases have the same value?
+A:Yes
+B:No
+C:Only with break
+D:Only in default
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop is preferred when the exact number of iterations is known.
+ANS:for
+---
+TYPE:OUTPUT
+Q:int i=2; do{printf("%d ",i); i*=2;}while(i<20);
+ANS:2 4 8 16 
+---
+TYPE:MCQ
+Q:Which of the following executes even when the loop condition is initially false?
+A:while
+B:for
+C:do-while
+D:switch
+ANS:C
+---
+TYPE:MCQ
+Q:What is the meaning of an empty for loop body with semicolon?
+A:Syntax error
+B:Infinite delay
+C:Null loop (busy wait)
+D:Compile warning
+ANS:C
+---
+TYPE:FILL
+Q:In ladder if-else, the final ___ handles all remaining conditions.
+ANS:else
+---
+TYPE:OUTPUT
+Q:int marks=75; if(marks>=90) printf("A"); else if(marks>=75) printf("B"); else printf("C");
+ANS:B
+---
+TYPE:MCQ
+Q:What does the expression (a!=b) evaluate to when a=3 and b=3?
+A:1
+B:0
+C:3
+D:True
+ANS:B
+---
+TYPE:MCQ
+Q:Can goto jump backward in code?
+A:No
+B:Only forward
+C:Yes
+D:Only in loops
+ANS:C
+---
+TYPE:FILL
+Q:A switch case value must be a ___ constant.
+ANS:integer
+---
+TYPE:OUTPUT
+Q:int a=1; if(a=2) printf("yes"); else printf("no");
+ANS:yes
+---
+TYPE:MCQ
+Q:Which is used to avoid deep nesting of if-else?
+A:for
+B:while
+C:switch
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:A for loop with empty initialization means?
+A:Syntax error
+B:Variable not used
+C:Initialization done before loop
+D:Loop never starts
+ANS:C
+---
+TYPE:FILL
+Q:The ___ statement in C is used for unconditional jump.
+ANS:goto
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=5;i++) if(i%2!=0) printf("%d ",i);
+ANS:1 3 5 
+---
+TYPE:MCQ
+Q:The else-if ladder checks conditions?
+A:All simultaneously
+B:Only the first
+C:One by one until one is true
+D:In reverse
+ANS:C
+---
+TYPE:MCQ
+Q:What is the minimum number of cases in a switch?
+A:0
+B:1
+C:2
+D:3
+ANS:A
+---
+TYPE:FILL
+Q:If there is no break in any case of switch, all cases after the matching one will ___.
+ANS:execute (fall-through)
+---
+TYPE:OUTPUT
+Q:int x=10,y=20; if(x>y) printf("%d",x); else printf("%d",y);
+ANS:20
+---
+TYPE:MCQ
+Q:Which of the following is NOT a valid use of break?
+A:Inside for loop
+B:Inside while loop
+C:Inside if (outside loop)
+D:Inside switch
+ANS:C
+---
+TYPE:MCQ
+Q:In a nested loop, continue applies to?
+A:Outer loop only
+B:Inner loop only
+C:Both loops
+D:The entire function
+ANS:B
+---
+TYPE:FILL
+Q:The condition check in a while loop happens ___ the body.
+ANS:before
+---
+TYPE:OUTPUT
+Q:int i=0; while(i<5){i++; if(i==3) continue; printf("%d ",i);}
+ANS:1 2 4 5 
+---
+TYPE:MCQ
+Q:What is the result of if(5) in C?
+A:Error
+B:Condition is true
+C:Condition is false
+D:Undefined
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement is true about switch in C?
+A:It supports float expressions
+B:It supports string expressions
+C:It evaluates integer or character expressions
+D:It can have duplicate case values
+ANS:C
+---
+TYPE:FILL
+Q:In a for loop, the ___ expression runs after every iteration.
+ANS:update/increment
+---
+TYPE:OUTPUT
+Q:int i=1,p=1; for(;i<=4;i++) p*=i; printf("%d",p);
+ANS:24
+---
+TYPE:MCQ
+Q:Which loop type is recommended when you want to validate user input at least once?
+A:for
+B:while
+C:do-while
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:In a switch, where should the default case be placed?
+A:Always at beginning
+B:Always at end
+C:Anywhere
+D:After every case
+ANS:C
+---
+TYPE:FILL
+Q:The ___ operator in C checks if two values are equal.
+ANS:==
+---
+TYPE:OUTPUT
+Q:int x=3,y=3; if(x==y) printf("equal"); else printf("not equal");
+ANS:equal
+---
+TYPE:MCQ
+Q:What is an infinite loop?
+A:Loop that runs a fixed number of times
+B:Loop that never terminates
+C:Loop with no body
+D:Loop with no condition
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the correct syntax for do-while?
+A:do{} while();
+B:do() while{};
+C:do{} while(condition);
+D:while(condition) do{};
+ANS:C
+---
+TYPE:FILL
+Q:A label used with goto must end with a ___.
+ANS:colon (:)
+---
+TYPE:OUTPUT
+Q:int n=5; int r=0; while(n>0){r=r*10+n%10; n/=10;} printf("%d",r);
+ANS:5
+---
+TYPE:MCQ
+Q:Which of the following correctly uses nested if?
+A:if(a>0){ if(b>0) printf("both positive"); }
+B:if(a>0) else if(b>0) {}
+C:if(a>0) if(b>0) else
+D:nested(if(a>0),if(b>0))
+ANS:A
+---
+TYPE:MCQ
+Q:What is the result of executing break inside a do-while loop?
+A:Skips one iteration
+B:Exits the loop
+C:Restarts loop
+D:Goes to next statement after while
+ANS:B
+---
+TYPE:FILL
+Q:In C, the logical NOT operator is ___.
+ANS:!
+---
+TYPE:OUTPUT
+Q:for(int i=0;i<=2;i++) for(int j=0;j<=2;j++) if(i==j) printf("%d",i);
+ANS:012
+---
+TYPE:MCQ
+Q:How is a for loop equivalent to a while loop?
+A:for(;cond;) == while(cond)
+B:for(init;cond;) == do-while
+C:for(;;) == if
+D:for is never equivalent
+ANS:A
+---
+TYPE:MCQ
+Q:Can we use break inside an if statement that is NOT inside a loop?
+A:Yes
+B:No, it will cause a compile error
+C:Yes but only in switch
+D:Yes, it exits the if
+ANS:B
+---
+TYPE:FILL
+Q:In a while loop, if the update is missing, it results in a(n) ___ loop.
+ANS:infinite
+---
+TYPE:OUTPUT
+Q:int i=0,s=0; do{s+=i; i++;}while(i<=4); printf("%d",s);
+ANS:10
+---
+TYPE:MCQ
+Q:Which of the following loop does NOT require a semicolon at the end?
+A:while
+B:do-while
+C:for
+D:None of the above
+ANS:C
+---
+TYPE:MCQ
+Q:When can the for loop body be omitted?
+A:Never
+B:When condition is simple
+C:When you put a semicolon after the for header
+D:Always
+ANS:C
+---
+TYPE:FILL
+Q:A ___ if tests one condition, and based on result either runs one of two code blocks.
+ANS:if-else
+---
+TYPE:OUTPUT
+Q:int x=15; if(x%3==0 && x%5==0) printf("FizzBuzz"); else if(x%3==0) printf("Fizz"); else if(x%5==0) printf("Buzz"); else printf("none");
+ANS:FizzBuzz
+---
+TYPE:MCQ
+Q:What is the purpose of a control structure in C?
+A:Store data
+B:Allocate memory
+C:Control the flow of execution
+D:Declare variables
+ANS:C
+---
+TYPE:MCQ
+Q:Which loop guarantees execution of body at least once?
+A:for
+B:while
+C:do-while
+D:All of the above
+ANS:C
+---
+TYPE:FILL
+Q:In C, the ___ loop is also known as a pre-test loop.
+ANS:while
+---
+TYPE:OUTPUT
+Q:int a=3,b=5; if(a<b) { int t=a; a=b; b=t; } printf("%d %d",a,b);
+ANS:5 3
+---
+TYPE:MCQ
+Q:What type of expression can a switch statement evaluate?
+A:Floating point
+B:String
+C:Integer or character
+D:Boolean only
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a pre-tested loop?
+A:do-while
+B:for
+C:repeat-until
+D:loop
+ANS:B
+---
+TYPE:FILL
+Q:The ___ condition makes a loop run forever in C.
+ANS:while(1)
+---
+TYPE:OUTPUT
+Q:int x=100; if(x==100) printf("hundred"); else printf("not hundred");
+ANS:hundred
+---
+TYPE:MCQ
+Q:What will happen if there is no default case in switch and no case matches?
+A:Compilation error
+B:Nothing happens
+C:Program crashes
+D:Default runs
+ANS:B
+---
+TYPE:MCQ
+Q:In which scenario is the goto statement sometimes justified?
+A:Normal loops
+B:Breaking out of deeply nested loops
+C:Simple if-else
+D:Switch statements
+ANS:B
+---
+TYPE:FILL
+Q:In switch, ___ is the optional case that executes if no other case matches.
+ANS:default
+---
+TYPE:OUTPUT
+Q:int i=1; while(i*i<=100){printf("%d ",i); i++;}
+ANS:1 2 3 4 5 6 7 8 9 10 
+---
+TYPE:MCQ
+Q:Which loop should be used to print numbers 1 to 10?
+A:while with counter
+B:for loop from 1 to 10
+C:do-while with counter
+D:All of the above
+ANS:D
+---
+TYPE:MCQ
+Q:The for loop variable can be declared?
+A:Only outside the loop
+B:Only inside the loop header
+C:Both inside and outside
+D:Never declared in for
+ANS:C
+---
+TYPE:FILL
+Q:The if-else chain where multiple conditions are checked in sequence is called ___.
+ANS:ladder if-else
+---
+TYPE:OUTPUT
+Q:int n=9; if(n%2==0) printf("even"); else printf("odd");
+ANS:odd
+---
+TYPE:MCQ
+Q:Which statement best describes structured programming?
+A:Uses goto extensively
+B:Avoids goto and uses loops/conditions
+C:Only uses functions
+D:Only uses arrays
+ANS:B
+---
+TYPE:MCQ
+Q:An if statement can have how many else-if clauses?
+A:Only 1
+B:Only 2
+C:As many as needed
+D:None
+ANS:C
+---
+TYPE:FILL
+Q:In C, the ternary operator ___ is a shorthand for if-else.
+ANS:?:
+---
+TYPE:OUTPUT
+Q:int i=1; for(;i!=4;i++) printf("%d ",i);
+ANS:1 2 3 
+---
+TYPE:MCQ
+Q:Which keyword is used to exit from a switch block?
+A:exit
+B:return
+C:break
+D:end
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of while(0){printf("hello");}?
+A:hello
+B:hello infinite
+C:(nothing)
+D:Error
+ANS:C
+---
+TYPE:FILL
+Q:The ___ operator is used for logical OR in C.
+ANS:||
+---
+TYPE:OUTPUT
+Q:int x=4; if(x>2){ if(x<10) printf("in range"); else printf("too high"); } else printf("too low");
+ANS:in range
+---
+TYPE:MCQ
+Q:Which is true regarding the break statement?
+A:Used only in loops
+B:Used only in switch
+C:Used in loops and switch
+D:Used in if statements
+ANS:C
+---
+TYPE:MCQ
+Q:What is the final value of i after: for(i=0;i<5;i++);?
+A:4
+B:5
+C:0
+D:6
+ANS:B
+---
+TYPE:FILL
+Q:In a for loop, if the condition is omitted, it defaults to ___.
+ANS:true (1)
+---
+TYPE:OUTPUT
+Q:int i=3; switch(i){case 1:printf("one"); break; case 2:printf("two"); break; case 3:printf("three"); break;}
+ANS:three
+---
+TYPE:MCQ
+Q:In C, which evaluates first: && or ||?
+A:||
+B:&&
+C:Both equal
+D:Depends on operands
+ANS:B
+---
+TYPE:MCQ
+Q:What is the use of continue in a while loop?
+A:Exits while
+B:Jumps to condition check
+C:Restarts from init
+D:Exits function
+ANS:B
+---
+TYPE:FILL
+Q:goto is considered harmful to ___ programming.
+ANS:structured
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=5;i++){if(i==4) continue; printf("%d",i);}
+ANS:1235
+---
+TYPE:MCQ
+Q:For which type of problems is ladder if-else most appropriate?
+A:Single condition
+B:Looping tasks
+C:Multiple exclusive conditions
+D:Mathematical calculations
+ANS:C
+---
+TYPE:MCQ
+Q:What is the difference between = and == in C?
+A:No difference
+B:= assigns, == compares
+C:== assigns, = compares
+D:Both compare
+ANS:B
+---
+TYPE:FILL
+Q:In C, any statement that controls which path the program takes is a ___ statement.
+ANS:control/decision-making
+---
+TYPE:OUTPUT
+Q:int x=5; while(x>0) x--; printf("%d",x);
+ANS:0
+---
+TYPE:MCQ
+Q:Which of the following is a valid infinite for loop?
+A:for(;;)
+B:for(0;0;0)
+C:for(1;1;1)
+D:for(true;true;true)
+ANS:A
+---
+TYPE:MCQ
+Q:Can switch statement be nested inside another switch?
+A:No
+B:Yes
+C:Only in C++
+D:Only with break
+ANS:B
+---
+TYPE:FILL
+Q:When a do-while condition becomes false, execution moves to the statement ___ the loop.
+ANS:after
+---
+TYPE:OUTPUT
+Q:int i=1; do{ printf("%d ",i); i+=2; }while(i<=9);
+ANS:1 3 5 7 9 
+---
+TYPE:MCQ
+Q:What is the value of x after: int x=0; if(x++) printf("A"); else printf("B");?
+A:A
+B:B
+C:AB
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:In C, if-else if-else is evaluated?
+A:All at once
+B:Until first true condition
+C:Until last condition
+D:In reverse
+ANS:B
+---
+TYPE:FILL
+Q:The ___ operator returns 1 if condition is false, 0 if true.
+ANS:! (logical NOT)
+---
+TYPE:OUTPUT
+Q:int a=10; for(int i=0;i<3;i++) a-=3; printf("%d",a);
+ANS:1
+---
+TYPE:MCQ
+Q:In a nested for loop with 3 outer and 4 inner iterations, how many times does inner body run?
+A:3
+B:4
+C:7
+D:12
+ANS:D
+---
+TYPE:MCQ
+Q:What is the purpose of the while loop condition?
+A:Initialize variables
+B:Determine when loop stops
+C:Execute the body
+D:Declare loop variable
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ statement can be used to repeat a block of code while condition is true.
+ANS:while
+---
+TYPE:OUTPUT
+Q:int n=1234,s=0; while(n>0){s+=n%10; n/=10;} printf("%d",s);
+ANS:10
+---
+TYPE:MCQ
+Q:If we want to execute a block only when a condition is false, we use?
+A:if
+B:else
+C:switch
+D:for
+ANS:B
+---
+TYPE:MCQ
+Q:Which is true about the do-while loop?
+A:Condition at top
+B:Condition at bottom
+C:No condition
+D:Condition in middle
+ANS:B
+---
+TYPE:FILL
+Q:When the for loop counter exceeds the condition, the loop ___.
+ANS:terminates
+---
+TYPE:OUTPUT
+Q:int x=1; while(x<=4){printf("%d",x*x); x++;}
+ANS:14916
+---
+TYPE:MCQ
+Q:Can we have multiple statements in a single case of switch?
+A:No
+B:Yes, without braces
+C:Only with braces
+D:Only one
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement is used to skip all remaining cases in a switch and exit?
+A:continue
+B:return
+C:break
+D:exit
+ANS:C
+---
+TYPE:FILL
+Q:In a loop, ___ is used to terminate the current iteration and move to the next.
+ANS:continue
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=3;i++){ for(int j=1;j<=3;j++){ if(j==2) break; printf("%d%d ",i,j); }}
+ANS:11 21 31 
+---
+TYPE:MCQ
+Q:The if-else statement is also called a?
+A:Ternary statement
+B:Two-way decision
+C:Multi-way decision
+D:Loop
+ANS:B
+---
+TYPE:MCQ
+Q:In the ladder if-else, what happens after a true condition block executes?
+A:Checks next condition
+B:Goes back to first if
+C:Rest of ladder is skipped
+D:Executes all remaining blocks
+ANS:C
+---
+TYPE:FILL
+Q:In C, the relational operator for "greater than or equal to" is ___.
+ANS:>=
+---
+TYPE:OUTPUT
+Q:int a=5,b=10,c=15; if(a<b && b<c) printf("ascending"); else printf("not ascending");
+ANS:ascending
+---
+TYPE:MCQ
+Q:Which is true about a for loop with empty body (for(i=0;i<10;i++);)?
+A:Error
+B:Loop variable increments without body execution
+C:Infinite loop
+D:Loop runs once
+ANS:B
+---
+TYPE:MCQ
+Q:When is the else block in if-else executed?
+A:When condition is true
+B:When condition is false or zero
+C:Always
+D:Only when if block is empty
+ANS:B
+---
+TYPE:FILL
+Q:The loop that is controlled by a counter variable is known as ___ loop.
+ANS:counter-controlled
+---
+TYPE:OUTPUT
+Q:int x=0; for(int i=1;i<=5;i++) x+=i; printf("%d",x);
+ANS:15
+---
+TYPE:MCQ
+Q:In switch, if two consecutive cases have no break, what happens?
+A:Only first runs
+B:Only second runs
+C:Both run (fall-through)
+D:Compile error
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of: if(1) if(0) printf("A"); else printf("B");?
+A:A
+B:B
+C:AB
+D:(nothing)
+ANS:B
+---
+TYPE:FILL
+Q:In C, break inside a switch exits the ___ only.
+ANS:switch
+---
+TYPE:OUTPUT
+Q:int i=5; for(i=5;i>0;i--) if(i==3) printf("found ");
+ANS:found 
+---
+TYPE:MCQ
+Q:For checking if a number is between 1 and 100, which is correct?
+A:if(x>1 || x<100)
+B:if(x>=1 && x<=100)
+C:if(1<x<100)
+D:if(x between 1 and 100)
+ANS:B
+---
+TYPE:MCQ
+Q:A do-while loop always executes its body ___?
+A:Zero times
+B:At least once
+C:Exactly once
+D:Twice
+ANS:B
+---
+TYPE:FILL
+Q:The three parts of a for loop are separated by ___ in C.
+ANS:semicolons
+---
+TYPE:OUTPUT
+Q:int i=0; while(i<4){i++; if(i%2==0) printf("%d ",i);}
+ANS:2 4 
+---
+TYPE:MCQ
+Q:What is the output of: for(int i=0; i<0; i++) printf("hi");?
+A:hi
+B:(nothing)
+C:Infinite loop
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:What does the expression in the while condition represent?
+A:Number of loops
+B:Boolean condition
+C:Variable declaration
+D:Return value
+ANS:B
+---
+TYPE:FILL
+Q:In C, a for loop without update expression will ___ if condition stays true.
+ANS:loop infinitely
+---
+TYPE:OUTPUT
+Q:int n=5,rev=0; for(;n>0;n/=10) rev=rev*10+n%10; printf("%d",rev);
+ANS:5
+---
+TYPE:MCQ
+Q:What is the correct way to write a loop from 10 to 1?
+A:for(i=10;i>0;i--)
+B:for(i=10;i<=1;i++)
+C:for(i=0;i<10;i--)
+D:for(i=1;i>10;i--)
+ANS:A
+---
+TYPE:MCQ
+Q:In a switch, can two cases have the same value?
+A:Yes
+B:No
+C:Only with default
+D:Only last two
+ANS:B
+---
+TYPE:FILL
+Q:In C, the logical AND operator is ___.
+ANS:&&
+---
+TYPE:OUTPUT
+Q:int x=7; if(x>5 && x<10) printf("in range"); else printf("out of range");
+ANS:in range
+---
+TYPE:MCQ
+Q:An else without a matching if causes?
+A:Warning
+B:Runtime error
+C:Compilation error
+D:Logic error
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following loops has its condition at the bottom?
+A:for
+B:while
+C:do-while
+D:All
+ANS:C
+---
+TYPE:FILL
+Q:The keyword used to jump directly to a label in C is ___.
+ANS:goto
+---
+TYPE:OUTPUT
+Q:int i=1,f=1; while(i<=5){f*=i; i++;} printf("%d",f);
+ANS:120
+---
+TYPE:MCQ
+Q:In a ladder if-else, which block runs if all conditions fail?
+A:First if
+B:Last else-if
+C:Final else
+D:Nothing
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of: int x=0; while(x<3){x++; printf("%d ",x);}?
+A:0 1 2
+B:1 2 3
+C:0 1 2 3
+D:Error
+ANS:B
+---
+TYPE:FILL
+Q:The condition in a do-while is checked ___ the body executes for the first time.
+ANS:after
+---
+TYPE:OUTPUT
+Q:int a=10,b=20; int max=(a>b)?a:b; printf("%d",max);
+ANS:20
+---
+TYPE:MCQ
+Q:goto can jump to a label in?
+A:Same function only
+B:Any function
+C:Only main
+D:Another file
+ANS:A
+---
+TYPE:MCQ
+Q:A switch expression is evaluated?
+A:Each case
+B:Once
+C:Each iteration
+D:Never
+ANS:B
+---
+TYPE:FILL
+Q:In C, the for loop body runs until the ___ becomes false.
+ANS:condition
+---
+TYPE:OUTPUT
+Q:int i=1; for(;;){if(i>3) break; printf("%d",i); i++;}
+ANS:123
+---
+TYPE:MCQ
+Q:Which of the following is used to handle multiple discrete values?
+A:if
+B:while
+C:switch
+D:do-while
+ANS:C
+---
+TYPE:MCQ
+Q:In C, which is a valid if condition?
+A:if x>5
+B:if(x>5)
+C:if{x>5}
+D:if[x>5]
+ANS:B
+---
+TYPE:FILL
+Q:The ___ keyword is used to repeat a block of statements based on a condition in C.
+ANS:while/for/do-while
+---
+TYPE:OUTPUT
+Q:int s=0; for(int i=0;i<=10;i+=2) s+=i; printf("%d",s);
+ANS:30
+---
+TYPE:MCQ
+Q:What is the correct position of else in if-else?
+A:Before if
+B:After if block
+C:Inside if block
+D:After switch
+ANS:B
+---
+TYPE:MCQ
+Q:When continue is used in a while loop, it causes?
+A:Loop to restart from beginning
+B:Condition to be checked again
+C:Loop to end
+D:Skip rest and exit function
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop is suitable for processing menus in programs.
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:for(int i=0;i<3;i++){int j=i*2; printf("%d ",j);}
+ANS:0 2 4 
+---
+TYPE:MCQ
+Q:What is the use of default in switch?
+A:Required syntax
+B:Catches unmatched cases
+C:First case always
+D:Ends switch block
+ANS:B
+---
+TYPE:MCQ
+Q:In C, what is the output when condition is: if(3-3)?
+A:Body executes
+B:Body does not execute
+C:Error
+D:Depends on body
+ANS:B
+---
+TYPE:FILL
+Q:The switch statement is terminated by ___.
+ANS:closing brace (})
+---
+TYPE:OUTPUT
+Q:int c=0; for(int i=1;i<=20;i++) if(i%2==0 && i%3==0) c++; printf("%d",c);
+ANS:3
+---
+TYPE:MCQ
+Q:What happens when a return statement is inside a loop?
+A:Only the loop ends
+B:Only the iteration ends
+C:The function ends
+D:Continues to next
+ANS:C
+---
+TYPE:MCQ
+Q:Which loop would you use to display a menu until user chooses to exit?
+A:for
+B:while
+C:do-while
+D:switch
+ANS:C
+---
+TYPE:FILL
+Q:In a do-while loop, the condition is tested ___ execution of the loop body.
+ANS:after
+---
+TYPE:OUTPUT
+Q:int n=153,t=n,s=0; while(t>0){int d=t%10; s+=d*d*d; t/=10;} if(s==n) printf("Armstrong"); else printf("Not Armstrong");
+ANS:Armstrong
+---
+TYPE:MCQ
+Q:What is the output of for(i=0;i<3;i++) {break;} printf("%d",i);?
+A:0
+B:1
+C:3
+D:Error
+ANS:A
+---
+TYPE:MCQ
+Q:The for loop is a combination of which statements?
+A:if and switch
+B:initialization, condition, and increment
+C:do and while
+D:goto and label
+ANS:B
+---
+TYPE:FILL
+Q:The ___ clause in if-else is optional.
+ANS:else
+---
+TYPE:OUTPUT
+Q:int x=5,y=5; if(x==y) printf("equal"); else printf("unequal");
+ANS:equal
+---
+TYPE:MCQ
+Q:Which type of loop is recommended for input validation (user enters value until valid)?
+A:for
+B:do-while
+C:while
+D:goto
+ANS:B
+---
+TYPE:MCQ
+Q:When a switch case executes without a break, what is the behavior called?
+A:Skipping
+B:Crashing
+C:Fall-through
+D:Overflow
+ANS:C
+---
+TYPE:FILL
+Q:In C, the exit condition for a while loop is checked ___ each iteration.
+ANS:before
+---
+TYPE:OUTPUT
+Q:int i=1,p=0; while(i<=10){p+=i; i+=2;} printf("%d",p);
+ANS:25
+---
+TYPE:MCQ
+Q:An empty switch body (no cases) is?
+A:Compile error
+B:Valid but does nothing
+C:Always runs default
+D:Causes runtime error
+ANS:B
+---
+TYPE:MCQ
+Q:In C, which operator checks inequality?
+A:!=
+B:<>
+C:=/=
+D:not=
+ANS:A
+---
+TYPE:FILL
+Q:In ladder if-else, each condition is ___ from the previous.
+ANS:independent/mutually exclusive
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=4;i++) for(int j=1;j<=i;j++) printf("* "); printf("\n");
+ANS:* * * * * * * * * * 
+---
+TYPE:MCQ
+Q:Which is the correct use of break in switch?
+A:break after every statement
+B:break at the end of each case to prevent fall-through
+C:break before each case
+D:break is not used in switch
+ANS:B
+---
+TYPE:MCQ
+Q:In which scenario is a while loop preferred over a for loop?
+A:Fixed iterations
+B:Array traversal
+C:Unknown number of iterations
+D:Counting
+ANS:C
+---
+TYPE:FILL
+Q:The ___ construct in C allows multi-way branching based on integer or character value.
+ANS:switch
+---
+TYPE:OUTPUT
+Q:int a=2,b=3; if(a>b) printf("a>b"); else if(a<b) printf("a<b"); else printf("a==b");
+ANS:a<b
+---
+TYPE:MCQ
+Q:Which statement is TRUE about goto?
+A:It is encouraged in modern C
+B:It can only jump forward
+C:It makes code harder to read
+D:It is equivalent to break
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output: int i=0; do{ printf("%d",i++); }while(i<0);?
+A:0
+B:Nothing
+C:Infinite loop
+D:Error
+ANS:A
+---
+TYPE:FILL
+Q:Statements inside the if block are called the ___ block.
+ANS:then
+---
+TYPE:OUTPUT
+Q:int n=0; for(int i=1;i<=10;i++) if(i%2!=0) n++; printf("%d",n);
+ANS:5
+---
+TYPE:MCQ
+Q:How do you write an if condition to check if x is both greater than 0 and less than 10?
+A:if(0<x<10)
+B:if(x>0 || x<10)
+C:if(x>0 && x<10)
+D:if(x>0 and x<10)
+ANS:C
+---
+TYPE:MCQ
+Q:When using continue in a do-while loop, where does control go?
+A:Start of loop body
+B:Condition check
+C:Next statement after loop
+D:Back to init
+ANS:B
+---
+TYPE:FILL
+Q:The increment/decrement in a for loop is placed in the ___ section.
+ANS:update/third
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=5){ printf("%d",i); if(i==3) break; i++; }
+ANS:123
+---
+TYPE:MCQ
+Q:In C, which loop is best for traversing an array of known size?
+A:while
+B:do-while
+C:for
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:In a switch, can default be placed before all cases?
+A:No
+B:Yes, and it will only run if no case matches
+C:Yes, and it always runs first
+D:Only in C++
+ANS:B
+---
+TYPE:FILL
+Q:In C, a loop that contains another loop inside it is called a ___ loop.
+ANS:nested
+---
+TYPE:OUTPUT
+Q:int x=0; for(int i=1;i<=5;i++){ if(i%2==0) x+=i; } printf("%d",x);
+ANS:6
+---
+TYPE:MCQ
+Q:Which is TRUE about the while loop?
+A:Executes at least once
+B:Condition checked before each iteration
+C:Must have break to exit
+D:Condition is optional
+ANS:B
+---
+TYPE:MCQ
+Q:What value causes a while loop to stop?
+A:Non-zero
+B:True
+C:0 or false
+D:Negative
+ANS:C
+---
+TYPE:FILL
+Q:The else-if clause in a ladder if statement is also called a ___.
+ANS:chained condition
+---
+TYPE:OUTPUT
+Q:int a=0; for(int i=0;i<5;i++) a+=i; printf("%d",a);
+ANS:10
+---
+TYPE:MCQ
+Q:A switch expression can be of which types?
+A:int and char only
+B:float and double only
+C:All types
+D:Only int
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the most appropriate loop when reading a file line by line until EOF?
+A:for
+B:do-while
+C:while
+D:switch
+ANS:C
+---
+TYPE:FILL
+Q:To exit from a switch case without executing the next case, ___ is used.
+ANS:break
+---
+TYPE:OUTPUT
+Q:for(int i=2;i<=20;i+=2) printf("%d ",i);
+ANS:2 4 6 8 10 12 14 16 18 20 
+---
+TYPE:MCQ
+Q:What is the correct term for if inside another if?
+A:Chained if
+B:Nested if
+C:Ladder if
+D:Multi-if
+ANS:B
+---
+TYPE:MCQ
+Q:When does the for loop exit normally?
+A:When break is found
+B:When condition becomes false
+C:When return is found
+D:All of the above
+ANS:D
+---
+TYPE:FILL
+Q:In C, ___ is used to conditionally execute a block of code based on a true/false condition.
+ANS:if
+---
+TYPE:OUTPUT
+Q:int min=100; int arr[]={5,3,8,1,9}; for(int i=0;i<5;i++) if(arr[i]<min) min=arr[i]; printf("%d",min);
+ANS:1
+---
+TYPE:MCQ
+Q:Which of the following demonstrates proper use of break in a loop?
+A:break after every statement
+B:break when a search is found
+C:break at start of loop
+D:break in every iteration
+ANS:B
+---
+TYPE:MCQ
+Q:What is the difference between while and do-while?
+A:No difference
+B:while checks condition after, do-while before
+C:while checks condition before, do-while after
+D:do-while is faster
+ANS:C
+---
+TYPE:FILL
+Q:The ___ statement is often used to terminate an infinite loop from within.
+ANS:break
+---
+TYPE:OUTPUT
+Q:int i=10; for(;i>0;i-=3) printf("%d ",i);
+ANS:10 7 4 1 
+---
+TYPE:MCQ
+Q:For a switch statement to compare characters, the case values should be enclosed in?
+A:"double quotes"
+B:'single quotes'
+C:No quotes
+D:[]
+ANS:B
+---
+TYPE:MCQ
+Q:What is a sentinel-controlled loop?
+A:Loop with fixed count
+B:Loop ending when special value is encountered
+C:Loop using goto
+D:Nested loop
+ANS:B
+---
+TYPE:FILL
+Q:In a nested if-else, the else matches the ___ if.
+ANS:nearest (innermost)
+---
+TYPE:OUTPUT
+Q:int n=2; while(n<100){n*=n;} printf("%d",n);
+ANS:256
+---
+TYPE:MCQ
+Q:What is the correct output of: if(0==0) printf("yes"); else printf("no");?
+A:yes
+B:no
+C:yesno
+D:Error
+ANS:A
+---
+TYPE:MCQ
+Q:Which is NOT a valid way to exit a loop in C?
+A:break
+B:return
+C:goto outside loop
+D:continue
+ANS:D
+---
+TYPE:FILL
+Q:The body of an if statement without braces contains ___ statement(s).
+ANS:one
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=10){ if(i%2==0) printf("%d ",i); i++; }
+ANS:2 4 6 8 10 
+---
+TYPE:MCQ
+Q:In C, where is the loop variable typically modified in a while loop?
+A:In condition
+B:In loop body
+C:Before loop
+D:After loop
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of: int x=5; while(x) { printf("%d",x); x--; }?
+A:5 4 3 2 1
+B:54321
+C:01234
+D:Error
+ANS:B
+---
+TYPE:FILL
+Q:A ___ is a statement that controls flow by choosing one of many paths.
+ANS:decision/control statement
+---
+TYPE:OUTPUT
+Q:int s=0; int i=1; do{ if(i%2!=0) s+=i; i++; }while(i<=10); printf("%d",s);
+ANS:25
+---
+TYPE:MCQ
+Q:When is continue used instead of break?
+A:When you want to exit the loop
+B:When you want to skip one iteration
+C:When condition is false
+D:When default is reached
+ANS:B
+---
+TYPE:MCQ
+Q:The if(condition) statement: if condition is non-zero?
+A:Skips body
+B:Executes body
+C:Exits program
+D:Error
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ operator is used to compare two values for equality.
+ANS:==
+---
+TYPE:OUTPUT
+Q:int i=1; for(i=1;i<=5;i++) if(i%3==0) printf("%d",i);
+ANS:3
+---
+TYPE:MCQ
+Q:What does it mean to "fall through" in a switch?
+A:Default runs
+B:All cases match
+C:Execution continues to next case without break
+D:Loop ends
+ANS:C
+---
+TYPE:MCQ
+Q:What is the simplest infinite loop in C?
+A:while(true){}
+B:for(;;){}
+C:do{}while(1);
+D:All of the above
+ANS:D
+---
+TYPE:FILL
+Q:In C, decision-making statements include if, if-else, switch, and ___.
+ANS:if-else-if ladder
+---
+TYPE:OUTPUT
+Q:int x=10; while(x>0){ x-=3; } printf("%d",x);
+ANS:-2
+---
+TYPE:MCQ
+Q:What is the purpose of using braces {} in an if statement?
+A:Make code look good
+B:Group multiple statements
+C:Mandatory always
+D:Used only with else
+ANS:B
+---
+TYPE:MCQ
+Q:If the condition in a for loop is omitted, what happens?
+A:Loop never starts
+B:Loop runs once
+C:Loop runs infinitely
+D:Error
+ANS:C
+---
+TYPE:FILL
+Q:In a for loop, the ___ expression is evaluated before the loop starts.
+ANS:initialization
+---
+TYPE:OUTPUT
+Q:int i=0,c=0; while(i++<10) if(i%3==0) c++; printf("%d",c);
+ANS:3
+---
+TYPE:MCQ
+Q:Which of the following is true about nested loops?
+A:Only for loops can be nested
+B:Any type of loop can be nested in any other
+C:Only while loops can be nested
+D:Maximum 2 levels of nesting allowed
+ANS:B
+---
+TYPE:MCQ
+Q:In C, which generates a compile error?
+A:if(a=5)
+B:if(a==5)
+C:if(5==a)
+D:if(a!=5)
+ANS:A (Warning only, not always error - but logically wrong)
+---
+TYPE:FILL
+Q:The ___ statement must appear in loops or switch in C.
+ANS:break
+---
+TYPE:OUTPUT
+Q:int n=12321,orig=n,rev=0; while(n>0){rev=rev*10+n%10; n/=10;} if(rev==orig) printf("palindrome"); else printf("not palindrome");
+ANS:palindrome
+---
+TYPE:MCQ
+Q:What happens if you place code after default in switch?
+A:It never runs
+B:It runs after default
+C:Compile error
+D:Only if no break
+ANS:B
+---
+TYPE:MCQ
+Q:In C, which is an entry-controlled loop?
+A:do-while
+B:for
+C:Both for and while
+D:None
+ANS:C
+---
+TYPE:FILL
+Q:In C, loop that executes once and checks condition at end is ___.
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:int a=5; if(a>3){ if(a>4){ if(a>5) printf("big"); else printf("medium"); } }
+ANS:medium
+---
+TYPE:MCQ
+Q:Which of these is correctly a single-iteration do-while?
+A:do{printf("x");}while(1);
+B:do{printf("x");}while(0);
+C:do{}while(1);
+D:do{printf("x");}
+ANS:B
+---
+TYPE:MCQ
+Q:Which clause is optional in a switch block?
+A:case
+B:switch
+C:default
+D:break
+ANS:C
+---
+TYPE:FILL
+Q:When the condition of a while loop is checked and found false, the loop body ___.
+ANS:is skipped
+---
+TYPE:OUTPUT
+Q:int x=5; for(int i=1;i<=x;i++) printf("%d ",x-i+1);
+ANS:5 4 3 2 1 
+---
+TYPE:MCQ
+Q:What is the output: for(int i=0;i<3;i++){} printf("%d",i); (assuming i declared outside)?
+A:3
+B:2
+C:0
+D:Error (if i not declared outside)
+ANS:A
+---
+TYPE:MCQ
+Q:In C, can a do-while loop execute zero times?
+A:Yes
+B:No
+C:Only with break
+D:Depends on condition
+ANS:B
+---
+TYPE:FILL
+Q:In C, the execution of statements inside a loop controlled by for, while, or do-while is called ___ execution.
+ANS:iterative
+---
+TYPE:OUTPUT
+Q:int i=0; for(;i<5;){ i+=2; printf("%d ",i); }
+ANS:2 4 6 
+---
+TYPE:MCQ
+Q:A switch statement requires a ___ at the end of each case to prevent fall-through?
+A:semicolon
+B:colon
+C:break
+D:end
+ANS:C
+---
+TYPE:MCQ
+Q:When a label is defined with goto, what must follow the label name?
+A:semicolon
+B:colon
+C:arrow
+D:brackets
+ANS:B
+---
+TYPE:FILL
+Q:In C, evaluating multiple if conditions one after another is called ___.
+ANS:ladder if-else / else-if chain
+---
+TYPE:OUTPUT
+Q:int a=3; if(a>1) printf("a"); if(a>2) printf("b"); if(a>3) printf("c");
+ANS:ab
+---
+TYPE:MCQ
+Q:Which loop control variable can be modified inside the loop body?
+A:None
+B:for loop counter only
+C:All loops' variables
+D:Only while variable
+ANS:C
+---
+TYPE:MCQ
+Q:What does the expression (a>b)?a:b compute?
+A:Sum of a and b
+B:Minimum of a and b
+C:Maximum of a and b
+D:Absolute difference
+ANS:C
+---
+TYPE:FILL
+Q:In C, if two if-else statements are nested, the ___ else matches the nearest if.
+ANS:inner
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=100){ if(i%7==0) printf("%d ",i); i++; }
+ANS:7 14 21 28 35 42 49 56 63 70 77 84 91 98 
+---
+TYPE:MCQ
+Q:Which of the following statements about switch is FALSE?
+A:switch evaluates expression once
+B:Each case value must be unique
+C:default is mandatory
+D:break prevents fall-through
+ANS:C
+---
+TYPE:MCQ
+Q:What is the maximum depth of nested if-else in C?
+A:2
+B:5
+C:No fixed limit
+D:10
+ANS:C
+---
+TYPE:FILL
+Q:The for loop syntax is: for(___; condition; update).
+ANS:initialization
+---
+TYPE:OUTPUT
+Q:int x=3; if(x==1) printf("one"); else if(x==2) printf("two"); else if(x==3) printf("three"); else printf("other");
+ANS:three
+---
+TYPE:MCQ
+Q:Which is used to count down from 10 to 1 in steps of 1?
+A:for(i=1;i<=10;i++)
+B:for(i=10;i>=1;i--)
+C:for(i=10;i<=1;i--)
+D:for(i=1;i>=10;i--)
+ANS:B
+---
+TYPE:MCQ
+Q:In a while loop, if condition never becomes false:
+A:Program ends naturally
+B:It's a logic error causing infinite loop
+C:Loop runs exactly 100 times
+D:Compilation error
+ANS:B
+---
+TYPE:FILL
+Q:An if statement with multiple else-if clauses is referred to as ___.
+ANS:ladder if-else
+---
+TYPE:OUTPUT
+Q:int count=0; for(int i=2;i<20;i++) { int prime=1; for(int j=2;j<i;j++) if(i%j==0){prime=0;break;} if(prime) count++; } printf("%d",count);
+ANS:8
+---
+TYPE:MCQ
+Q:When will a while loop body execute?
+A:Always
+B:When condition is true (non-zero)
+C:When condition is false
+D:Only first time
+ANS:B
+---
+TYPE:MCQ
+Q:Which is NOT true about switch?
+A:case values must be constants
+B:switch expression can be float
+C:default is optional
+D:break prevents fall-through
+ANS:B
+---
+TYPE:FILL
+Q:In nested loops, the inner loop completes ___ for each iteration of the outer loop.
+ANS:all its iterations
+---
+TYPE:OUTPUT
+Q:int i=1; while(i<=5){ printf("%d ",i*i); i++; }
+ANS:1 4 9 16 25 
+---
+TYPE:MCQ
+Q:What is the use of braces in a for loop body?
+A:Mandatory
+B:Group multiple statements
+C:Optional when only one statement
+D:Both B and C
+ANS:D
+---
+TYPE:MCQ
+Q:In a loop, what does continue do?
+A:Exits loop
+B:Skips rest of iteration and checks condition again
+C:Exits function
+D:Exits switch
+ANS:B
+---
+TYPE:FILL
+Q:In C, to ensure a loop body executes at least once, use ___ loop.
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:int n=5; int t=1; for(int i=1;i<=n;i++) t=t*i; printf("%d",t);
+ANS:120
+---
+TYPE:MCQ
+Q:Which is an incorrect use of continue?
+A:In for loop
+B:In while loop
+C:In do-while loop
+D:In if without loop
+ANS:D
+---
+TYPE:MCQ
+Q:What is the else-if ladder used for?
+A:Nested loops
+B:Selecting among multiple conditions
+C:Repeated execution
+D:Jump to label
+ANS:B
+---
+TYPE:FILL
+Q:When all if and else-if conditions are false, the ___ block executes.
+ANS:else
+---
+TYPE:OUTPUT
+Q:int i=0; for(i=0;i<=10;i+=3) printf("%d ",i);
+ANS:0 3 6 9 
+---
+TYPE:MCQ
+Q:Which one is true for a for loop?
+A:Initialization runs every iteration
+B:Condition runs once
+C:Update runs every iteration after body
+D:Body always executes once
+ANS:C
+---
+TYPE:MCQ
+Q:What type of logic error could occur if == is accidentally written as =?
+A:Compile error
+B:Program always takes the true branch
+C:Loop never starts
+D:No error
+ANS:B
+---
+TYPE:FILL
+Q:The ___ expression in a for loop executes once before the loop starts.
+ANS:initialization
+---
+TYPE:OUTPUT
+Q:int j=1; for(int i=1;i<=5;i++){ j*=i; if(i==3) break; } printf("%d",j);
+ANS:6
+---
+TYPE:MCQ
+Q:Which is the correct do-while loop?
+A:do(condition){body}
+B:do{body}while(condition);
+C:do{body}while(condition)
+D:while(condition){body}do;
+ANS:B
+---
+TYPE:MCQ
+Q:What is the meaning of: while(1){...break;}?
+A:Infinite loop with no exit
+B:Loop runs once due to break
+C:Syntax error
+D:Loop runs twice
+ANS:B
+---
+TYPE:FILL
+Q:In C, to compare a character in a switch, use ___ around the character literal.
+ANS:single quotes (' ')
+---
+TYPE:OUTPUT
+Q:int a=0,b=1; for(int i=0;i<6;i++){ printf("%d ",a); int t=a+b; a=b; b=t; }
+ANS:0 1 1 2 3 5 
+---
+TYPE:MCQ
+Q:How many times is the condition checked in: for(i=0;i<3;i++) printf("%d",i);?
+A:3
+B:4
+C:2
+D:0
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output when break executes in a switch inside a loop?
+A:Exits loop
+B:Exits switch only
+C:Exits both
+D:Exits function
+ANS:B
+---
+TYPE:FILL
+Q:A loop that is placed inside another loop is called a ___.
+ANS:nested loop
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=3;i++){ for(int j=1;j<=3;j++){ if(i==j) printf("%d ",i*j); } }
+ANS:1 4 9 
+---
+TYPE:MCQ
+Q:Which is the purpose of initialization in for loop?
+A:Check condition
+B:Set starting value of loop variable
+C:Update variable
+D:Exit loop
+ANS:B
+---
+TYPE:MCQ
+Q:What is true about nested switch?
+A:Not allowed in C
+B:Allowed but complex to read
+C:Only with default
+D:Same case values required
+ANS:B
+---
+TYPE:FILL
+Q:If all cases in switch have break statements, then ___ will never be reached unless it's the matching case or default.
+ANS:subsequent cases
+---
+TYPE:OUTPUT
+Q:int i=0,s=0; while(i<5){ s++; i++; } printf("%d %d",i,s);
+ANS:5 5
+---
+TYPE:MCQ
+Q:What keyword starts a switch in C?
+A:case
+B:switch
+C:select
+D:when
+ANS:B
+---
+TYPE:MCQ
+Q:In which situation would a programmer prefer ladder if-else over switch?
+A:Integer comparisons
+B:Character comparisons
+C:Range comparisons (e.g., marks >= 90)
+D:Constant value checks
+ANS:C
+---
+TYPE:FILL
+Q:A switch case without a break will ___ into the next case.
+ANS:fall through
+---
+TYPE:OUTPUT
+Q:int x=50; if(x>=90) printf("A"); else if(x>=75) printf("B"); else if(x>=60) printf("C"); else if(x>=40) printf("D"); else printf("F");
+ANS:D
+---
+TYPE:MCQ
+Q:In C, which expression correctly checks if x is odd?
+A:x%2==0
+B:x/2==1
+C:x%2!=0
+D:x%2==2
+ANS:C
+---
+TYPE:MCQ
+Q:Which control structure has no condition?
+A:while
+B:goto label
+C:for
+D:switch
+ANS:B
+---
+TYPE:FILL
+Q:When the body of a loop is a single statement, braces are ___.
+ANS:optional
+---
+TYPE:OUTPUT
+Q:int flag=0; for(int i=2;i<100;i++){ flag=1; for(int j=2;j<i;j++) if(i%j==0){flag=0;break;} if(flag && i>90) printf("%d ",i); }
+ANS:97 
+---
+TYPE:MCQ
+Q:Which loop allows the programmer to specify all loop-control in one line?
+A:while
+B:do-while
+C:for
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:In C, can you have a for loop inside a while loop?
+A:No
+B:Yes
+C:Only with break
+D:Only in functions
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop repeats as long as its condition remains true.
+ANS:while
+---
+TYPE:OUTPUT
+Q:int i=5; switch(i){ case 1: case 2: printf("low"); break; case 3: case 4: case 5: printf("mid"); break; default: printf("high"); }
+ANS:mid
+---
+TYPE:MCQ
+Q:Which is correct to find maximum of two numbers using if-else?
+A:if(a>b) max=a; if(b>a) max=b;
+B:if(a>b) max=a; else max=b;
+C:if(a>b) max=b; else max=a;
+D:max=a>b;
+ANS:B
+---
+TYPE:MCQ
+Q:What is the result of: int x=4; while(x--);printf("%d",x);?
+A:4
+B:0
+C:-1
+D:3
+ANS:C
+---
+TYPE:FILL
+Q:In C, if statement without braces controls only the ___ following statement.
+ANS:next/first
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=5;i++){ int f=1; for(int j=1;j<=i;j++) f*=j; printf("%d ",f); }
+ANS:1 2 6 24 120 
+---
+TYPE:MCQ
+Q:In C, can you use break to exit from an if statement that is not inside a loop?
+A:Yes
+B:No
+C:Only with else
+D:Only in switch
+ANS:B
+---
+TYPE:MCQ
+Q:The do-while loop ends with?
+A:}
+B:while(cond)
+C:while(cond);
+D:end while
+ANS:C
+---
+TYPE:FILL
+Q:In C, to test whether a variable equals one of several values, ___ is used.
+ANS:switch
+---
+TYPE:OUTPUT
+Q:int x=1; do{ x*=2; }while(x<50); printf("%d",x);
+ANS:64
+---
+TYPE:MCQ
+Q:What is a pre-condition loop?
+A:Loop that checks condition after body
+B:Loop that checks condition before body
+C:Loop with no condition
+D:Loop using goto
+ANS:B
+---
+TYPE:MCQ
+Q:A for loop's three parts are separated by?
+A:Commas
+B:Semicolons
+C:Colons
+D:Spaces
+ANS:B
+---
+TYPE:FILL
+Q:In C, every case in a switch must end with a ___ to prevent fall-through.
+ANS:break
+---
+TYPE:OUTPUT
+Q:int a=1; for(int i=1;i<=5;i++){ if(i%2==0) a*=i; } printf("%d",a);
+ANS:8
+---
+TYPE:MCQ
+Q:What is the term for a loop controlled by a condition becoming false?
+A:Count-controlled loop
+B:Sentinel-controlled loop
+C:Condition-controlled loop
+D:Infinite loop
+ANS:C
+---
+TYPE:MCQ
+Q:In C, can you have a while loop inside a switch case?
+A:No
+B:Yes
+C:Only with break
+D:Only in default
+ANS:B
+---
+TYPE:FILL
+Q:The ___ keyword is placed after each case's statements in switch to prevent fall-through.
+ANS:break
+---
+TYPE:OUTPUT
+Q:int n=10,s=0; for(int i=1;i<=n;i++){ if(i%2==0) s+=i; } printf("%d",s);
+ANS:30
+---
+TYPE:MCQ
+Q:What is the correct syntax to compare a char in switch?
+A:case "a": 
+B:case 'a':
+C:case a:
+D:case(a):
+ANS:B
+---
+TYPE:MCQ
+Q:The continue statement causes execution to jump to?
+A:End of function
+B:Next iteration (condition check)
+C:Beginning of function
+D:After the loop
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ loop is most useful when iterating with a counter.
+ANS:for
+---
+TYPE:OUTPUT
+Q:int x=10; while(x!=0){ if(x%3==0) printf("%d ",x); x--; }
+ANS:9 6 3 
+---
+TYPE:MCQ
+Q:What is the behavior when goto jumps backward in code?
+A:Causes compiler error
+B:Creates a loop-like behavior
+C:Skips all statements
+D:Exits program
+ANS:B
+---
+TYPE:MCQ
+Q:For loop with all three parts empty: for(;;) creates what?
+A:Syntax error
+B:Runs once
+C:Infinite loop
+D:Never executes
+ANS:C
+---
+TYPE:FILL
+Q:In C, multiple conditions in an if statement can be combined using logical ___ and ___ operators.
+ANS:AND (&&) and OR (||)
+---
+TYPE:OUTPUT
+Q:int i=0; while(1){ if(i>4) break; printf("%d",i); i++; }
+ANS:01234
+---
+TYPE:MCQ
+Q:Which kind of control transfer is goto most similar to?
+A:Function call
+B:Unconditional jump
+C:Conditional branch
+D:Return statement
+ANS:B
+---
+TYPE:MCQ
+Q:What happens if we write if(a=0) in C?
+A:Condition is true
+B:Condition is false because 0 is assigned
+C:Compile error
+D:Comparison happens
+ANS:B
+---
+TYPE:FILL
+Q:In a switch, the case values must be ___ expressions.
+ANS:constant integer
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=5;i++){ if(i==3) goto skip; printf("%d ",i); skip: ; }
+ANS:1 2 4 5 
+---
+TYPE:MCQ
+Q:Which statement allows branching based on the value of an integer variable?
+A:if
+B:while
+C:switch
+D:for
+ANS:C
+---
+TYPE:MCQ
+Q:In nested loops, which break exits only the inner loop?
+A:Both breaks exit all
+B:break in inner loop
+C:break in outer loop
+D:Both same
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop type uses a post-test (condition after body).
+ANS:do-while
+---
+TYPE:OUTPUT
+Q:int s=0; for(int i=1;i<=10;i++) if(i%2==0 && i%3==0) s+=i; printf("%d",s);
+ANS:6
+---
+TYPE:MCQ
+Q:In C, what is the output of: int x=5; if(x>0) printf("pos"); if(x<10) printf("small");?
+A:pos
+B:small
+C:possmall
+D:Error
+ANS:C
+---
+TYPE:MCQ
+Q:What is the best way to exit all nested loops at once?
+A:Multiple breaks
+B:goto with label outside all loops
+C:return
+D:Both B and C
+ANS:D
+---
+TYPE:FILL
+Q:In C, conditions in if statements are evaluated to ___ or zero (false).
+ANS:non-zero (true)
+---
+TYPE:OUTPUT
+Q:int n=5,pow=1; for(int i=0;i<n;i++) pow*=2; printf("%d",pow);
+ANS:32
+---
+TYPE:MCQ
+Q:How many else-if can follow an if in a ladder?
+A:1
+B:2
+C:No limit
+D:3
+ANS:C
+---
+TYPE:MCQ
+Q:Which of these exits the program entirely?
+A:break
+B:continue
+C:return 0 (in main)
+D:goto
+ANS:C
+---
+TYPE:FILL
+Q:When we say a loop is "controlled," we mean its execution depends on a ___.
+ANS:condition
+---
+TYPE:OUTPUT
+Q:int a=10,b=3; if(a%b==0) printf("divisible"); else printf("not divisible");
+ANS:not divisible
+---
+TYPE:MCQ
+Q:Which statement transfers control to the nearest enclosing loop or switch end?
+A:goto
+B:break
+C:continue
+D:return
+ANS:B
+---
+TYPE:MCQ
+Q:In a for loop, when is the update expression executed?
+A:Before the condition
+B:After the body, before condition check
+C:At the start
+D:After the loop ends
+ANS:B
+---
+TYPE:FILL
+Q:The process of checking a condition and executing different code is called ___.
+ANS:decision making/branching
+---
+TYPE:OUTPUT
+Q:int i=1; for(i=1;i<=5;i+=2){ printf("%d ",i*2); }
+ANS:2 6 10 
+---
+TYPE:MCQ
+Q:Which is TRUE about the goto statement?
+A:It is a good practice
+B:Improves code readability
+C:It makes debugging difficult
+D:Required for loops
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output: int i=3; while(i>0){ printf("%d",i); i--; }?
+A:321
+B:123
+C:0
+D:Error
+ANS:A
+---
+TYPE:FILL
+Q:In a for loop, execution order is: ___ → condition → body → update → condition → ...
+ANS:initialization
+---
+TYPE:OUTPUT
+Q:int n=7; int isPrime=1; for(int i=2;i<=n/2;i++) if(n%i==0){isPrime=0;break;} printf(isPrime?"prime":"not prime");
+ANS:prime
+---
+TYPE:MCQ
+Q:Which of the following best describes a while loop?
+A:Executes body, then checks condition
+B:Checks condition, then executes body
+C:Always runs once
+D:Never runs if condition is initially true
+ANS:B
+---
+TYPE:MCQ
+Q:If switch has fall-through from case 2 to case 3, which printf runs?
+A:Only case 2
+B:Only case 3
+C:Both case 2 and case 3
+D:None
+ANS:C
+---
+TYPE:FILL
+Q:In C, an expression used as a condition evaluates to true if it is ___.
+ANS:non-zero
+---
+TYPE:OUTPUT
+Q:for(int i=0;i<10;i++){ if(i==5) break; } printf("%d",i);
+ANS:5
+---
+TYPE:MCQ
+Q:Which statement makes code jump past some statements in C?
+A:break
+B:goto
+C:continue
+D:All of the above
+ANS:D
+---
+TYPE:MCQ
+Q:What is the correct way to write a decrement loop?
+A:for(i=n;i>=1;i++)
+B:for(i=n;i>=1;i--)
+C:for(i=1;i<=n;i--)
+D:for(i=n;i>=1;i+=1)
+ANS:B
+---
+TYPE:FILL
+Q:The ___ keyword marks where a goto will jump to.
+ANS:label
+---
+TYPE:OUTPUT
+Q:int i=2; while(i<=32){ printf("%d ",i); i*=2; }
+ANS:2 4 8 16 32 
+---
+TYPE:MCQ
+Q:In a switch block, what is the role of case?
+A:Label for matching value
+B:Loop variable
+C:Condition
+D:Function call
+ANS:A
+---
+TYPE:MCQ
+Q:What is the result of: int x=1; if(x>0) x++; else x--; printf("%d",x);?
+A:2
+B:0
+C:1
+D:Error
+ANS:A
+---
+TYPE:FILL
+Q:In C, a loop body without braces after for/while applies to only the ___ following statement.
+ANS:immediately next
+---
+TYPE:OUTPUT
+Q:int n=1000; int c=0; while(n>0){n/=10; c++;} printf("%d",c);
+ANS:4
+---
+TYPE:MCQ
+Q:For a switch to work with characters, expression must be?
+A:char variable
+B:String variable
+C:Float variable
+D:Double variable
+ANS:A
+---
+TYPE:MCQ
+Q:What happens when continue is used in a for loop?
+A:Loop variable isn't incremented
+B:Loop variable is still incremented
+C:Loop ends
+D:Loop restarts from init
+ANS:B
+---
+TYPE:FILL
+Q:In C, the else if can follow an if statement to create a ___.
+ANS:ladder if-else
+---
+TYPE:OUTPUT
+Q:int x=3,y=4,z=5; if(x+y>z && y+z>x && x+z>y) printf("triangle"); else printf("not triangle");
+ANS:triangle
+---
+TYPE:MCQ
+Q:What is the correct way to use break in a nested for loop to exit only the inner loop?
+A:break; inside inner loop
+B:break; inside outer loop
+C:double break;
+D:break(2);
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is a loop in C?
+A:if
+B:switch
+C:while
+D:goto
+ANS:C
+---
+TYPE:FILL
+Q:In C, when a loop condition always remains true and there is no break, it is called ___.
+ANS:infinite loop
+---
+TYPE:OUTPUT
+Q:int i=0,n=0; while(i++<5){ if(i%2==0) n++; } printf("%d",n);
+ANS:2
+---
+TYPE:MCQ
+Q:Which best describes the switch statement?
+A:Repeats code
+B:Selects one of many code blocks to execute
+C:Tests a range of values
+D:Unconditional jump
+ANS:B
+---
+TYPE:MCQ
+Q:What is the correct output: for(int i=0;i<5;i++) if(i>2) printf("%d",i);?
+A:012
+B:34
+C:345
+D:0123
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ statement is used for decision making with multiple choices.
+ANS:switch
+---
+TYPE:OUTPUT
+Q:int x=4; for(int i=1;i<=x;i++) for(int j=1;j<=i;j++) printf("*");
+ANS:*****
+---
+TYPE:MCQ
+Q:Which loop would you prefer when iterating through a fixed-size array?
+A:while
+B:do-while
+C:for
+D:goto
+ANS:C
+---
+TYPE:MCQ
+Q:Can a switch statement's default case be placed at the beginning?
+A:No, must be last
+B:Yes, anywhere
+C:Yes but only C99
+D:Only if no other cases
+ANS:B
+---
+TYPE:FILL
+Q:In C, a variable declared inside a for loop initializer is local to the ___.
+ANS:loop block
+---
+TYPE:OUTPUT
+Q:for(int i=1;i<=100;i++) if(i%15==0) printf("%d ",i);
+ANS:15 30 45 60 75 90 
+---
+TYPE:MCQ
+Q:What is the output of: int x=5; while(x>0) x-=2; printf("%d",x);?
+A:1
+B:0
+C:-1
+D:3
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is the correct way to write an infinite while loop?
+A:while(false){}
+B:while(0){}
+C:while(1){}
+D:while(){}
+ANS:C
+---
+TYPE:FILL
+Q:The ___ statement provides a way to exit from multiple nested loops at once (though its use is discouraged).
+ANS:goto
+---
+TYPE:OUTPUT
+Q:int x=8; if(x>5){ if(x>10) printf("big"); else printf("medium"); } else printf("small");
+ANS:medium
+---
+TYPE:MCQ
+Q:Which is the CORRECT definition of a pre-test loop?
+A:Condition is checked after execution
+B:Condition is checked before execution
+C:Loop runs fixed times
+D:No condition
+ANS:B
+---
+TYPE:MCQ
+Q:What does a missing break in case 1 of a switch mean when case 1 matches?
+A:Only case 1 executes
+B:Case 1 and all following cases execute until break or end
+C:Case 2 only executes
+D:Error
+ANS:B
+---
+TYPE:FILL
+Q:In C, to jump to a specific line of code unconditionally, you use the ___ statement.
+ANS:goto
+---
+TYPE:OUTPUT
+Q:int s=0; for(int i=1;i<=10;i++) s+=i*i; printf("%d",s);
+ANS:385
+---
+TYPE:MCQ
+Q:Which of the following is invalid for a switch case value?
+A:5
+B:'a'
+C:x+1 (where x is variable)
+D:10
+ANS:C
+---
+TYPE:MCQ
+Q:What is the purpose of the condition in a while loop?
+A:Sets the loop variable
+B:Updates the loop variable
+C:Decides whether to execute the body
+D:Exits the program
+ANS:C
+---
+TYPE:FILL
+Q:In C, a for loop can have multiple initializations separated by ___.
+ANS:commas
+---
+TYPE:OUTPUT
+Q:int i=1,j=10; for(;i<j;){printf("%d ",i+j); i++;j--;} 
+ANS:11 11 11 11 11 
+---
+TYPE:MCQ
+Q:What is the output of: int x=2; switch(x){case 2: printf("two"); case 3: printf("three");}?
+A:two
+B:three
+C:twothree
+D:Error
+ANS:C
+---
+TYPE:MCQ
+Q:In C, the body of a while or for loop can be?
+A:Single statement
+B:Block of statements
+C:Empty statement
+D:All of the above
+ANS:D
+---
+TYPE:FILL
+Q:In C, the ___ statement provides an unconditional jump to a labeled statement within the same function.
+ANS:goto
+---
+TYPE:OUTPUT
+Q:int n=6,even=0,odd=0; for(int i=1;i<=n;i++){ if(i%2==0) even++; else odd++; } printf("%d %d",even,odd);
+ANS:3 3
+---

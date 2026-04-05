@@ -1,0 +1,3560 @@
+TYPE:MCQ
+Q:Structure is used to?
+A:Store multiple data types
+B:Loop
+C:Condition
+D:Function
+ANS:A
+---
+TYPE:FILL
+Q:Structure keyword is ___
+ANS:struct
+---
+TYPE:MCQ
+Q:Union shares?
+A:Memory
+B:Variables
+C:Functions
+D:Loops
+ANS:A
+---
+TYPE:MCQ
+Q:File pointer is?
+A:int
+B:FILE*
+C:char
+D:void
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%lu", sizeof(struct{int a; char b;}));
+ANS:8
+---
+TYPE:MCQ
+Q:fopen is used to?
+A:Close file
+B:Open file
+C:Read file
+D:Write file
+ANS:B
+---
+TYPE:FILL
+Q:File close function is ___
+ANS:fclose
+---
+TYPE:MCQ
+Q:fprintf writes to?
+A:Console
+B:File
+C:Memory
+D:Array
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=10; printf("%d",a);
+ANS:10
+---
+TYPE:MCQ
+Q:Structure member accessed by?
+A:.
+B:*
+C:&
+D:#
+ANS:A
+---
+TYPE:MCQ
+Q:Which keyword is used to define a structure in C?
+A:struct
+B:class
+C:record
+D:type
+ANS:A
+---
+TYPE:MCQ
+Q:A structure in C is a?
+A:User-defined data type
+B:Built-in data type
+C:Pointer type
+D:Array type
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a structure?
+A:struct s{int a;};
+B:structure s{int a;};
+C:struct{int a;}s
+D:record s{int a;};
+ANS:A
+---
+TYPE:MCQ
+Q:What is the correct way to end a structure definition?
+A:};
+B:end
+C:};
+D:};
+ANS:A
+---
+TYPE:MCQ
+Q:A structure can contain?
+A:Members of different data types
+B:Only int members
+C:Only char members
+D:Only float members
+ANS:A
+---
+TYPE:MCQ
+Q:How many members can a structure have?
+A:Any number
+B:Only 1
+C:Only 2
+D:Only 8
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is a valid structure tag?
+A:student
+B:1student
+C:struct
+D:int
+ANS:A
+---
+TYPE:MCQ
+Q:Structure declaration ends with?
+A:;
+B:{}
+C:()
+D:#
+ANS:A
+---
+TYPE:MCQ
+Q:struct Node { int data; struct Node *next; }; This is an example of?
+A:Self-referential structure
+B:Union
+C:Array
+D:Pointer
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is NOT a valid way to declare a structure variable?
+A:struct s = {1};
+B:struct s x;
+C:struct s x = {1};
+D:typedef struct s S;
+ANS:A
+---
+TYPE:FILL
+Q:The keyword used to define a structure in C is ___
+ANS:struct
+---
+TYPE:FILL
+Q:A structure groups variables of ___ data types
+ANS:different
+---
+TYPE:FILL
+Q:Structure definition ends with a ___
+ANS:semicolon
+---
+TYPE:FILL
+Q:Structures in C are ___ data types
+ANS:user-defined
+---
+TYPE:FILL
+Q:The members of a structure are enclosed in ___ braces
+ANS:curly
+---
+TYPE:MCQ
+Q:typedef is used with structures to?
+A:Create an alias for the structure type
+B:Delete the structure
+C:Copy the structure
+D:Rename a variable
+ANS:A
+---
+TYPE:MCQ
+Q:Which is true about a structure declaration?
+A:It does not allocate memory
+B:It always allocates memory
+C:It allocates stack memory
+D:It allocates heap memory
+ANS:A
+---
+TYPE:MCQ
+Q:struct {} without a tag is called?
+A:Anonymous structure
+B:Named structure
+C:Union
+D:Pointer
+ANS:A
+---
+TYPE:MCQ
+Q:Nested structure means?
+A:A structure inside another structure
+B:A union inside structure
+C:A pointer inside structure
+D:An array inside structure
+ANS:A
+---
+TYPE:MCQ
+Q:A structure template is also called?
+A:Structure definition
+B:Structure variable
+C:Structure pointer
+D:Structure array
+ANS:A
+---
+TYPE:MCQ
+Q:Dot operator (.) is used to access structure members via?
+A:Structure variable
+B:Pointer
+C:Array
+D:Union
+ANS:A
+---
+TYPE:MCQ
+Q:Arrow operator (->) is used to access structure members via?
+A:Pointer to structure
+B:Structure variable
+C:Array of structure
+D:Union variable
+ANS:A
+---
+TYPE:MCQ
+Q:If p is a pointer to struct s, which is correct?
+A:p->member
+B:p.member
+C:*p.member
+D:&p.member
+ANS:A
+---
+TYPE:MCQ
+Q:If x is a struct variable, how do you access member 'age'?
+A:x.age
+B:x->age
+C:x:age
+D:x[age]
+ANS:A
+---
+TYPE:MCQ
+Q:(*ptr).member is equivalent to?
+A:ptr->member
+B:ptr.member
+C:&ptr.member
+D:*ptr->member
+ANS:A
+---
+TYPE:FILL
+Q:The dot operator is also called the ___ operator
+ANS:member access
+---
+TYPE:FILL
+Q:The arrow operator (->) is used with ___ to structure
+ANS:pointer
+---
+TYPE:MCQ
+Q:Which operator has higher precedence, . or ->?
+A:Both are equal
+B:.
+C:->
+D:None
+ANS:A
+---
+TYPE:MCQ
+Q:If struct has a member array arr[], how to access arr[2] via pointer p?
+A:p->arr[2]
+B:p.arr[2]
+C:(*p).arr[2] or p->arr[2]
+D:(*p)->arr[2]
+ANS:C
+---
+TYPE:MCQ
+Q:Accessing a structure member using dot operator requires?
+A:Structure variable
+B:Pointer to structure
+C:Array index
+D:None of the above
+ANS:A
+---
+TYPE:FILL
+Q:To access members through a pointer, we use the ___ operator
+ANS:arrow (->)
+---
+TYPE:MCQ
+Q:Which is valid if s is a struct variable with member x?
+A:s.x = 5;
+B:s->x = 5;
+C:s[x] = 5;
+D:s::x = 5;
+ANS:A
+---
+TYPE:MCQ
+Q:struct point{int x,y;}p; p.x=3 means?
+A:Assign 3 to member x of p
+B:Access pointer
+C:Declare member
+D:Create structure
+ANS:A
+---
+TYPE:MCQ
+Q:Can you access a structure member directly without a variable?
+A:No
+B:Yes
+C:Only with pointer
+D:Only with array
+ANS:A
+---
+TYPE:MCQ
+Q:Which is correct to read into a struct member via pointer?
+A:scanf("%d",&ptr->age);
+B:scanf("%d",ptr->age);
+C:scanf("%d",&ptr.age);
+D:scanf("%d",ptr.age);
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following correctly initializes a structure?
+A:struct s x = {1,'a',2.0};
+B:struct s x = [1,'a'];
+C:struct s x = (1,'a');
+D:struct s x = 1,'a';
+ANS:A
+---
+TYPE:MCQ
+Q:Can a structure be initialized at the time of declaration?
+A:Yes
+B:No
+C:Only for global structures
+D:Only for local structures
+ANS:A
+---
+TYPE:MCQ
+Q:What is designated initialization in structures?
+A:Initializing by member name
+B:Initializing by order
+C:Partial initialization
+D:Full initialization
+ANS:A
+---
+TYPE:MCQ
+Q:struct s{int a; float b;} x = {1, 2.0}; What is x.a?
+A:1
+B:2
+C:0
+D:Undefined
+ANS:A
+---
+TYPE:MCQ
+Q:If fewer initializers are given than members, remaining members are?
+A:Set to 0
+B:Random values
+C:Compilation error
+D:Runtime error
+ANS:A
+---
+TYPE:FILL
+Q:In C, uninitialized structure members of global scope default to ___
+ANS:zero
+---
+TYPE:FILL
+Q:Structure members can be initialized using ___ braces
+ANS:curly
+---
+TYPE:MCQ
+Q:Can we use assignment operator to copy one struct to another of same type?
+A:Yes
+B:No
+C:Only for pointers
+D:Only for arrays
+ANS:A
+---
+TYPE:MCQ
+Q:struct s {int a; int b;} x = {.b=2, .a=1}; What is x.a?
+A:1
+B:2
+C:0
+D:Error
+ANS:A
+---
+TYPE:MCQ
+Q:Is struct s x; followed by x={1,2}; valid in C?
+A:No, only at declaration
+B:Yes always
+C:Only in C99
+D:Only in C11
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct{int x;float y;}s={5,3.2};printf("%d",s.x);
+ANS:5
+---
+TYPE:OUTPUT
+Q:struct p{int a,b;}x={10,20};printf("%d",x.b);
+ANS:20
+---
+TYPE:OUTPUT
+Q:struct s{char c;}x={'A'};printf("%c",x.c);
+ANS:A
+---
+TYPE:MCQ
+Q:An array of structures stores?
+A:Multiple structure variables
+B:Single structure
+C:A union
+D:A pointer
+ANS:A
+---
+TYPE:MCQ
+Q:How to declare array of 5 struct student variables?
+A:struct student s[5];
+B:struct student[5] s;
+C:student struct s[5];
+D:s struct[5] student;
+ANS:A
+---
+TYPE:MCQ
+Q:How to access member 'roll' of 3rd element of struct array s?
+A:s[2].roll
+B:s[3].roll
+C:s->roll[2]
+D:s.roll[2]
+ANS:A
+---
+TYPE:MCQ
+Q:Array of structures is useful for?
+A:Storing records like database
+B:Single calculation
+C:File operations
+D:Memory allocation
+ANS:A
+---
+TYPE:FILL
+Q:Array of structures allows storing ___ records of same type
+ANS:multiple
+---
+TYPE:MCQ
+Q:If struct s arr[10]; which index accesses the last element?
+A:arr[9]
+B:arr[10]
+C:arr[0]
+D:arr[-1]
+ANS:A
+---
+TYPE:MCQ
+Q:Can you sort an array of structures?
+A:Yes
+B:No
+C:Only by first member
+D:Only by int members
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int x;}a[2]={{1},{2}};printf("%d",a[1].x);
+ANS:2
+---
+TYPE:OUTPUT
+Q:struct s{int n;}a[]={{5},{10},{15}};printf("%d",a[2].n);
+ANS:15
+---
+TYPE:MCQ
+Q:Memory allocated for struct s arr[3] where sizeof(struct s)=8?
+A:24 bytes
+B:8 bytes
+C:3 bytes
+D:Depends
+ANS:A
+---
+TYPE:FILL
+Q:Elements of an array of structures are accessed using ___ operator
+ANS:dot (.)
+---
+TYPE:MCQ
+Q:Which loop is commonly used to iterate over array of structures?
+A:for
+B:while
+C:do-while
+D:All of these
+ANS:D
+---
+TYPE:MCQ
+Q:Can an array of structures be passed to a function?
+A:Yes
+B:No
+C:Only with pointer
+D:Only globally
+ANS:A
+---
+TYPE:MCQ
+Q:Which operator is used to access structure member via pointer?
+A:->
+B:.
+C::
+D:::
+ANS:A
+---
+TYPE:MCQ
+Q:How to declare a pointer to struct student?
+A:struct student *p;
+B:struct *student p;
+C:*struct student p;
+D:student *struct p;
+ANS:A
+---
+TYPE:MCQ
+Q:p = &s; where s is struct variable means?
+A:p points to s
+B:p copies s
+C:p deletes s
+D:p creates s
+ANS:A
+---
+TYPE:MCQ
+Q:malloc is used with structure pointers to?
+A:Allocate memory dynamically
+B:Initialize structure
+C:Copy structure
+D:Free structure
+ANS:A
+---
+TYPE:MCQ
+Q:Which is equivalent to ptr->x?
+A:(*ptr).x
+B:*ptr.x
+C:&ptr->x
+D:*(ptr.x)
+ANS:A
+---
+TYPE:FILL
+Q:To allocate memory for a structure pointer, we use ___ function
+ANS:malloc
+---
+TYPE:MCQ
+Q:After dynamic allocation, memory is freed using?
+A:free()
+B:delete()
+C:dealloc()
+D:remove()
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int a;}x={7},*p=&x;printf("%d",p->a);
+ANS:7
+---
+TYPE:OUTPUT
+Q:struct s{int n;}x={99},*p=&x;printf("%d",(*p).n);
+ANS:99
+---
+TYPE:MCQ
+Q:Passing structure pointer to function is preferred because?
+A:Avoids copying large structure
+B:Easier syntax
+C:More readable
+D:Required by C standard
+ANS:A
+---
+TYPE:FILL
+Q:Arrow operator is a combination of ___ and dot operator
+ANS:dereference (*)
+---
+TYPE:MCQ
+Q:sizeof a pointer to structure is?
+A:Size of pointer (4 or 8 bytes)
+B:Size of structure
+C:0
+D:1
+ANS:A
+---
+TYPE:MCQ
+Q:Can a function return a pointer to a structure?
+A:Yes
+B:No
+C:Only for global structures
+D:Only for static structures
+ANS:A
+---
+TYPE:MCQ
+Q:struct s *p = NULL; p->x = 5; causes?
+A:Segmentation fault
+B:Compilation error
+C:Works fine
+D:Prints 0
+ANS:A
+---
+TYPE:MCQ
+Q:Which is correct for dynamic struct allocation?
+A:struct s *p=(struct s*)malloc(sizeof(struct s));
+B:struct s *p=sizeof(struct s);
+C:struct s p=malloc(struct s);
+D:struct *p=(struct s)malloc;
+ANS:A
+---
+TYPE:MCQ
+Q:Union keyword in C is?
+A:union
+B:struct
+C:record
+D:group
+ANS:A
+---
+TYPE:MCQ
+Q:In a union, all members share?
+A:Same memory location
+B:Different memory
+C:Stack memory
+D:Heap memory
+ANS:A
+---
+TYPE:MCQ
+Q:Size of a union is determined by?
+A:Largest member
+B:Smallest member
+C:Sum of all members
+D:Average
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is a key difference between struct and union?
+A:Union shares memory, struct does not
+B:Struct shares memory, union does not
+C:Both share memory
+D:Neither shares memory
+ANS:A
+---
+TYPE:MCQ
+Q:At a time, how many members of a union can hold a valid value?
+A:Only one
+B:All members
+C:Two members
+D:Depends on compiler
+ANS:A
+---
+TYPE:FILL
+Q:In a union, all members share the ___ memory location
+ANS:same
+---
+TYPE:FILL
+Q:The size of a union equals the size of its ___ member
+ANS:largest
+---
+TYPE:MCQ
+Q:union u{int a; char b;}; sizeof(u) = ?
+A:4 (size of int)
+B:1 (size of char)
+C:5
+D:2
+ANS:A
+---
+TYPE:MCQ
+Q:Union is used to?
+A:Save memory by sharing space
+B:Increase speed
+C:Duplicate data
+D:None
+ANS:A
+---
+TYPE:MCQ
+Q:Can a union contain a structure as a member?
+A:Yes
+B:No
+C:Only in C99
+D:Only pointers
+ANS:A
+---
+TYPE:MCQ
+Q:How to access union member?
+A:Same as structure (. or ->)
+B:Only with pointer
+C:Only with index
+D:Special union operator
+ANS:A
+---
+TYPE:FILL
+Q:Union members are accessed using the ___ operator
+ANS:dot (.)
+---
+TYPE:OUTPUT
+Q:union u{int a;char b;};union u x;x.a=65;printf("%c",x.b);
+ANS:A
+---
+TYPE:MCQ
+Q:Declaring a union is similar to declaring?
+A:A structure
+B:An array
+C:A pointer
+D:A function
+ANS:A
+---
+TYPE:MCQ
+Q:Which is true about union initialization?
+A:Only first member can be initialized
+B:All members can be initialized
+C:None can be initialized
+D:Only last member
+ANS:A
+---
+TYPE:MCQ
+Q:union u{int i; float f;}; u.i=10; u.f=3.14; What is u.i now?
+A:Corrupted/different value
+B:10
+C:3
+D:Unchanged
+ANS:A
+---
+TYPE:MCQ
+Q:Union is useful in?
+A:Embedded systems for memory efficiency
+B:Database management
+C:Web development
+D:OS scheduling
+ANS:A
+---
+TYPE:MCQ
+Q:Can a union be nested inside a structure?
+A:Yes
+B:No
+C:Only in C11
+D:Only with typedef
+ANS:A
+---
+TYPE:FILL
+Q:A union declaration ends with a ___
+ANS:semicolon (;)
+---
+TYPE:MCQ
+Q:Which saves more memory for same members - struct or union?
+A:Union
+B:Struct
+C:Both same
+D:Depends on OS
+ANS:A
+---
+TYPE:OUTPUT
+Q:union u{int a;short b;};union u x;x.a=300;printf("%d",x.b);
+ANS:44
+---
+TYPE:MCQ
+Q:Typedef with union allows?
+A:Giving an alias to union type
+B:Deleting union
+C:Copying union
+D:Renaming member
+ANS:A
+---
+TYPE:MCQ
+Q:union u{int x; double y;}; What is sizeof(u)?
+A:8
+B:4
+C:12
+D:16
+ANS:A
+---
+TYPE:FILL
+Q:Unlike structure, writing to one union member may ___ another member's value
+ANS:overwrite/corrupt
+---
+TYPE:MCQ
+Q:Can pointer to union be created?
+A:Yes
+B:No
+C:Only for first member
+D:Only in C99
+ANS:A
+---
+TYPE:MCQ
+Q:Anonymous union allows?
+A:Accessing members without union variable name
+B:Hiding union
+C:Deleting union
+D:Copying union
+ANS:A
+---
+TYPE:MCQ
+Q:File handling in C is done using?
+A:Standard I/O library (stdio.h)
+B:stdlib.h
+C:string.h
+D:math.h
+ANS:A
+---
+TYPE:MCQ
+Q:A file in C is represented by?
+A:FILE* pointer
+B:int pointer
+C:char pointer
+D:void pointer
+ANS:A
+---
+TYPE:MCQ
+Q:Which header file is needed for file operations in C?
+A:stdio.h
+B:stdlib.h
+C:conio.h
+D:dos.h
+ANS:A
+---
+TYPE:MCQ
+Q:Files are used to?
+A:Store data permanently
+B:Temporarily store data
+C:Perform calculations
+D:Create programs
+ANS:A
+---
+TYPE:MCQ
+Q:Text files store data as?
+A:Human-readable characters
+B:Binary data
+C:Hexadecimal
+D:Octal
+ANS:A
+---
+TYPE:MCQ
+Q:Binary files store data as?
+A:Raw binary representation
+B:ASCII text
+C:Unicode
+D:Encoded strings
+ANS:A
+---
+TYPE:FILL
+Q:File handling in C requires the header file ___
+ANS:stdio.h
+---
+TYPE:FILL
+Q:The data type used for file pointers in C is ___
+ANS:FILE*
+---
+TYPE:MCQ
+Q:End of file is indicated by?
+A:EOF
+B:NULL
+C:0
+D:-1
+ANS:A
+---
+TYPE:MCQ
+Q:EOF is defined in?
+A:stdio.h
+B:stdlib.h
+C:limits.h
+D:ctype.h
+ANS:A
+---
+TYPE:MCQ
+Q:Which of these is NOT a file operation in C?
+A:execute
+B:open
+C:read
+D:write
+ANS:A
+---
+TYPE:FILL
+Q:End of file macro in C is ___
+ANS:EOF
+---
+TYPE:MCQ
+Q:Permanent storage of data is achieved through?
+A:Files
+B:Variables
+C:Arrays
+D:Pointers
+ANS:A
+---
+TYPE:MCQ
+Q:What does FILE represent in C?
+A:A structure defined in stdio.h
+B:A function
+C:A keyword
+D:A macro
+ANS:A
+---
+TYPE:MCQ
+Q:Which function is used to open a file in C?
+A:fopen()
+B:open()
+C:fileopen()
+D:openfile()
+ANS:A
+---
+TYPE:MCQ
+Q:fopen() returns?
+A:FILE* pointer
+B:int
+C:char*
+D:void*
+ANS:A
+---
+TYPE:MCQ
+Q:If fopen() fails, it returns?
+A:NULL
+B:0
+C:-1
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:What does the mode "r" in fopen mean?
+A:Open for reading
+B:Open for writing
+C:Open for appending
+D:Open for reading and writing
+ANS:A
+---
+TYPE:MCQ
+Q:What does mode "w" do in fopen?
+A:Open for writing (creates/truncates)
+B:Open for reading
+C:Open for appending
+D:Open for binary reading
+ANS:A
+---
+TYPE:MCQ
+Q:What does mode "a" do in fopen?
+A:Append to file
+B:Read file
+C:Write file
+D:Close file
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "rb" opens file for?
+A:Reading in binary mode
+B:Writing in binary mode
+C:Appending in binary
+D:Reading text
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "wb" opens file for?
+A:Writing in binary mode
+B:Reading in binary mode
+C:Appending binary
+D:Closing binary
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "r+" opens file for?
+A:Both reading and writing
+B:Reading only
+C:Writing only
+D:Appending
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "w+" opens file for?
+A:Reading and writing (creates/truncates)
+B:Reading only
+C:Appending
+D:Binary reading
+ANS:A
+---
+TYPE:MCQ
+Q:What happens when you open a file with "w" and it doesn't exist?
+A:A new file is created
+B:Returns NULL
+C:Error occurs
+D:Program crashes
+ANS:A
+---
+TYPE:MCQ
+Q:What happens when you open a non-existent file with "r"?
+A:Returns NULL
+B:Creates new file
+C:Returns -1
+D:Opens empty file
+ANS:A
+---
+TYPE:FILL
+Q:The function used to open a file in C is ___
+ANS:fopen
+---
+TYPE:FILL
+Q:fopen returns ___ if the file cannot be opened
+ANS:NULL
+---
+TYPE:FILL
+Q:To open a file for appending, use mode ___
+ANS:"a"
+---
+TYPE:OUTPUT
+Q:FILE *f=fopen("t.txt","w");printf("%d",f!=NULL);
+ANS:1
+---
+TYPE:MCQ
+Q:Which is the correct syntax for fopen?
+A:FILE *fp = fopen("file","mode");
+B:fp = file.open("mode");
+C:FILE fp = open("file");
+D:fopen(fp,"file","mode");
+ANS:A
+---
+TYPE:MCQ
+Q:Can fopen open files in the same directory?
+A:Yes
+B:No
+C:Only absolute paths
+D:Only relative paths
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "ab" is used for?
+A:Appending in binary mode
+B:Reading binary
+C:Writing binary
+D:Closing binary
+ANS:A
+---
+TYPE:MCQ
+Q:Mode "a+" is used for?
+A:Reading and appending
+B:Reading only
+C:Writing only
+D:Binary operations
+ANS:A
+---
+TYPE:MCQ
+Q:Which function closes an open file in C?
+A:fclose()
+B:close()
+C:fileclose()
+D:end()
+ANS:A
+---
+TYPE:MCQ
+Q:fclose() returns?
+A:0 on success, EOF on failure
+B:NULL on success
+C:1 on success
+D:-1 always
+ANS:A
+---
+TYPE:MCQ
+Q:Why should you close a file after use?
+A:To flush buffer and free resources
+B:To save the file
+C:To delete the file
+D:To rename the file
+ANS:A
+---
+TYPE:MCQ
+Q:What is the parameter of fclose?
+A:FILE* pointer
+B:Filename string
+C:File mode
+D:int descriptor
+ANS:A
+---
+TYPE:FILL
+Q:The function to close a file in C is ___
+ANS:fclose
+---
+TYPE:FILL
+Q:fclose returns ___ on success
+ANS:0
+---
+TYPE:MCQ
+Q:What happens if you don't close a file?
+A:Data may not be written/resources not freed
+B:Program crashes immediately
+C:File gets deleted
+D:No effect
+ANS:A
+---
+TYPE:MCQ
+Q:fclose(NULL) causes?
+A:Undefined behavior
+B:Returns 0
+C:Returns EOF
+D:Compiles but ignores
+ANS:A
+---
+TYPE:MCQ
+Q:After fclose, using the FILE* pointer causes?
+A:Undefined behavior
+B:Normal operation
+C:Returns NULL
+D:Error message
+ANS:A
+---
+TYPE:MCQ
+Q:fflush() is used to?
+A:Flush output buffer to file
+B:Close the file
+C:Open the file
+D:Read file
+ANS:A
+---
+TYPE:MCQ
+Q:Which function reads binary data from a file?
+A:fread()
+B:fscanf()
+C:fgets()
+D:getc()
+ANS:A
+---
+TYPE:MCQ
+Q:Which function writes binary data to a file?
+A:fwrite()
+B:fprintf()
+C:fputs()
+D:putc()
+ANS:A
+---
+TYPE:MCQ
+Q:fwrite() parameters are?
+A:data, size, count, FILE*
+B:FILE*, data, size
+C:data, FILE*
+D:size, FILE*, data
+ANS:A
+---
+TYPE:MCQ
+Q:fread() returns?
+A:Number of items read
+B:Number of bytes
+C:0 always
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:fwrite() returns?
+A:Number of items written
+B:Number of bytes
+C:0 always
+D:EOF
+ANS:A
+---
+TYPE:FILL
+Q:Binary file reading is done using ___ function
+ANS:fread
+---
+TYPE:FILL
+Q:Binary file writing is done using ___ function
+ANS:fwrite
+---
+TYPE:MCQ
+Q:fread(buf, 4, 5, fp) reads?
+A:5 items of 4 bytes each
+B:4 items of 5 bytes
+C:20 characters
+D:4 bytes total
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf() writes formatted output to?
+A:A file
+B:Console
+C:Memory
+D:Array
+ANS:A
+---
+TYPE:MCQ
+Q:fscanf() reads formatted input from?
+A:A file
+B:Console
+C:Keyboard
+D:Memory
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf() is similar to printf() but works with?
+A:File instead of stdout
+B:Memory
+C:String
+D:Array
+ANS:A
+---
+TYPE:MCQ
+Q:fscanf() is similar to scanf() but reads from?
+A:File instead of stdin
+B:Console
+C:String
+D:Memory
+ANS:A
+---
+TYPE:FILL
+Q:Formatted writing to file uses ___ function
+ANS:fprintf
+---
+TYPE:FILL
+Q:Formatted reading from file uses ___ function
+ANS:fscanf
+---
+TYPE:MCQ
+Q:Correct syntax for fprintf?
+A:fprintf(fp,"%d",x);
+B:fprintf("%d",x,fp);
+C:print(fp,x);
+D:fprintf(x,fp);
+ANS:A
+---
+TYPE:MCQ
+Q:Correct syntax for fscanf?
+A:fscanf(fp,"%d",&x);
+B:fscanf("%d",&x,fp);
+C:fscanf(fp,x);
+D:scan(fp,"%d",x);
+ANS:A
+---
+TYPE:OUTPUT
+Q:FILE*f=fopen("t.txt","w");fprintf(f,"%d",42);fclose(f);printf("done");
+ANS:done
+---
+TYPE:MCQ
+Q:fprintf to stdout is equivalent to?
+A:printf
+B:scanf
+C:fgets
+D:fputs
+ANS:A
+---
+TYPE:MCQ
+Q:fgets() reads?
+A:A line from a file
+B:A character from a file
+C:Binary data
+D:Formatted data
+ANS:A
+---
+TYPE:MCQ
+Q:fputs() writes?
+A:A string to a file
+B:A character to a file
+C:Binary data
+D:Formatted data
+ANS:A
+---
+TYPE:MCQ
+Q:fgets(str, n, fp) reads at most?
+A:n-1 characters
+B:n characters
+C:n+1 characters
+D:Unlimited
+ANS:A
+---
+TYPE:MCQ
+Q:fgets returns?
+A:str pointer on success, NULL on EOF/error
+B:NULL always
+C:int
+D:EOF
+ANS:A
+---
+TYPE:FILL
+Q:To read a line from a file, use ___ function
+ANS:fgets
+---
+TYPE:FILL
+Q:To write a string to a file, use ___ function
+ANS:fputs
+---
+TYPE:MCQ
+Q:fgets includes the newline character in the buffer?
+A:Yes
+B:No
+C:Only for text files
+D:Only for binary
+ANS:A
+---
+TYPE:MCQ
+Q:fputs returns?
+A:Non-negative on success, EOF on error
+B:0 always
+C:NULL
+D:1
+ANS:A
+---
+TYPE:MCQ
+Q:fgetc() reads?
+A:Single character from file
+B:Line from file
+C:Binary block
+D:Formatted data
+ANS:A
+---
+TYPE:MCQ
+Q:fputc() writes?
+A:Single character to file
+B:Line to file
+C:Binary block
+D:Formatted data
+ANS:A
+---
+TYPE:MCQ
+Q:getc() is similar to?
+A:fgetc()
+B:fgets()
+C:fscanf()
+D:fread()
+ANS:A
+---
+TYPE:MCQ
+Q:fgetc() returns EOF when?
+A:End of file or error
+B:Beginning of file
+C:Middle of file
+D:Always
+ANS:A
+---
+TYPE:FILL
+Q:To read one character from a file use ___
+ANS:fgetc
+---
+TYPE:FILL
+Q:To write one character to a file use ___
+ANS:fputc
+---
+TYPE:OUTPUT
+Q:FILE*f=fopen("t.txt","w");fputc('Z',f);fclose(f);printf("ok");
+ANS:ok
+---
+TYPE:MCQ
+Q:fgetc returns int (not char) because?
+A:It must be able to return EOF which is -1
+B:Char is too small
+C:Int is faster
+D:C standard requirement
+ANS:A
+---
+TYPE:MCQ
+Q:fseek() is used to?
+A:Move file position indicator
+B:Read from file
+C:Write to file
+D:Close file
+ANS:A
+---
+TYPE:MCQ
+Q:ftell() returns?
+A:Current position in file
+B:File size
+C:NULL
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:rewind() moves file pointer to?
+A:Beginning of file
+B:End of file
+C:Middle of file
+D:Current position
+ANS:A
+---
+TYPE:MCQ
+Q:SEEK_SET in fseek means offset from?
+A:Beginning of file
+B:Current position
+C:End of file
+D:NULL
+ANS:A
+---
+TYPE:MCQ
+Q:SEEK_CUR in fseek means offset from?
+A:Current position
+B:Beginning
+C:End
+D:Middle
+ANS:A
+---
+TYPE:MCQ
+Q:SEEK_END in fseek means offset from?
+A:End of file
+B:Beginning
+C:Current
+D:Middle
+ANS:A
+---
+TYPE:FILL
+Q:To move file position to beginning, use ___ function
+ANS:rewind
+---
+TYPE:FILL
+Q:ftell returns the ___ position in the file
+ANS:current
+---
+TYPE:MCQ
+Q:fseek(fp, 0, SEEK_END); ftell(fp); gives?
+A:File size
+B:0
+C:EOF
+D:-1
+ANS:A
+---
+TYPE:MCQ
+Q:fseek() returns?
+A:0 on success, non-zero on failure
+B:EOF on success
+C:NULL on failure
+D:1 always
+ANS:A
+---
+TYPE:FILL
+Q:fseek parameters are: file pointer, offset, and ___
+ANS:origin/whence
+---
+TYPE:MCQ
+Q:feof() is used to?
+A:Check if end of file is reached
+B:Check file error
+C:Open file
+D:Close file
+ANS:A
+---
+TYPE:MCQ
+Q:feof() returns?
+A:Non-zero if EOF, 0 otherwise
+B:NULL on EOF
+C:EOF always
+D:0 always
+ANS:A
+---
+TYPE:MCQ
+Q:ferror() is used to?
+A:Check if a file error occurred
+B:Open file
+C:Read file
+D:Close file
+ANS:A
+---
+TYPE:MCQ
+Q:ferror() returns?
+A:Non-zero if error, 0 otherwise
+B:NULL
+C:EOF
+D:1 always
+ANS:A
+---
+TYPE:FILL
+Q:To detect end of file, use ___ function
+ANS:feof
+---
+TYPE:FILL
+Q:To detect file error, use ___ function
+ANS:ferror
+---
+TYPE:MCQ
+Q:clearerr() is used to?
+A:Clear EOF and error flags
+B:Open file
+C:Close file
+D:Delete file
+ANS:A
+---
+TYPE:MCQ
+Q:Best practice to detect EOF while reading with fgetc?
+A:Compare return value to EOF
+B:Use feof() in loop condition only
+C:Use ferror()
+D:None
+ANS:A
+---
+TYPE:MCQ
+Q:Which of these can be stored in a structure?
+A:Arrays, pointers, other structures
+B:Only primitive types
+C:Only same type
+D:Only numbers
+ANS:A
+---
+TYPE:MCQ
+Q:Can functions be members of a structure in C?
+A:No
+B:Yes
+C:Only in C++
+D:Only in C99
+ANS:A
+---
+TYPE:MCQ
+Q:Bit fields in structures are used to?
+A:Save memory by limiting bit usage
+B:Speed up access
+C:Store float values
+D:Create unions
+ANS:A
+---
+TYPE:MCQ
+Q:struct s{int x:3;}; x can hold values?
+A:-4 to 3
+B:0 to 7
+C:0 to 3
+D:-3 to 3
+ANS:A
+---
+TYPE:MCQ
+Q:Can you compare two structures using == in C?
+A:No, must compare member by member
+B:Yes
+C:Only for pointers
+D:Only in C11
+ANS:A
+---
+TYPE:MCQ
+Q:Passing a large structure to a function by value?
+A:Creates a copy (expensive)
+B:Passes reference
+C:Passes pointer
+D:Is not allowed
+ANS:A
+---
+TYPE:MCQ
+Q:To avoid copying, pass structure to function as?
+A:Pointer
+B:Value
+C:Return
+D:Global
+ANS:A
+---
+TYPE:FILL
+Q:Bit fields in structures are declared using ___ after member name
+ANS:colon (:)
+---
+TYPE:MCQ
+Q:Can a structure be returned from a function?
+A:Yes
+B:No
+C:Only pointer
+D:Only in C99
+ANS:A
+---
+TYPE:MCQ
+Q:Structure padding is done by compiler to?
+A:Align data on memory boundaries
+B:Save memory
+C:Speed up I/O
+D:Reduce size
+ANS:A
+---
+TYPE:MCQ
+Q:__attribute__((packed)) removes?
+A:Structure padding
+B:Member access
+C:Pointer support
+D:Union
+ANS:A
+---
+TYPE:MCQ
+Q:Which function is used to copy blocks of memory?
+A:memcpy()
+B:strcpy()
+C:copy()
+D:memmove()
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int a;int b;}x={3,4};printf("%d",x.a+x.b);
+ANS:7
+---
+TYPE:OUTPUT
+Q:union u{int i;float f;}x;x.i=0;printf("%d",x.i);
+ANS:0
+---
+TYPE:OUTPUT
+Q:struct s{int n;}a[3]={{1},{2},{3}};int s2=0;for(int i=0;i<3;i++)s2+=a[i].n;printf("%d",s2);
+ANS:6
+---
+TYPE:MCQ
+Q:fprintf(stderr, ...) writes to?
+A:Standard error stream
+B:Standard output
+C:File
+D:Memory
+ANS:A
+---
+TYPE:MCQ
+Q:stdin is?
+A:Standard input file pointer
+B:Standard output file pointer
+C:Standard error
+D:File pointer
+ANS:A
+---
+TYPE:MCQ
+Q:stdout is?
+A:Standard output file pointer
+B:Standard input
+C:Standard error
+D:Memory pointer
+ANS:A
+---
+TYPE:MCQ
+Q:stderr is?
+A:Standard error file pointer
+B:Standard input
+C:Standard output
+D:File pointer
+ANS:A
+---
+TYPE:MCQ
+Q:Which file mode allows both reading and writing without truncating?
+A:r+
+B:w+
+C:a+
+D:rw
+ANS:A
+---
+TYPE:MCQ
+Q:tmpfile() creates?
+A:Temporary file deleted on close
+B:Permanent file
+C:Binary file
+D:Encrypted file
+ANS:A
+---
+TYPE:MCQ
+Q:remove() function is used to?
+A:Delete a file
+B:Open file
+C:Read file
+D:Close file
+ANS:A
+---
+TYPE:MCQ
+Q:rename() function is used to?
+A:Rename or move a file
+B:Open file
+C:Copy file
+D:Delete file
+ANS:A
+---
+TYPE:FILL
+Q:To delete a file in C, use ___ function
+ANS:remove
+---
+TYPE:FILL
+Q:To rename a file in C, use ___ function
+ANS:rename
+---
+TYPE:MCQ
+Q:Which is NOT a valid file open mode?
+A:x
+B:r
+C:w
+D:a
+ANS:A
+---
+TYPE:MCQ
+Q:File input/output in C is?
+A:Buffered I/O
+B:Unbuffered always
+C:Depends on function
+D:Not possible
+ANS:A
+---
+TYPE:MCQ
+Q:setvbuf() is used to?
+A:Control file buffering
+B:Open file
+C:Close file
+D:Read file
+ANS:A
+---
+TYPE:MCQ
+Q:Line buffered mode means?
+A:Buffer flushed on newline
+B:Buffer always full
+C:Never flushed
+D:Flushed on close
+ANS:A
+---
+TYPE:MCQ
+Q:Structure can be used to create?
+A:Linked lists, trees, graphs
+B:Only arrays
+C:Only stacks
+D:Only queues
+ANS:A
+---
+TYPE:MCQ
+Q:sizeof(struct{}) in C is?
+A:Implementation defined
+B:0
+C:1
+D:4
+ANS:A
+---
+TYPE:MCQ
+Q:Self-referential structure is used in?
+A:Linked list implementation
+B:Array sorting
+C:File I/O
+D:Union declaration
+ANS:A
+---
+TYPE:MCQ
+Q:In C, structure assignment x = y (same struct type) performs?
+A:Member-wise copy
+B:Pointer copy
+C:Reference copy
+D:Address copy
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following shows correct pointer to struct initialization?
+A:struct s *p = &x;
+B:struct s *p = x;
+C:struct s p = &x;
+D:*struct s p = &x;
+ANS:A
+---
+TYPE:FILL
+Q:The -> operator dereferences a pointer and accesses a ___
+ANS:member
+---
+TYPE:MCQ
+Q:fopen with mode "w" on an existing file?
+A:Truncates (erases) the file
+B:Appends to file
+C:Returns NULL
+D:Reads file
+ANS:A
+---
+TYPE:MCQ
+Q:File position after fopen with mode "a"?
+A:End of file
+B:Beginning of file
+C:Middle of file
+D:Undefined
+ANS:A
+---
+TYPE:MCQ
+Q:File position after fopen with mode "r"?
+A:Beginning of file
+B:End of file
+C:Middle
+D:Undefined
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf returns?
+A:Number of characters written, negative on error
+B:0 always
+C:NULL
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:fscanf returns?
+A:Number of items read, EOF on error
+B:0 always
+C:NULL
+D:1
+ANS:A
+---
+TYPE:MCQ
+Q:Which reads entire file content efficiently?
+A:fread with large buffer
+B:fgetc in loop
+C:fgets with small buffer
+D:fscanf
+ANS:A
+---
+TYPE:MCQ
+Q:Text mode vs binary mode in file opening?
+A:Text translates newlines, binary does not
+B:Both are same
+C:Binary translates newlines
+D:Text reads faster
+ANS:A
+---
+TYPE:FILL
+Q:Reading a whole structure from a binary file uses ___ function
+ANS:fread
+---
+TYPE:FILL
+Q:Writing a whole structure to a binary file uses ___ function
+ANS:fwrite
+---
+TYPE:MCQ
+Q:A file opened with "w+" mode can?
+A:Read and write (file truncated)
+B:Only read
+C:Only write
+D:Append only
+ANS:A
+---
+TYPE:MCQ
+Q:What is a stream in C file handling?
+A:Sequence of data flowing between program and file
+B:A type of variable
+C:A function
+D:A structure
+ANS:A
+---
+TYPE:MCQ
+Q:putchar(c) is equivalent to?
+A:fputc(c, stdout)
+B:fputc(c, stdin)
+C:fgetc(stdout)
+D:fprintf(stdout)
+ANS:A
+---
+TYPE:MCQ
+Q:getchar() is equivalent to?
+A:fgetc(stdin)
+B:fgetc(stdout)
+C:fputc(stdin)
+D:fscanf(stdin)
+ANS:A
+---
+TYPE:MCQ
+Q:Which function is used to print to console?
+A:printf
+B:fprintf
+C:fwrite
+D:fputc
+ANS:A
+---
+TYPE:MCQ
+Q:rewind(fp) is equivalent to?
+A:fseek(fp,0,SEEK_SET)
+B:fseek(fp,0,SEEK_END)
+C:fseek(fp,0,SEEK_CUR)
+D:ftell(fp)
+ANS:A
+---
+TYPE:MCQ
+Q:FILE structure is defined in?
+A:stdio.h
+B:stdlib.h
+C:string.h
+D:file.h
+ANS:A
+---
+TYPE:MCQ
+Q:How many files can a C program open simultaneously?
+A:Limited by FOPEN_MAX
+B:Unlimited
+C:Only 1
+D:Only 2
+ANS:A
+---
+TYPE:FILL
+Q:FOPEN_MAX is the maximum number of ___ open simultaneously
+ANS:files
+---
+TYPE:MCQ
+Q:fgets reads until?
+A:newline, EOF, or n-1 chars
+B:Only EOF
+C:Only newline
+D:Fixed bytes
+ANS:A
+---
+TYPE:MCQ
+Q:Which is faster for reading large files?
+A:fread (binary)
+B:fgetc (char by char)
+C:fscanf
+D:fgets
+ANS:A
+---
+TYPE:MCQ
+Q:Buffered I/O means?
+A:Data collected in buffer before I/O operation
+B:Direct I/O
+C:No memory used
+D:Faster than unbuffered
+ANS:A
+---
+TYPE:MCQ
+Q:Which function removes leading/trailing whitespace from file read?
+A:None (trim manually)
+B:fgets
+C:fscanf
+D:fgetc
+ANS:A
+---
+TYPE:MCQ
+Q:struct s{int a[5];}; sizeof(s) = ?
+A:20 bytes
+B:5 bytes
+C:4 bytes
+D:25 bytes
+ANS:A
+---
+TYPE:MCQ
+Q:Can union have a constructor in C?
+A:No, C has no constructors
+B:Yes
+C:Only in C99
+D:Only with typedef
+ANS:A
+---
+TYPE:MCQ
+Q:Which is valid union declaration?
+A:union u{int a; float b;};
+B:union{int a};
+C:union u int a;
+D:union int u{a};
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int x;int y;}a={1,2},b;b=a;printf("%d",b.x);
+ANS:1
+---
+TYPE:OUTPUT
+Q:struct s{int n;};struct s x;x.n=50;printf("%d",x.n);
+ANS:50
+---
+TYPE:OUTPUT
+Q:union u{int a;char b;};union u x;x.b='B';printf("%d",x.b);
+ANS:66
+---
+TYPE:MCQ
+Q:which C standard introduced designated initializers for struct?
+A:C99
+B:C89
+C:C11
+D:C17
+ANS:A
+---
+TYPE:MCQ
+Q:Flexible array member in structure is declared as?
+A:int arr[];
+B:int arr[0];
+C:int *arr;
+D:int arr[1];
+ANS:A
+---
+TYPE:MCQ
+Q:A structure containing a union is?
+A:Valid in C
+B:Invalid
+C:Only in C++
+D:Only in C11
+ANS:A
+---
+TYPE:MCQ
+Q:union inside struct allows?
+A:Shared memory within struct members
+B:Separate memory
+C:Pointer access
+D:Array access
+ANS:A
+---
+TYPE:FILL
+Q:A structure pointer is incremented by the ___ of the structure
+ANS:size
+---
+TYPE:MCQ
+Q:When struct pointer is incremented by 1, it moves by?
+A:sizeof(struct) bytes
+B:1 byte
+C:4 bytes
+D:8 bytes
+ANS:A
+---
+TYPE:MCQ
+Q:Can you have an array of unions?
+A:Yes
+B:No
+C:Only in C99
+D:Only in C11
+ANS:A
+---
+TYPE:MCQ
+Q:FILE *stdin, *stdout, *stderr are?
+A:Pre-opened file pointers
+B:User-defined
+C:Function pointers
+D:Macros
+ANS:A
+---
+TYPE:MCQ
+Q:printf() internally uses?
+A:stdout file pointer
+B:stderr
+C:stdin
+D:User file
+ANS:A
+---
+TYPE:MCQ
+Q:scanf() internally uses?
+A:stdin file pointer
+B:stdout
+C:stderr
+D:User file
+ANS:A
+---
+TYPE:MCQ
+Q:perror() prints error message to?
+A:stderr
+B:stdout
+C:File
+D:Console only
+ANS:A
+---
+TYPE:FILL
+Q:The ___ function prints a system error message to stderr
+ANS:perror
+---
+TYPE:MCQ
+Q:fopen mode "r" requires file to?
+A:Already exist
+B:Not exist
+C:Be empty
+D:Be binary
+ANS:A
+---
+TYPE:MCQ
+Q:If fopen fails, program should?
+A:Check for NULL and handle error
+B:Continue normally
+C:Exit immediately
+D:Ignore error
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the correct way to check fopen success?
+A:if(fp==NULL){handle error}
+B:if(fp==0)
+C:if(!fopen)
+D:if(fp==EOF)
+ANS:A
+---
+TYPE:MCQ
+Q:ftell() failure returns?
+A:-1L
+B:0
+C:NULL
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:fseek() with negative offset from SEEK_SET is?
+A:Undefined behavior
+B:Valid
+C:Returns error
+D:Moves to start
+ANS:A
+---
+TYPE:MCQ
+Q:rewind() differs from fseek(fp,0,SEEK_SET) in that?
+A:rewind also clears error indicators
+B:rewind is slower
+C:Both are identical
+D:rewind closes file
+ANS:A
+---
+TYPE:MCQ
+Q:sprintf() writes to?
+A:String buffer
+B:File
+C:Console
+D:Memory mapped file
+ANS:A
+---
+TYPE:MCQ
+Q:sscanf() reads from?
+A:String buffer
+B:File
+C:Console
+D:Keyboard
+ANS:A
+---
+TYPE:FILL
+Q:sprintf writes formatted output to a ___
+ANS:string (character array)
+---
+TYPE:FILL
+Q:sscanf reads formatted input from a ___
+ANS:string
+---
+TYPE:MCQ
+Q:Which is the correct way to write a struct to binary file?
+A:fwrite(&s, sizeof(s), 1, fp);
+B:fprintf(fp, s);
+C:fputs(&s, fp);
+D:fputc(s, fp);
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the correct way to read a struct from binary file?
+A:fread(&s, sizeof(s), 1, fp);
+B:fscanf(fp, s);
+C:fgets(&s, fp);
+D:fgetc(fp);
+ANS:A
+---
+TYPE:MCQ
+Q:A structure with pointer members: when saved to binary file, pointers?
+A:Become invalid when file is re-read
+B:Are saved correctly
+C:Are ignored
+D:Cause compile error
+ANS:A
+---
+TYPE:MCQ
+Q:To save pointer-based data to file correctly, you should?
+A:Serialize/flatten the data
+B:Save pointer directly
+C:Use fprintf
+D:Use fwrite with pointer
+ANS:A
+---
+TYPE:MCQ
+Q:Which is true about file buffering?
+A:fflush forces buffer to be written to disk
+B:fclose doesn't flush
+C:fopen flushes
+D:fread flushes
+ANS:A
+---
+TYPE:FILL
+Q:fflush forces the ___ to be written to disk
+ANS:output buffer
+---
+TYPE:MCQ
+Q:Difference between text and binary file in Windows?
+A:Text mode converts \n to \r\n
+B:No difference
+C:Binary is faster
+D:Text is faster
+ANS:A
+---
+TYPE:MCQ
+Q:Portable code should use binary mode for?
+A:Structured data (structs, ints)
+B:Text strings
+C:Config files
+D:Log files
+ANS:A
+---
+TYPE:MCQ
+Q:Which function copies a string to file?
+A:fputs()
+B:fwrite()
+C:fprintf()
+D:fputc()
+ANS:A
+---
+TYPE:MCQ
+Q:fgets() vs gets() - which is safer?
+A:fgets() (bounds checking)
+B:gets()
+C:Both same
+D:Depends on input
+ANS:A
+---
+TYPE:MCQ
+Q:gets() is?
+A:Deprecated/removed (unsafe)
+B:Safe
+C:Recommended
+D:Standard
+ANS:A
+---
+TYPE:MCQ
+Q:fread returns 0 when?
+A:EOF or error
+B:Success
+C:Middle of file
+D:File not opened
+ANS:A
+---
+TYPE:MCQ
+Q:Which is correct to count lines in a file?
+A:Count newline characters
+B:Count bytes
+C:Count words
+D:Count spaces
+ANS:A
+---
+TYPE:OUTPUT
+Q:int x=5;FILE*f=fopen("t.txt","w");fprintf(f,"%d",x);fclose(f);printf("written");
+ANS:written
+---
+TYPE:MCQ
+Q:File handle and file pointer mean?
+A:Same thing in C
+B:Different things
+C:File handle is int, pointer is FILE*
+D:Platform dependent
+ANS:A
+---
+TYPE:MCQ
+Q:Which mode allows appending binary data?
+A:ab
+B:rb
+C:wb
+D:r+b
+ANS:A
+---
+TYPE:FILL
+Q:Opening a file in ___ mode positions the pointer at the end
+ANS:append (a)
+---
+TYPE:MCQ
+Q:Can you open a file for both reading and binary writing?
+A:Yes, use r+b or rb+
+B:No
+C:Only text
+D:Only binary
+ANS:A
+---
+TYPE:MCQ
+Q:To check if a file exists without opening it, use?
+A:Access system call or try fopen
+B:FILE exists()
+C:checkfile()
+D:filexist()
+ANS:A
+---
+TYPE:MCQ
+Q:What does the C standard say about maximum filename length?
+A:Implementation defined (FILENAME_MAX)
+B:256 always
+C:128 always
+D:Unlimited
+ANS:A
+---
+TYPE:FILL
+Q:FILENAME_MAX gives the maximum ___ length
+ANS:filename
+---
+TYPE:MCQ
+Q:struct{int a;char b;int c;}; Size with padding (assuming 4-byte alignment)?
+A:12 bytes
+B:9 bytes
+C:8 bytes
+D:6 bytes
+ANS:A
+---
+TYPE:MCQ
+Q:#pragma pack(1) forces?
+A:No padding in structure
+B:Maximum padding
+C:Standard padding
+D:Random padding
+ANS:A
+---
+TYPE:MCQ
+Q:offsetof macro gives?
+A:Byte offset of member in structure
+B:Size of structure
+C:Size of member
+D:Pointer to member
+ANS:A
+---
+TYPE:FILL
+Q:offsetof macro is defined in ___
+ANS:stddef.h
+---
+TYPE:MCQ
+Q:Can two structures of different types be assigned to each other?
+A:No
+B:Yes
+C:Only if same size
+D:Only with cast
+ANS:A
+---
+TYPE:MCQ
+Q:memset() on a structure?
+A:Sets all bytes to given value
+B:Copies structure
+C:Frees structure
+D:Allocates structure
+ANS:A
+---
+TYPE:MCQ
+Q:memcmp() compares?
+A:Two memory blocks byte by byte
+B:Two structures by value
+C:Two strings
+D:Two pointers
+ANS:A
+---
+TYPE:MCQ
+Q:Linked list node is typically implemented as?
+A:Self-referential structure
+B:Array
+C:Union
+D:File
+ANS:A
+---
+TYPE:MCQ
+Q:Stack can be implemented using?
+A:Array of structures or linked list of structures
+B:Only arrays
+C:Only union
+D:Only pointers
+ANS:A
+---
+TYPE:MCQ
+Q:Binary tree node is implemented as?
+A:Structure with two pointers
+B:Array
+C:Union
+D:File pointer
+ANS:A
+---
+TYPE:FILL
+Q:A linked list node contains data and a ___ to the next node
+ANS:pointer
+---
+TYPE:MCQ
+Q:FILE* can be passed to a function?
+A:Yes, as parameter
+B:No
+C:Only as global
+D:Only as return value
+ANS:A
+---
+TYPE:MCQ
+Q:Opening same file twice for writing?
+A:Behavior is implementation defined
+B:Always works
+C:Always fails
+D:Creates two files
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf and printf differ in?
+A:fprintf takes FILE* as first parameter
+B:fprintf is faster
+C:printf takes FILE*
+D:No difference
+ANS:A
+---
+TYPE:MCQ
+Q:fscanf and scanf differ in?
+A:fscanf takes FILE* as first parameter
+B:scanf takes FILE*
+C:fscanf is safer
+D:No difference
+ANS:A
+---
+TYPE:MCQ
+Q:Which function reads a line safely with size limit?
+A:fgets()
+B:gets()
+C:scanf()
+D:getchar()
+ANS:A
+---
+TYPE:MCQ
+Q:To read integers from a file line by line, best approach?
+A:fgets + sscanf
+B:fscanf directly
+C:fgetc in loop
+D:fread
+ANS:A
+---
+TYPE:MCQ
+Q:EOF value is typically?
+A:-1
+B:0
+C:1
+D:256
+ANS:A
+---
+TYPE:FILL
+Q:EOF stands for ___
+ANS:End Of File
+---
+TYPE:MCQ
+Q:Can a C program write to stdout using fprintf?
+A:Yes, fprintf(stdout, ...)
+B:No
+C:Only printf
+D:Only puts
+ANS:A
+---
+TYPE:MCQ
+Q:Can a C program read from file using fscanf with stdin?
+A:Yes, that's same as scanf
+B:No
+C:Only for files
+D:Only binary
+ANS:A
+---
+TYPE:MCQ
+Q:Structure members are stored in memory in?
+A:Order of declaration
+B:Random order
+C:Reverse order
+D:Alphabetical order
+ANS:A
+---
+TYPE:MCQ
+Q:First member of structure is at offset?
+A:0
+B:1
+C:sizeof first member
+D:Depends on type
+ANS:A
+---
+TYPE:FILL
+Q:The first member of a structure is always at offset ___
+ANS:0
+---
+TYPE:MCQ
+Q:Union members all start at offset?
+A:0
+B:Different offsets
+C:Depends on type
+D:1
+ANS:A
+---
+TYPE:MCQ
+Q:Difference between fwrite and fprintf for numbers?
+A:fwrite stores binary, fprintf stores text
+B:Both store binary
+C:Both store text
+D:No difference
+ANS:A
+---
+TYPE:MCQ
+Q:printf("%p", &struct_var) prints?
+A:Address of structure
+B:Value of structure
+C:0
+D:NULL
+ANS:A
+---
+TYPE:MCQ
+Q:Can struct variable be initialized with = {0}?
+A:Yes, sets all members to zero
+B:No
+C:Only in C11
+D:Only global
+ANS:A
+---
+TYPE:FILL
+Q:Initializing a struct with ={0} sets all members to ___
+ANS:zero
+---
+TYPE:MCQ
+Q:Which is fastest way to zero-initialize a struct?
+A:memset(&s, 0, sizeof(s)) or = {0}
+B:Loop through members
+C:Assign each member
+D:Use calloc
+ANS:A
+---
+TYPE:MCQ
+Q:calloc vs malloc for struct allocation?
+A:calloc zero-initializes, malloc doesn't
+B:malloc zero-initializes
+C:Both zero-initialize
+D:Neither zero-initializes
+ANS:A
+---
+TYPE:MCQ
+Q:A structure can be initialized at global scope?
+A:Yes
+B:No
+C:Only in C99
+D:Only for int members
+ANS:A
+---
+TYPE:MCQ
+Q:Local struct variable without initialization has?
+A:Garbage values
+B:Zero values
+C:NULL values
+D:Undefined but 0
+ANS:A
+---
+TYPE:MCQ
+Q:Global struct variable without initialization has?
+A:Zero values
+B:Garbage values
+C:NULL values
+D:Random
+ANS:A
+---
+TYPE:FILL
+Q:Uninitialized global struct members are set to ___
+ANS:zero
+---
+TYPE:MCQ
+Q:Which of the following is a correct nested structure?
+A:struct A{int x; struct B{int y;} b;};
+B:struct A{struct B;};
+C:nested A B{int x;};
+D:struct{struct};
+ANS:A
+---
+TYPE:MCQ
+Q:Pointer arithmetic on struct pointer increments by?
+A:Size of the struct
+B:1 byte
+C:4 bytes
+D:Size of first member
+ANS:A
+---
+TYPE:MCQ
+Q:Can a structure contain a pointer to itself?
+A:Yes (self-referential)
+B:No
+C:Only in C++
+D:Only with typedef
+ANS:A
+---
+TYPE:MCQ
+Q:Which is true about structure assignment in C?
+A:It performs a shallow copy
+B:It performs a deep copy
+C:It copies only pointers
+D:It is not allowed
+ANS:A
+---
+TYPE:MCQ
+Q:Shallow copy of structure with pointer members means?
+A:Pointer addresses are copied, not pointed data
+B:All data is copied
+C:New memory is allocated
+D:Pointers become NULL
+ANS:A
+---
+TYPE:MCQ
+Q:To perform deep copy of a structure with pointer members?
+A:Manually allocate and copy each pointed data
+B:Use memcpy
+C:Use structure assignment
+D:Use fwrite
+ANS:A
+---
+TYPE:MCQ
+Q:Which pragma is used to set structure alignment?
+A:#pragma pack
+B:#pragma align
+C:#pragma struct
+D:#pragma member
+ANS:A
+---
+TYPE:MCQ
+Q:Structure padding is controlled by compiler to ensure?
+A:Efficient memory access
+B:Smaller size
+C:Faster I/O
+D:Less code
+ANS:A
+---
+TYPE:MCQ
+Q:In a struct, if int follows char, padding of ___ bytes may be added
+A:3
+B:1
+C:0
+D:4
+ANS:A
+---
+TYPE:MCQ
+Q:To check member offset in a structure use?
+A:offsetof() macro
+B:sizeof()
+C:printf()
+D:malloc()
+ANS:A
+---
+TYPE:FILL
+Q:To suppress structure padding use #pragma ___
+ANS:pack(1)
+---
+TYPE:MCQ
+Q:Can a function pointer be a member of a structure?
+A:Yes
+B:No
+C:Only in C11
+D:Only with typedef
+ANS:A
+---
+TYPE:MCQ
+Q:struct s *p = malloc(sizeof *p); is preferred over malloc(sizeof(struct s)) because?
+A:Uses actual type, avoids errors if type changes
+B:Faster
+C:Required by C99
+D:No difference
+ANS:A
+---
+TYPE:MCQ
+Q:Which is NOT a valid way to initialize structure pointer?
+A:struct s *p = struct s();
+B:struct s *p = &x;
+C:struct s *p = malloc(sizeof *p);
+D:struct s *p = NULL;
+ANS:A
+---
+TYPE:MCQ
+Q:What is a forward declaration of structure?
+A:Declaring struct tag before full definition
+B:Defining all members
+C:Using typedef
+D:Using union
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int x;int y;}a,b;a.x=5;a.y=3;b=a;printf("%d%d",b.x,b.y);
+ANS:53
+---
+TYPE:OUTPUT
+Q:struct s{float f;}x={1.5};printf("%.1f",x.f);
+ANS:1.5
+---
+TYPE:FILL
+Q:Structure template defines the ___ and types of its members
+ANS:names
+---
+TYPE:MCQ
+Q:Can you declare a variable of incomplete structure type?
+A:No, only pointer to it
+B:Yes
+C:Only in C11
+D:Only with void
+ANS:A
+---
+TYPE:MCQ
+Q:Typedef for structure: typedef struct s{int x;} S; then S y; means?
+A:y is a variable of struct s
+B:y is a pointer
+C:y is a union
+D:y is invalid
+ANS:A
+---
+TYPE:MCQ
+Q:Union saves memory because?
+A:Members share same memory location
+B:Members are compressed
+C:Members are removed
+D:Members use less bits
+ANS:A
+---
+TYPE:MCQ
+Q:union u{char a[4]; int b;}; sizeof(u) = ?
+A:4
+B:1
+C:5
+D:8
+ANS:A
+---
+TYPE:MCQ
+Q:Which is a practical use of union?
+A:Type punning (reinterpreting bytes)
+B:Database storage
+C:File handling
+D:String manipulation
+ANS:A
+---
+TYPE:MCQ
+Q:Type punning via union is?
+A:Common in C, implementation-defined behavior
+B:Undefined always
+C:Perfectly defined
+D:Illegal
+ANS:A
+---
+TYPE:MCQ
+Q:union u{int i; float f;}; After u.f = 1.0; u.i is?
+A:Bit pattern of 1.0 as int
+B:1
+C:0
+D:Undefined in principle
+ANS:A
+---
+TYPE:MCQ
+Q:Can you initialize a union with designated initializer?
+A:Yes: union u x = {.b = 5};
+B:No
+C:Only first member
+D:Only in C99
+ANS:A
+---
+TYPE:MCQ
+Q:Anonymous union members can be accessed?
+A:Directly without union variable name
+B:Only through pointer
+C:Only through structure
+D:Not at all
+ANS:A
+---
+TYPE:MCQ
+Q:union u{int a; double b;}; sizeof(u) = ?
+A:8
+B:4
+C:12
+D:16
+ANS:A
+---
+TYPE:FILL
+Q:Unions are commonly used in ___ systems to save memory
+ANS:embedded
+---
+TYPE:MCQ
+Q:Which is a valid use of union?
+A:Storing either an int or float in same location
+B:Storing both int and float simultaneously
+C:Storing strings
+D:File buffering
+ANS:A
+---
+TYPE:MCQ
+Q:After union u x; x.a = 10; accessing x.b (different type) is?
+A:Implementation-defined / potentially undefined
+B:Always valid
+C:Always 10
+D:Always 0
+ANS:A
+---
+TYPE:MCQ
+Q:Union can be used to?
+A:Inspect byte representation of data types
+B:Only store integers
+C:Only store floats
+D:Only store characters
+ANS:A
+---
+TYPE:MCQ
+Q:Can union be passed to a function by value?
+A:Yes
+B:No
+C:Only pointer
+D:Only in C99
+ANS:A
+---
+TYPE:FILL
+Q:The keyword for declaring a union is ___
+ANS:union
+---
+TYPE:MCQ
+Q:sizeof union is the size of its?
+A:Largest member (with alignment padding)
+B:Sum of all members
+C:Smallest member
+D:First member
+ANS:A
+---
+TYPE:OUTPUT
+Q:union u{int a;char b[4];}x;x.a=0x41424344;printf("%c",x.b[3]);
+ANS:A
+---
+TYPE:MCQ
+Q:Which function reads exactly n bytes from a file?
+A:fread
+B:fgetc in loop
+C:fgets
+D:fscanf
+ANS:A
+---
+TYPE:MCQ
+Q:fread(buf, 1, 100, fp) reads up to?
+A:100 bytes
+B:1 byte
+C:100 items of 1 byte (100 bytes)
+D:Depends
+ANS:C
+---
+TYPE:MCQ
+Q:fwrite returns fewer items than requested when?
+A:Write error or disk full
+B:Always
+C:Never
+D:File not open
+ANS:A
+---
+TYPE:MCQ
+Q:ftell on a text-mode file?
+A:May not give meaningful byte offset on all platforms
+B:Always gives byte offset
+C:Returns -1
+D:Returns 0
+ANS:A
+---
+TYPE:MCQ
+Q:Which function is used to unread a character back to file?
+A:ungetc()
+B:fputc()
+C:fseek()
+D:rewind()
+ANS:A
+---
+TYPE:FILL
+Q:To push a character back to input stream, use ___
+ANS:ungetc
+---
+TYPE:MCQ
+Q:ungetc guarantees?
+A:At least one character can be pushed back
+B:Unlimited push back
+C:No push back
+D:Only for binary files
+ANS:A
+---
+TYPE:MCQ
+Q:Text file in C - each line ends with?
+A:\n (LF) internally, platform may differ
+B:\r\n always
+C:\r always
+D:Nothing
+ANS:A
+---
+TYPE:MCQ
+Q:Reading binary file written on different endian machine?
+A:May give wrong values without byte-swapping
+B:Always correct
+C:Automatically converted
+D:Not possible
+ANS:A
+---
+TYPE:MCQ
+Q:Endianness affects?
+A:Binary file portability
+B:Text file portability
+C:Both equally
+D:Neither
+ANS:A
+---
+TYPE:MCQ
+Q:Which is correct to open binary file for reading?
+A:fopen("file", "rb")
+B:fopen("file", "binary")
+C:fopen("file", "b")
+D:fopen("file", "r")
+ANS:A
+---
+TYPE:MCQ
+Q:Structured file means?
+A:File with fixed-size records
+B:File with text lines
+C:File with JSON
+D:File with XML
+ANS:A
+---
+TYPE:MCQ
+Q:Random access in file means?
+A:Reading/writing at any position
+B:Reading sequentially only
+C:Writing only
+D:Opening only
+ANS:A
+---
+TYPE:MCQ
+Q:Sequential access means?
+A:Reading file from start to end in order
+B:Random jumping
+C:Writing only
+D:Closing and reopening
+ANS:A
+---
+TYPE:FILL
+Q:fseek with SEEK_END origin moves relative to the ___ of file
+ANS:end
+---
+TYPE:MCQ
+Q:To append to a binary file use mode?
+A:ab
+B:rb
+C:wb
+D:r+b
+ANS:A
+---
+TYPE:MCQ
+Q:File opened with "a" mode: fseek to beginning then write?
+A:Write still goes to end (append behavior)
+B:Write goes to beginning
+C:Error occurs
+D:File is truncated
+ANS:A
+---
+TYPE:MCQ
+Q:BUFSIZ is?
+A:Default buffer size for file I/O
+B:Maximum file size
+C:Maximum filename length
+D:Minimum buffer size
+ANS:A
+---
+TYPE:FILL
+Q:BUFSIZ macro gives the default ___ for file I/O
+ANS:buffer size
+---
+TYPE:MCQ
+Q:Unbuffered I/O in C is done using?
+A:setbuf(fp, NULL)
+B:Normal fopen
+C:fflush
+D:rewind
+ANS:A
+---
+TYPE:MCQ
+Q:setbuf(fp, NULL) sets file to?
+A:Unbuffered mode
+B:Line buffered
+C:Fully buffered
+D:Default buffered
+ANS:A
+---
+TYPE:MCQ
+Q:Which is NOT a standard stream in C?
+A:stdfile
+B:stdin
+C:stdout
+D:stderr
+ANS:A
+---
+TYPE:MCQ
+Q:tmpnam() generates?
+A:Temporary unique filename
+B:Temporary file
+C:Temporary directory
+D:Random string
+ANS:A
+---
+TYPE:FILL
+Q:tmpnam generates a unique ___ for a temporary file
+ANS:filename
+---
+TYPE:MCQ
+Q:fopen_s() is?
+A:Safer version of fopen (C11 bounds-checking)
+B:Faster fopen
+C:Binary fopen
+D:Deprecated fopen
+ANS:A
+---
+TYPE:MCQ
+Q:In C, files must be explicitly closed because?
+A:OS resource limits and data integrity
+B:C standard requires it
+C:Compiler requires it
+D:Memory management
+ANS:A
+---
+TYPE:MCQ
+Q:If program exits without fclose?
+A:Buffers may be flushed by atexit/exit, but not guaranteed
+B:All data is lost
+C:File is corrupted
+D:No effect
+ANS:A
+---
+TYPE:MCQ
+Q:atexit() registered function runs?
+A:When program exits normally
+B:On file open
+C:On file close
+D:On error
+ANS:A
+---
+TYPE:FILL
+Q:atexit() registers a function to be called at program ___
+ANS:exit/termination
+---
+TYPE:MCQ
+Q:Which is true about fprintf to a file?
+A:Flushes when buffer is full or fflush called
+B:Flushes every character
+C:Never flushes
+D:Flushes every line
+ANS:A
+---
+TYPE:MCQ
+Q:To write an integer in binary to file?
+A:fwrite(&n, sizeof(int), 1, fp)
+B:fprintf(fp,"%d",n)
+C:fputc(n,fp)
+D:fputs(n,fp)
+ANS:A
+---
+TYPE:MCQ
+Q:To read an integer in binary from file?
+A:fread(&n, sizeof(int), 1, fp)
+B:fscanf(fp,"%d",&n)
+C:fgetc(fp)
+D:fgets(n,fp)
+ANS:A
+---
+TYPE:MCQ
+Q:CSV file is best read with?
+A:fgets + strtok/sscanf
+B:fread
+C:fgetc
+D:fwrite
+ANS:A
+---
+TYPE:MCQ
+Q:To count total bytes in a file?
+A:fseek to end + ftell
+B:Count with fgetc
+C:Use fread
+D:Check filename
+ANS:A
+---
+TYPE:OUTPUT
+Q:FILE*f=fopen("t.txt","w");fputs("hello",f);fclose(f);printf("done");
+ANS:done
+---
+TYPE:MCQ
+Q:Which function provides formatted string from memory like printf to string?
+A:sprintf
+B:fprintf
+C:printf
+D:sscanf
+ANS:A
+---
+TYPE:MCQ
+Q:snprintf is safer than sprintf because?
+A:It limits output to n characters
+B:It is faster
+C:It handles files
+D:It formats differently
+ANS:A
+---
+TYPE:FILL
+Q:snprintf prevents buffer overflow by limiting output to ___ characters
+ANS:n
+---
+TYPE:MCQ
+Q:File locking in C standard library?
+A:Not supported (use OS-specific APIs)
+B:Supported via flock()
+C:Supported via fopen()
+D:Supported via fread()
+ANS:A
+---
+TYPE:MCQ
+Q:Which error code is set when fopen fails?
+A:errno
+B:ferror
+C:feof
+D:NULL
+ANS:A
+---
+TYPE:FILL
+Q:When fopen fails, ___ variable is set to indicate the error
+ANS:errno
+---
+TYPE:MCQ
+Q:perror() prints?
+A:errno-based error message to stderr
+B:Message to stdout
+C:errno number
+D:Custom message
+ANS:A
+---
+TYPE:MCQ
+Q:strerror(errno) returns?
+A:String describing the error
+B:Error number
+C:NULL
+D:EOF
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the best practice for file operations?
+A:Check return values and handle errors
+B:Ignore errors
+C:Always use binary mode
+D:Use global FILE*
+ANS:A
+---
+TYPE:MCQ
+Q:Memory mapped file I/O in C standard library?
+A:Not supported (use mmap on POSIX)
+B:Supported via fopen
+C:Supported via fread
+D:Supported via fwrite
+ANS:A
+---
+TYPE:MCQ
+Q:struct s{int a;};struct s arr[5];sizeof(arr) equals?
+A:5*sizeof(struct s)
+B:sizeof(struct s)
+C:5
+D:sizeof(int)*5
+ANS:A
+---
+TYPE:MCQ
+Q:int *p; struct s{int *p;};- Which p is accessible inside struct?
+A:s.p (member)
+B:Global p
+C:Both through different names
+D:Neither
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int a;};struct s x={0};printf("%d",x.a);
+ANS:0
+---
+TYPE:MCQ
+Q:Which is true for empty structure struct s{};?
+A:Size is 0 or 1 (implementation defined)
+B:Size is always 0
+C:Size is 4
+D:Compilation error
+ANS:A
+---
+TYPE:MCQ
+Q:Can union and structure have the same tag name?
+A:No, they share the same namespace
+B:Yes
+C:Only in C11
+D:Only with typedef
+ANS:A
+---
+TYPE:MCQ
+Q:typedef struct s s; (same name as tag) is?
+A:Valid in C99 and later
+B:Invalid
+C:Only in C11
+D:Compiler dependent
+ANS:A
+---
+TYPE:MCQ
+Q:Flexible array member struct s{int n; int arr[];};?
+A:Valid in C99, member must be last
+B:Invalid
+C:Valid in C89
+D:Must be first member
+ANS:A
+---
+TYPE:MCQ
+Q:sizeof(struct with flexible array) counts?
+A:All members except flexible array
+B:All members
+C:Only flexible array
+D:Nothing
+ANS:A
+---
+TYPE:MCQ
+Q:Structure with only a flexible array member is?
+A:Invalid (need at least one other member)
+B:Valid
+C:Valid in C11
+D:Valid in C99
+ANS:A
+---
+TYPE:MCQ
+Q:Which is a valid file name passed to fopen on Windows?
+A:"data.txt"
+B:data.txt
+C:'data.txt'
+D:data
+ANS:A
+---
+TYPE:MCQ
+Q:Can the same file be opened multiple times in read mode?
+A:Yes
+B:No
+C:Only on Linux
+D:Only on Windows
+ANS:A
+---
+TYPE:MCQ
+Q:After EOF, to read again from same file?
+A:rewind() or fseek() to beginning
+B:Just call fgetc()
+C:Close and reopen only
+D:Cannot read again
+ANS:A
+---
+TYPE:MCQ
+Q:fgets vs fscanf for reading strings with spaces?
+A:fgets reads spaces, fscanf stops at space
+B:fscanf reads spaces
+C:Both stop at space
+D:Neither reads spaces
+ANS:A
+---
+TYPE:MCQ
+Q:To skip whitespace in fscanf format string, use?
+A:Space character in format
+B:\n
+C:\t
+D:Nothing needed
+ANS:A
+---
+TYPE:MCQ
+Q:fscanf("%d %d", &a, &b) - the space matches?
+A:Any whitespace including newlines
+B:Only single space
+C:Nothing
+D:Only tabs
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf(fp, "\n") writes?
+A:Newline to file
+B:Nothing
+C:Backslash n literally
+D:Error
+ANS:A
+---
+TYPE:MCQ
+Q:File operations in C are?
+A:Portable (mostly)
+B:Platform specific only
+C:Only for text
+D:Only for binary
+ANS:A
+---
+TYPE:MCQ
+Q:Binary mode ensures?
+A:No newline translation
+B:Faster read
+C:Smaller files
+D:Text format
+ANS:A
+---
+TYPE:MCQ
+Q:fopen returns FILE* which is?
+A:Pointer to FILE structure
+B:Memory address of file
+C:File descriptor
+D:File size
+ANS:A
+---
+TYPE:FILL
+Q:The ___ standard introduced the safer fopen_s function
+ANS:C11
+---
+TYPE:MCQ
+Q:For database-like operations in C, best file type is?
+A:Binary file with fixed-size records
+B:Text file
+C:CSV file
+D:JSON file
+ANS:A
+---
+TYPE:MCQ
+Q:To read last N bytes of file efficiently?
+A:fseek to -N from SEEK_END then fread
+B:Read all then discard
+C:fgets in loop
+D:Cannot do this
+ANS:A
+---
+TYPE:MCQ
+Q:fprintf can print to stderr using?
+A:fprintf(stderr, ...)
+B:printf(stderr, ...)
+C:fprint(stderr)
+D:sprint(stderr)
+ANS:A
+---
+TYPE:MCQ
+Q:Which C library function copies n bytes of memory?
+A:memcpy()
+B:strcpy()
+C:memmove()
+D:memset()
+ANS:A
+---
+TYPE:MCQ
+Q:memmove vs memcpy?
+A:memmove handles overlapping regions, memcpy doesn't guarantee
+B:memcpy handles overlapping
+C:Both same
+D:memmove is faster
+ANS:A
+---
+TYPE:FILL
+Q:memcpy copies ___ bytes from source to destination
+ANS:n (specified)
+---
+TYPE:MCQ
+Q:struct s {int a; double b;} - size with alignment on 64-bit?
+A:16 bytes
+B:12 bytes
+C:8 bytes
+D:20 bytes
+ANS:A
+---
+TYPE:MCQ
+Q:Which header has offsetof macro?
+A:stddef.h
+B:stdio.h
+C:stdlib.h
+D:stdarg.h
+ANS:A
+---
+TYPE:MCQ
+Q:offsetof(struct s, member) gives?
+A:Byte offset of member from start of struct
+B:Size of member
+C:Address of member
+D:Index of member
+ANS:A
+---
+TYPE:MCQ
+Q:Alignment of struct ensures?
+A:Efficient CPU access to members
+B:Smaller size
+C:Faster I/O
+D:Less cache misses only
+ANS:A
+---
+TYPE:MCQ
+Q:Which is true about padding in unions?
+A:Unions also have alignment padding
+B:Unions have no padding
+C:Padding only in struct
+D:Padding fills all members
+ANS:A
+---
+TYPE:MCQ
+Q:union u{char a; int b;}; offset of both a and b?
+A:Both at offset 0
+B:a at 0, b at 1
+C:a at 0, b at 4
+D:Different offsets
+ANS:A
+---
+TYPE:MCQ
+Q:Reading uninitialized structure members is?
+A:Undefined behavior
+B:Always 0
+C:Always garbage but defined
+D:Compilation error
+ANS:A
+---
+TYPE:MCQ
+Q:Passing struct by value to a function?
+A:Creates a complete copy on stack
+B:Passes reference
+C:Passes pointer
+D:Passes only first member
+ANS:A
+---
+TYPE:MCQ
+Q:Which is preferred for large structures passed to functions?
+A:Pass by pointer (const struct s*)
+B:Pass by value
+C:Use global
+D:Return instead
+ANS:A
+---
+TYPE:FILL
+Q:To prevent modification of struct passed by pointer, use ___ qualifier
+ANS:const
+---
+TYPE:MCQ
+Q:const struct s *p means?
+A:p points to a struct s that cannot be modified through p
+B:p cannot be changed
+C:p is a read-only pointer
+D:p is NULL
+ANS:A
+---
+TYPE:MCQ
+Q:struct s * const p means?
+A:p cannot be changed (pointer is const)
+B:Struct cannot be modified
+C:Both const
+D:Neither const
+ANS:A
+---
+TYPE:MCQ
+Q:Which is correct to declare constant structure?
+A:const struct s x = {1,2};
+B:struct const s x = {1,2};
+C:struct s const x;
+D:constant struct s x;
+ANS:A
+---
+TYPE:MCQ
+Q:Array decays to pointer to first element; similarly structure?
+A:Does NOT decay - must pass address explicitly
+B:Also decays
+C:Decays to void*
+D:Decays to first member
+ANS:A
+---
+TYPE:FILL
+Q:Unlike arrays, structures do ___ decay to pointers automatically
+ANS:not
+---
+TYPE:MCQ
+Q:Which of the following creates a structure type alias?
+A:typedef struct s S;
+B:#define s S
+C:alias struct s S;
+D:using S = struct s;
+ANS:A
+---
+TYPE:MCQ
+Q:Can a structure be initialized with another structure of the same type?
+A:Yes using assignment
+B:No
+C:Only in C11
+D:Only with memcpy
+ANS:A
+---
+TYPE:FILL
+Q:The size of struct{char a; int b;} including padding is typically ___ bytes
+ANS:8
+---
+TYPE:MCQ
+Q:A pointer to a structure can be used with?
+A:malloc, free, -> operator
+B:Only malloc
+C:Only free
+D:Only with arrays
+ANS:A
+---
+TYPE:MCQ
+Q:Which correctly reads a structure from file?
+A:fread(&s,sizeof(s),1,fp)
+B:fgets(&s,sizeof(s),fp)
+C:fscanf(fp,"%s",&s)
+D:getc(fp)
+ANS:A
+---
+TYPE:MCQ
+Q:File mode "r+" on non-existent file?
+A:Returns NULL
+B:Creates file
+C:Opens empty file
+D:Returns EOF
+ANS:A
+---
+TYPE:MCQ
+Q:fputc('A', stdout) is equivalent to?
+A:putchar('A')
+B:printf('A')
+C:puts('A')
+D:putc('A',stdin)
+ANS:A
+---
+TYPE:MCQ
+Q:Which function writes a character to stdout?
+A:putchar()
+B:getchar()
+C:fgetc()
+D:ungetc()
+ANS:A
+---
+TYPE:MCQ
+Q:Which reads a character from stdin?
+A:getchar()
+B:putchar()
+C:fputc()
+D:fputs()
+ANS:A
+---
+TYPE:FILL
+Q:putchar(c) writes character c to ___
+ANS:stdout
+---
+TYPE:MCQ
+Q:fwrite(&data, size, count, fp) - total bytes written?
+A:size * count
+B:size + count
+C:size
+D:count
+ANS:A
+---
+TYPE:MCQ
+Q:Which is NOT a random-access file operation?
+A:fgets (sequential only)
+B:fseek
+C:ftell
+D:rewind
+ANS:A
+---
+TYPE:MCQ
+Q:Structure and union can be mixed: struct inside union?
+A:Yes
+B:No
+C:Only in C99
+D:Only with typedef
+ANS:A
+---
+TYPE:MCQ
+Q:After free(ptr) where ptr is struct pointer, accessing ptr->member?
+A:Undefined behavior
+B:Returns 0
+C:Returns garbage safely
+D:Compilation error
+ANS:A
+---
+TYPE:FILL
+Q:After freeing a pointer, setting it to ___ prevents dangling pointer use
+ANS:NULL
+---
+TYPE:MCQ
+Q:Which is true about FILE* returned by fopen?
+A:It should not be modified by programmer
+B:It can be freely modified
+C:It is an integer
+D:It is a global variable
+ANS:A
+---
+TYPE:MCQ
+Q:Can you have an array inside a union?
+A:Yes
+B:No
+C:Only char arrays
+D:Only in C11
+ANS:A
+---
+TYPE:MCQ
+Q:union u{int arr[5]; double d;}; sizeof(u) is?
+A:max(5*sizeof(int), sizeof(double))
+B:5*sizeof(int)
+C:sizeof(double)
+D:sizeof(int)
+ANS:A
+---
+TYPE:MCQ
+Q:fclose on already closed FILE* causes?
+A:Undefined behavior
+B:No effect
+C:Returns EOF
+D:Reopens file
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the correct way to open file for writing text?
+A:fopen("file.txt","w")
+B:fopen("file.txt","write")
+C:open("file.txt","w")
+D:fileopen("file.txt")
+ANS:A
+---
+TYPE:OUTPUT
+Q:struct s{int x;}*p,a;a.x=42;p=&a;printf("%d",p->x);
+ANS:42
+---
+TYPE:OUTPUT
+Q:struct s{int a;char b;}x={65,'Z'};printf("%d %c",x.a,x.b);
+ANS:65 Z
+---
+TYPE:FILL
+Q:The -> operator is equivalent to (*ptr).___
+ANS:member
+---
+TYPE:MCQ
+Q:Which standard defines FILE and related functions?
+A:ISO C standard (C89 and later)
+B:POSIX only
+C:Windows API
+D:C++ standard
+ANS:A
+---
+TYPE:MCQ
+Q:feof() returns true only after?
+A:A failed read due to EOF
+B:Before reading
+C:At file open
+D:At file close
+ANS:A
+---
+TYPE:MCQ
+Q:Checking feof() before reading is?
+A:Wrong (check after failed read)
+B:Correct
+C:Required
+D:Optional but preferred
+ANS:A
+---
+TYPE:MCQ
+Q:struct s{int a;} x[2][3]; Accessing element row 1, col 2 member a?
+A:x[1][2].a
+B:x[2][3].a
+C:x[1][2]->a
+D:x.a[1][2]
+ANS:A
+---
+TYPE:FILL
+Q:A 2D array of structures is accessed as arr[row][col].___
+ANS:member
+---

@@ -1,0 +1,2773 @@
+TYPE:MCQ
+Q:What is a function in C?
+A:A variable
+B:A block of code that performs a specific task
+C:A data type
+D:A loop
+ANS:B
+---
+TYPE:MCQ
+Q:Which keyword is used to return a value from a function?
+A:break
+B:exit
+C:return
+D:stop
+ANS:C
+---
+TYPE:MCQ
+Q:What is the return type of main() by default?
+A:void
+B:float
+C:int
+D:char
+ANS:C
+---
+TYPE:MCQ
+Q:A function that does not return any value uses which return type?
+A:int
+B:char
+C:float
+D:void
+ANS:D
+---
+TYPE:MCQ
+Q:What is function declaration also called?
+A:Function call
+B:Function prototype
+C:Function body
+D:Function return
+ANS:B
+---
+TYPE:MCQ
+Q:Where is a global variable declared?
+A:Inside main()
+B:Inside a function
+C:Outside all functions
+D:Inside a loop
+ANS:C
+---
+TYPE:MCQ
+Q:Local variables are accessible:
+A:Everywhere in the program
+B:Only inside the function where declared
+C:Only in main()
+D:Across all files
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a standard library function?
+A:sum()
+B:factorial()
+C:printf()
+D:calculate()
+ANS:C
+---
+TYPE:MCQ
+Q:Call by value passes:
+A:Address of variable
+B:Reference
+C:Copy of the value
+D:Pointer
+ANS:C
+---
+TYPE:MCQ
+Q:Call by reference passes:
+A:Copy of value
+B:Address of variable
+C:Name of variable
+D:Value of variable
+ANS:B
+---
+TYPE:MCQ
+Q:A function that calls itself is known as:
+A:Inline function
+B:Recursive function
+C:Standard function
+D:Void function
+ANS:B
+---
+TYPE:MCQ
+Q:What is the base condition in recursion?
+A:Condition that increases recursion
+B:Condition that stops recursion
+C:Condition for looping
+D:Condition to call main()
+ANS:B
+---
+TYPE:MCQ
+Q:Which header file is required for printf() and scanf()?
+A:stdlib.h
+B:math.h
+C:stdio.h
+D:string.h
+ANS:C
+---
+TYPE:MCQ
+Q:What is an actual parameter?
+A:Parameter in function definition
+B:Parameter passed during function call
+C:Parameter declared globally
+D:Parameter of void type
+ANS:B
+---
+TYPE:MCQ
+Q:What is a formal parameter?
+A:Parameter passed during function call
+B:Parameter in function definition
+C:Global variable
+D:Local constant
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a type of function in C?
+A:Functions with no argument and no return value
+B:Functions with argument and return value
+C:Functions with pointers only
+D:Functions with no argument but return value
+ANS:C
+---
+TYPE:MCQ
+Q:What happens when a return statement is executed?
+A:Program terminates
+B:Loop breaks
+C:Control returns to the calling function
+D:Variable is reset
+ANS:C
+---
+TYPE:MCQ
+Q:How many values can a function return at a time?
+A:Two
+B:Three
+C:One
+D:Unlimited
+ANS:C
+---
+TYPE:MCQ
+Q:Which function is mandatory in every C program?
+A:printf()
+B:scanf()
+C:main()
+D:return()
+ANS:C
+---
+TYPE:MCQ
+Q:What is the scope of a local variable?
+A:Entire program
+B:All functions
+C:Only within the block it is declared
+D:Only in global scope
+ANS:C
+---
+TYPE:FILL
+Q:A function ___ contains the actual body of the function.
+ANS:definition
+---
+TYPE:FILL
+Q:The ___ statement is used to terminate a function and return a value.
+ANS:return
+---
+TYPE:FILL
+Q:A variable declared outside all functions is called a ___ variable.
+ANS:global
+---
+TYPE:FILL
+Q:A variable declared inside a function is called a ___ variable.
+ANS:local
+---
+TYPE:FILL
+Q:In call by value, a ___ of the argument is passed to the function.
+ANS:copy
+---
+TYPE:FILL
+Q:In call by reference, the ___ of the variable is passed.
+ANS:address
+---
+TYPE:FILL
+Q:A function that calls itself is called a ___ function.
+ANS:recursive
+---
+TYPE:FILL
+Q:The ___ condition prevents infinite recursion.
+ANS:base
+---
+TYPE:FILL
+Q:The header file for mathematical functions is ___.
+ANS:math.h
+---
+TYPE:FILL
+Q:The prototype of a function must match its ___.
+ANS:definition
+---
+TYPE:FILL
+Q:The function ___ returns the length of a string.
+ANS:strlen()
+---
+TYPE:FILL
+Q:Functions in C follow ___ programming approach.
+ANS:structured/modular
+---
+TYPE:FILL
+Q:The function sqrt() is defined in ___ header file.
+ANS:math.h
+---
+TYPE:FILL
+Q:A function with no return type specified defaults to returning ___.
+ANS:int
+---
+TYPE:FILL
+Q:Global variables are initialized to ___ by default.
+ANS:zero
+---
+TYPE:FILL
+Q:Local variables are initialized to ___ by default.
+ANS:garbage value
+---
+TYPE:FILL
+Q:A recursive function without a base case leads to ___ recursion.
+ANS:infinite
+---
+TYPE:FILL
+Q:The keyword ___ is used before a function name to declare it.
+ANS:return type (e.g., int, void)
+---
+TYPE:FILL
+Q:Passing an array to a function passes the ___ of the first element.
+ANS:address
+---
+TYPE:FILL
+Q:A ___ function does not return any value to the calling function.
+ANS:void
+---
+TYPE:OUTPUT
+Q:int add(int a,int b){return a+b;} printf("%d",add(3,4));
+ANS:7
+---
+TYPE:OUTPUT
+Q:void greet(){printf("Hello");} greet();
+ANS:Hello
+---
+TYPE:OUTPUT
+Q:int square(int x){return x*x;} printf("%d",square(5));
+ANS:25
+---
+TYPE:OUTPUT
+Q:int fact(int n){if(n==0)return 1;return n*fact(n-1);} printf("%d",fact(5));
+ANS:120
+---
+TYPE:OUTPUT
+Q:int fib(int n){if(n<=1)return n;return fib(n-1)+fib(n-2);} printf("%d",fib(6));
+ANS:8
+---
+TYPE:OUTPUT
+Q:int max(int a,int b){return a>b?a:b;} printf("%d",max(10,20));
+ANS:20
+---
+TYPE:OUTPUT
+Q:void print(int x){printf("%d",x*2);} print(7);
+ANS:14
+---
+TYPE:OUTPUT
+Q:int power(int b,int e){if(e==0)return 1;return b*power(b,e-1);} printf("%d",power(2,4));
+ANS:16
+---
+TYPE:OUTPUT
+Q:int sum(int n){if(n==0)return 0;return n+sum(n-1);} printf("%d",sum(5));
+ANS:15
+---
+TYPE:OUTPUT
+Q:int cube(int x){return x*x*x;} printf("%d",cube(3));
+ANS:27
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a function prototype?
+A:int add(int, int)
+B:add(int, int)
+C:add int(int, int)
+D:int add[int, int]
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is the correct way to call a function add that takes two integers?
+A:add{2,3};
+B:call add(2,3);
+C:add(2,3);
+D:int add(2,3);
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output type of strlen()?
+A:int
+B:float
+C:size_t (unsigned int)
+D:char
+ANS:C
+---
+TYPE:MCQ
+Q:Which function copies one string to another?
+A:strcat()
+B:strcmp()
+C:strcpy()
+D:strlen()
+ANS:C
+---
+TYPE:MCQ
+Q:Which function concatenates two strings?
+A:strcpy()
+B:strcat()
+C:strcmp()
+D:strrev()
+ANS:B
+---
+TYPE:MCQ
+Q:What does strcmp() return if two strings are equal?
+A:1
+B:-1
+C:0
+D:2
+ANS:C
+---
+TYPE:MCQ
+Q:When an array is passed to a function, what is actually passed?
+A:A copy of all elements
+B:Only the first element
+C:The address of the first element
+D:The size of the array
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following functions is used to find the absolute value of an integer?
+A:abs()
+B:fabs()
+C:sqrt()
+D:ceil()
+ANS:A
+---
+TYPE:MCQ
+Q:What does the exit() function do?
+A:Terminates the current function
+B:Terminates the entire program
+C:Returns to main()
+D:Skips next statement
+ANS:B
+---
+TYPE:MCQ
+Q:A function can have how many return statements?
+A:Only one
+B:Only two
+C:Multiple, but only one executes per call
+D:None
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following allows a C function to modify the original variable?
+A:Call by value
+B:Call by reference
+C:Call by name
+D:Call by copy
+ANS:B
+---
+TYPE:MCQ
+Q:In C, functions are called using:
+A:Function name and parentheses
+B:Function name and square brackets
+C:Function name and curly braces
+D:Function name and colon
+ANS:A
+---
+TYPE:MCQ
+Q:Which of these is NOT a benefit of using functions?
+A:Code reusability
+B:Easy debugging
+C:Increased memory usage always
+D:Modular programming
+ANS:C
+---
+TYPE:MCQ
+Q:What does the floor() function do?
+A:Returns ceiling value
+B:Returns the smallest integer greater than or equal to x
+C:Returns the largest integer less than or equal to x
+D:Returns absolute value
+ANS:C
+---
+TYPE:MCQ
+Q:What does ceil() function return for ceil(4.2)?
+A:4
+B:5
+C:4.2
+D:4.5
+ANS:B
+---
+TYPE:MCQ
+Q:What is the scope of a global variable?
+A:Only in main()
+B:Only in the file where declared
+C:Entire program
+D:Only in loops
+ANS:C
+---
+TYPE:MCQ
+Q:Which storage class makes a local variable persist between function calls?
+A:auto
+B:extern
+C:static
+D:register
+ANS:C
+---
+TYPE:MCQ
+Q:What is the default storage class of a local variable?
+A:static
+B:extern
+C:register
+D:auto
+ANS:D
+---
+TYPE:MCQ
+Q:Which of the following shows correct function definition syntax?
+A:function int add(int a, int b){ }
+B:int add(int a, int b){ }
+C:add(int a, int b) int { }
+D:void int add(a, b){ }
+ANS:B
+---
+TYPE:MCQ
+Q:What is tail recursion?
+A:Recursion without a base case
+B:Recursion where recursive call is the last operation
+C:Recursion with multiple base cases
+D:Recursion using global variables
+ANS:B
+---
+TYPE:FILL
+Q:The function ___ compares two strings lexicographically.
+ANS:strcmp()
+---
+TYPE:FILL
+Q:The function ___ converts a string to integer.
+ANS:atoi()
+---
+TYPE:FILL
+Q:The function ___ returns the power of a number.
+ANS:pow()
+---
+TYPE:FILL
+Q:When no arguments are passed to a function, the parameter list is written as ___.
+ANS:void
+---
+TYPE:FILL
+Q:A function defined before main() does not require a ___.
+ANS:prototype
+---
+TYPE:FILL
+Q:The ___ storage class retains the value of a variable between function calls.
+ANS:static
+---
+TYPE:FILL
+Q:The symbol used to pass address in call by reference is ___.
+ANS:&
+---
+TYPE:FILL
+Q:The symbol used to dereference a pointer in a function is ___.
+ANS:*
+---
+TYPE:FILL
+Q:Recursive functions use ___ to store intermediate function calls.
+ANS:stack
+---
+TYPE:FILL
+Q:The function ___ reverses a string in C.
+ANS:strrev()
+---
+TYPE:OUTPUT
+Q:int check(int n){if(n%2==0)return 0;return 1;} printf("%d",check(4));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int check(int n){if(n%2==0)return 0;return 1;} printf("%d",check(7));
+ANS:1
+---
+TYPE:OUTPUT
+Q:void swap(int a,int b){int t=a;a=b;b=t;} int x=5,y=10; swap(x,y); printf("%d %d",x,y);
+ANS:5 10
+---
+TYPE:OUTPUT
+Q:void swap(int *a,int *b){int t=*a;*a=*b;*b=t;} int x=5,y=10; swap(&x,&y); printf("%d %d",x,y);
+ANS:10 5
+---
+TYPE:OUTPUT
+Q:int gcd(int a,int b){if(b==0)return a;return gcd(b,a%b);} printf("%d",gcd(12,8));
+ANS:4
+---
+TYPE:OUTPUT
+Q:int count=0; void inc(){count++;} inc();inc();inc(); printf("%d",count);
+ANS:3
+---
+TYPE:OUTPUT
+Q:int mul(int a,int b){return a*b;} printf("%d",mul(6,7));
+ANS:42
+---
+TYPE:OUTPUT
+Q:int sub(int a,int b){return a-b;} printf("%d",sub(10,3));
+ANS:7
+---
+TYPE:OUTPUT
+Q:void display(char s[]){printf("%s",s);} display("Hello World");
+ANS:Hello World
+---
+TYPE:OUTPUT
+Q:int arr[]={1,2,3,4,5}; int getsum(int a[],int n){int s=0;for(int i=0;i<n;i++)s+=a[i];return s;} printf("%d",getsum(arr,5));
+ANS:15
+---
+TYPE:MCQ
+Q:Which of the following is an example of a library function?
+A:factorial()
+B:fibonacci()
+C:scanf()
+D:isPrime()
+ANS:C
+---
+TYPE:MCQ
+Q:What must match between a function prototype and its definition?
+A:Only name
+B:Only return type
+C:Name, return type, and parameter types
+D:Only parameter names
+ANS:C
+---
+TYPE:MCQ
+Q:What happens if a recursive function has no base case?
+A:It returns 0
+B:It compiles with a warning
+C:It causes infinite recursion and stack overflow
+D:It skips execution
+ANS:C
+---
+TYPE:MCQ
+Q:Which function is used to find the square root?
+A:pow()
+B:sq()
+C:sqrt()
+D:root()
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following correctly passes an array to a function?
+A:func(arr[]);
+B:func(&arr);
+C:func(arr);
+D:func(*arr[]);
+ANS:C
+---
+TYPE:MCQ
+Q:In C, strings are passed to functions as:
+A:By value
+B:By copy
+C:By pointer/reference
+D:By element
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", abs(-15))?
+A:-15
+B:15
+C:0
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:What is function overloading?
+A:Defining multiple functions with same name but different parameters
+B:A function calling itself
+C:Passing arrays to functions
+D:Declaring a function globally
+ANS:A
+---
+TYPE:MCQ
+Q:Does C support function overloading?
+A:Yes, always
+B:No
+C:Only in main()
+D:Only with pointers
+ANS:B
+---
+TYPE:MCQ
+Q:A static local variable is initialized:
+A:Every time the function is called
+B:Only once, when the function is first called
+C:Never
+D:Every time the program runs
+ANS:B
+---
+TYPE:MCQ
+Q:The function atof() converts a string to:
+A:Integer
+B:Float/Double
+C:Character
+D:Boolean
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is a correct recursive function for factorial?
+A:int f(int n){return n*f(n);}
+B:int f(int n){if(n==0)return 1;return n*f(n-1);}
+C:int f(int n){if(n==0)return 0;return n*f(n-1);}
+D:int f(int n){return n-1;}
+ANS:B
+---
+TYPE:MCQ
+Q:Which header file contains string functions?
+A:stdio.h
+B:math.h
+C:string.h
+D:stdlib.h
+ANS:C
+---
+TYPE:MCQ
+Q:What does the toupper() function do?
+A:Converts lowercase to uppercase
+B:Converts uppercase to lowercase
+C:Counts characters
+D:Copies string
+ANS:A
+---
+TYPE:MCQ
+Q:Which function checks if a character is alphabetic?
+A:isdigit()
+B:isalpha()
+C:isspace()
+D:isupper()
+ANS:B
+---
+TYPE:FILL
+Q:The header file ___ contains functions like toupper() and isdigit().
+ANS:ctype.h
+---
+TYPE:FILL
+Q:A function prototype ends with a ___.
+ANS:semicolon (;)
+---
+TYPE:FILL
+Q:The ___ function returns the maximum of two values in C standard library.
+ANS:fmax() (or max in some compilers)
+---
+TYPE:FILL
+Q:A function with no parameters and no return value has prototype ___.
+ANS:void functionName(void);
+---
+TYPE:FILL
+Q:The process of a function calling another function is called ___.
+ANS:function chaining/nesting
+---
+TYPE:FILL
+Q:The memory area used during function calls is called the ___.
+ANS:stack
+---
+TYPE:FILL
+Q:An array name without brackets represents ___ of its first element.
+ANS:address
+---
+TYPE:FILL
+Q:The function ___ converts integer to string in C.
+ANS:itoa() or sprintf()
+---
+TYPE:FILL
+Q:A function declared with the keyword static has ___ linkage.
+ANS:internal
+---
+TYPE:FILL
+Q:The ___ function in math.h returns the natural logarithm.
+ANS:log()
+---
+TYPE:OUTPUT
+Q:static int x=0; void inc(){x++;printf("%d",x);} inc();inc();inc();
+ANS:1 2 3
+---
+TYPE:OUTPUT
+Q:int min(int a,int b){return a<b?a:b;} printf("%d",min(5,3));
+ANS:3
+---
+TYPE:OUTPUT
+Q:void printArr(int a[],int n){for(int i=0;i<n;i++)printf("%d ",a[i]);} int arr[]={10,20,30}; printArr(arr,3);
+ANS:10 20 30
+---
+TYPE:OUTPUT
+Q:int len(char s[]){int i=0;while(s[i]!='\0')i++;return i;} printf("%d",len("hello"));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int pal(int n){int r=0,t=n;while(t){r=r*10+t%10;t/=10;}return r==n;} printf("%d",pal(121));
+ANS:1
+---
+TYPE:OUTPUT
+Q:void update(int *x){*x=*x+10;} int a=5; update(&a); printf("%d",a);
+ANS:15
+---
+TYPE:OUTPUT
+Q:int half(int n){return n/2;} printf("%d",half(9));
+ANS:4
+---
+TYPE:OUTPUT
+Q:int isPos(int n){return n>0;} printf("%d",isPos(-3));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int sumArr(int a[],int n,int i){if(i==n)return 0;return a[i]+sumArr(a,n,i+1);} int arr[]={1,2,3,4}; printf("%d",sumArr(arr,4,0));
+ANS:10
+---
+TYPE:OUTPUT
+Q:void reverse(char s[]){int i=0,j=strlen(s)-1;while(i<j){char t=s[i];s[i]=s[j];s[j]=t;i++;j--;}} char s[]="hello"; reverse(s); printf("%s",s);
+ANS:olleh
+---
+TYPE:MCQ
+Q:What is the purpose of a function prototype?
+A:To define the function body
+B:To call the function
+C:To inform the compiler about the function before its definition
+D:To declare a variable
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is true about local variables?
+A:They are accessible from any function
+B:They retain value between calls by default
+C:They are destroyed when the function exits
+D:They are stored in heap memory
+ANS:C
+---
+TYPE:MCQ
+Q:Which keyword is used to declare an external variable?
+A:global
+B:static
+C:extern
+D:auto
+ANS:C
+---
+TYPE:MCQ
+Q:What is the lifetime of a local variable?
+A:Entire program execution
+B:Only during the execution of the function it belongs to
+C:Until the program is restarted
+D:Permanent
+ANS:B
+---
+TYPE:MCQ
+Q:What is the correct syntax for a function returning int with no parameters?
+A:void func() int
+B:int func();
+C:func() int
+D:return int func()
+ANS:B
+---
+TYPE:MCQ
+Q:What is the default value of an uninitialized global variable in C?
+A:Garbage value
+B:Null
+C:Zero
+D:-1
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following passes the address of a variable?
+A:func(x)
+B:func(x[])
+C:func(&x)
+D:func(*x)
+ANS:C
+---
+TYPE:MCQ
+Q:A recursive function for Fibonacci adds the results of:
+A:n and n-1
+B:n-1 and n-2
+C:n+1 and n-1
+D:n and n+1
+ANS:B
+---
+TYPE:MCQ
+Q:Which function converts lowercase to uppercase?
+A:tolower()
+B:isupper()
+C:toupper()
+D:upper()
+ANS:C
+---
+TYPE:MCQ
+Q:What is stack overflow in context of recursion?
+A:Array going out of bounds
+B:Infinite loop in main
+C:Recursion consuming all stack memory
+D:Printing too many values
+ANS:C
+---
+TYPE:MCQ
+Q:Which function returns a random number in C?
+A:rand()
+B:random()
+C:rnd()
+D:genrand()
+ANS:A
+---
+TYPE:MCQ
+Q:What is the use of the return type void?
+A:Function must return 0
+B:Function returns nothing
+C:Function returns multiple values
+D:Function is recursive
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is valid function header?
+A:func add(int x, int y)
+B:int add(int x, int y)
+C:add(x, y) int
+D:int(add) (x, y)
+ANS:B
+---
+TYPE:MCQ
+Q:What does the modular programming approach promote?
+A:Writing one big function
+B:Using only global variables
+C:Breaking a program into smaller functions
+D:Using only loops
+ANS:C
+---
+TYPE:MCQ
+Q:When using call by reference, modifications to parameters:
+A:Have no effect on original variables
+B:Affect the original variables
+C:Create new variables
+D:Cause compiler error
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function in stdlib.h allocates memory dynamically.
+ANS:malloc()
+---
+TYPE:FILL
+Q:The function ___ finds the first occurrence of a character in a string.
+ANS:strchr()
+---
+TYPE:FILL
+Q:The formal parameters in a function definition act as ___ variables.
+ANS:local
+---
+TYPE:FILL
+Q:The ___ operator is used to access the value at an address.
+ANS:* (dereference)
+---
+TYPE:FILL
+Q:Function parameters separated by commas are called ___.
+ANS:argument list / parameter list
+---
+TYPE:FILL
+Q:When the same function name is used for different tasks using pointers, it is called ___ in C.
+ANS:function through pointers
+---
+TYPE:FILL
+Q:The ___ function in stdio.h reads a formatted string.
+ANS:scanf()
+---
+TYPE:FILL
+Q:In recursive factorial, the base condition is when n equals ___.
+ANS:0 or 1
+---
+TYPE:FILL
+Q:The value returned by a function can be used in an ___.
+ANS:expression
+---
+TYPE:FILL
+Q:The number of arguments in a function call should match the ___ in the function definition.
+ANS:number of parameters
+---
+TYPE:OUTPUT
+Q:int digits(int n){if(n==0)return 0;return 1+digits(n/10);} printf("%d",digits(1234));
+ANS:4
+---
+TYPE:OUTPUT
+Q:int isPrime(int n){if(n<2)return 0;for(int i=2;i<n;i++)if(n%i==0)return 0;return 1;} printf("%d",isPrime(7));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int isPrime(int n){if(n<2)return 0;for(int i=2;i<n;i++)if(n%i==0)return 0;return 1;} printf("%d",isPrime(4));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int maxArr(int a[],int n){int m=a[0];for(int i=1;i<n;i++)if(a[i]>m)m=a[i];return m;} int arr[]={3,7,1,9,2}; printf("%d",maxArr(arr,5));
+ANS:9
+---
+TYPE:OUTPUT
+Q:void doubleArr(int a[],int n){for(int i=0;i<n;i++)a[i]*=2;} int arr[]={1,2,3}; doubleArr(arr,3); printf("%d %d %d",arr[0],arr[1],arr[2]);
+ANS:2 4 6
+---
+TYPE:OUTPUT
+Q:int countVowels(char s[]){int c=0;for(int i=0;s[i];i++)if(s[i]=='a'||s[i]=='e'||s[i]=='i'||s[i]=='o'||s[i]=='u')c++;return c;} printf("%d",countVowels("hello"));
+ANS:2
+---
+TYPE:OUTPUT
+Q:int sumDigits(int n){if(n==0)return 0;return n%10+sumDigits(n/10);} printf("%d",sumDigits(123));
+ANS:6
+---
+TYPE:OUTPUT
+Q:void printStar(int n){if(n==0)return;printf("*");printStar(n-1);} printStar(4);
+ANS:****
+---
+TYPE:OUTPUT
+Q:int fib(int n){if(n<=1)return n;return fib(n-1)+fib(n-2);} printf("%d",fib(7));
+ANS:13
+---
+TYPE:OUTPUT
+Q:char upper(char c){return c-32;} printf("%c",upper('a'));
+ANS:A
+---
+TYPE:MCQ
+Q:What is a user-defined function?
+A:A function from the standard library
+B:A function written by the programmer
+C:A built-in compiler function
+D:A hardware function
+ANS:B
+---
+TYPE:MCQ
+Q:What is the use of parameters in a function?
+A:To define the return type
+B:To pass data to the function
+C:To declare global variables
+D:To terminate the function
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is correct about recursive functions?
+A:They never terminate
+B:They must have a base condition
+C:They cannot return values
+D:They do not use parameters
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly returns a string from a function in C?
+A:return string
+B:return char[]
+C:Return a pointer to char
+D:return str[]
+ANS:C
+---
+TYPE:MCQ
+Q:What is the return value of main() used for?
+A:To specify input
+B:To return a status code to the operating system
+C:To declare variables
+D:To call other functions
+ANS:B
+---
+TYPE:MCQ
+Q:Which standard function is used to copy n characters from one string to another?
+A:strcpy()
+B:strncpy()
+C:memcpy()
+D:strncat()
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is false about global variables?
+A:They are accessible in all functions
+B:They persist throughout the program
+C:They are automatically local to each function
+D:They can be modified by any function
+ANS:C
+---
+TYPE:MCQ
+Q:In C, the function scanf() belongs to which category?
+A:User-defined function
+B:Recursive function
+C:Standard library function
+D:Void function
+ANS:C
+---
+TYPE:MCQ
+Q:What does the function pow(2,3) return?
+A:6
+B:8
+C:9
+D:5
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is correct about void functions?
+A:They must return a value
+B:They cannot have parameters
+C:They do not return a value
+D:They only use global variables
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of floor(3.9)?
+A:4
+B:3
+C:3.9
+D:4.0
+ANS:B
+---
+TYPE:MCQ
+Q:What type of memory does recursive function use for each call?
+A:Heap memory
+B:Stack frame
+C:Global memory
+D:Register
+ANS:B
+---
+TYPE:MCQ
+Q:What is an inline function?
+A:A function defined inside another function
+B:A function whose code is substituted at the point of call
+C:A function with no return type
+D:A function using global variables only
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is true about a function with arrays as parameter?
+A:Array is passed by value
+B:Changes to array inside function don't affect original
+C:Array is passed by reference (address)
+D:Array must be declared global
+ANS:C
+---
+TYPE:MCQ
+Q:What does the C function isdigit() do?
+A:Checks if a value is integer
+B:Checks if a character is a digit
+C:Converts char to digit
+D:Counts digits in a number
+ANS:B
+---
+TYPE:FILL
+Q:The function ___ in string.h searches for a substring within a string.
+ANS:strstr()
+---
+TYPE:FILL
+Q:The function ___ in stdlib.h converts string to long integer.
+ANS:atol()
+---
+TYPE:FILL
+Q:The ability to break a problem into sub-problems solved by functions is called ___ programming.
+ANS:modular
+---
+TYPE:FILL
+Q:A function in C must be ___ before it is called if defined after main().
+ANS:declared (prototyped)
+---
+TYPE:FILL
+Q:A pointer to a function stores the ___ of the function.
+ANS:address
+---
+TYPE:FILL
+Q:In a recursive function, each call creates a new ___ on the stack.
+ANS:stack frame
+---
+TYPE:FILL
+Q:The return type of strcmp() is ___.
+ANS:int
+---
+TYPE:FILL
+Q:The ___ function fills a block of memory with a specific value.
+ANS:memset()
+---
+TYPE:FILL
+Q:Functions help avoid ___ of code.
+ANS:repetition/duplication
+---
+TYPE:FILL
+Q:The value passed to a function is called ___ argument.
+ANS:actual
+---
+TYPE:OUTPUT
+Q:int recSum(int n){if(n==1)return 1;return n+recSum(n-1);} printf("%d",recSum(4));
+ANS:10
+---
+TYPE:OUTPUT
+Q:void printN(int n){if(n==0)return;printf("%d ",n);printN(n-1);} printN(3);
+ANS:3 2 1
+---
+TYPE:OUTPUT
+Q:int addTwo(int *a,int *b){return *a+*b;} int x=4,y=6; printf("%d",addTwo(&x,&y));
+ANS:10
+---
+TYPE:OUTPUT
+Q:int mod(int a,int b){return a%b;} printf("%d",mod(10,3));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int countdown(int n){if(n==0){printf("Go!");return 0;}printf("%d ",n);return countdown(n-1);} countdown(3);
+ANS:3 2 1 Go!
+---
+TYPE:OUTPUT
+Q:void initArr(int a[],int n,int v){for(int i=0;i<n;i++)a[i]=v;} int arr[3]; initArr(arr,3,5); printf("%d %d %d",arr[0],arr[1],arr[2]);
+ANS:5 5 5
+---
+TYPE:OUTPUT
+Q:int even(int n){return n%2==0;} printf("%d",even(8));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int recMul(int a,int b){if(b==0)return 0;return a+recMul(a,b-1);} printf("%d",recMul(4,3));
+ANS:12
+---
+TYPE:OUTPUT
+Q:void swap2(int *a,int *b){*a=*a+*b;*b=*a-*b;*a=*a-*b;} int a=3,b=7; swap2(&a,&b); printf("%d %d",a,b);
+ANS:7 3
+---
+TYPE:OUTPUT
+Q:int upper2lower(char c){return c+32;} printf("%c",upper2lower('A'));
+ANS:a
+---
+TYPE:MCQ
+Q:What is mutual recursion?
+A:A function calling itself directly
+B:Two functions calling each other
+C:A function with two base cases
+D:A loop inside a recursive function
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a function taking no arguments?
+A:void func()
+B:void func(none)
+C:void func(null)
+D:void func[void]
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is the correct prototype for a function that takes a string and returns an integer?
+A:char func(int s[]);
+B:int func(char s[]);
+C:void func(char s[]);
+D:char func(char s[]);
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", 2+3*4)?
+A:20
+B:14
+C:24
+D:12
+ANS:B
+---
+TYPE:MCQ
+Q:How are arguments passed to a function in C by default?
+A:By reference
+B:By pointer
+C:By value
+D:By address
+ANS:C
+---
+TYPE:MCQ
+Q:Which function is used to print formatted output in C?
+A:print()
+B:echo()
+C:printf()
+D:write()
+ANS:C
+---
+TYPE:MCQ
+Q:Which of these will cause a compilation error?
+A:int add(int, int);
+B:void display();
+C:float calc(void);
+D:int func(int a, );
+ANS:D
+---
+TYPE:MCQ
+Q:The size of the stack for recursion is:
+A:Unlimited
+B:Defined by programmer
+C:Limited by system memory
+D:Always 100 calls
+ANS:C
+---
+TYPE:MCQ
+Q:Which function prints a character to stdout?
+A:putchar()
+B:printchar()
+C:outchar()
+D:writechar()
+ANS:A
+---
+TYPE:MCQ
+Q:What is the purpose of the & operator in scanf()?
+A:Bitwise AND
+B:Passes the address of the variable
+C:Logical AND
+D:Dereference
+ANS:B
+---
+TYPE:MCQ
+Q:What does strcat("Hello"," World") produce?
+A:HelloWorld
+B:Hello World
+C:World Hello
+D: Hello
+ANS:B
+---
+TYPE:MCQ
+Q:Which function is used to read a line of string input?
+A:scanf()
+B:gets() or fgets()
+C:read()
+D:input()
+ANS:B
+---
+TYPE:MCQ
+Q:The number of times a recursive function calls itself before reaching base case is called:
+A:Recursion level
+B:Depth of recursion
+C:Stack size
+D:Loop count
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of printf("%f", sqrt(16))?
+A:4
+B:4.000000
+C:16.0
+D:2.0
+ANS:B
+---
+TYPE:MCQ
+Q:In C, can a function return a pointer?
+A:No
+B:Yes
+C:Only to int
+D:Only to char
+ANS:B
+---
+TYPE:FILL
+Q:Functions improve code ___ and maintainability.
+ANS:readability
+---
+TYPE:FILL
+Q:A function that receives the address of a variable uses a ___ parameter.
+ANS:pointer
+---
+TYPE:FILL
+Q:The ___ function in ctype.h checks if a character is a whitespace.
+ANS:isspace()
+---
+TYPE:FILL
+Q:A function defined within another function is called a ___ function (not standard in C).
+ANS:nested
+---
+TYPE:FILL
+Q:The keyword ___ prevents a function from modifying a pointer parameter's target.
+ANS:const
+---
+TYPE:FILL
+Q:An array passed to a function can be modified because it is passed by ___.
+ANS:reference (address)
+---
+TYPE:FILL
+Q:The ___ function outputs a newline after printing a string.
+ANS:puts()
+---
+TYPE:FILL
+Q:The return statement with no expression is used in ___ functions.
+ANS:void
+---
+TYPE:FILL
+Q:A function can call ___ functions as well as itself.
+ANS:other
+---
+TYPE:FILL
+Q:The function ___ in math.h returns the value of e raised to x.
+ANS:exp()
+---
+TYPE:OUTPUT
+Q:int sumEven(int n){if(n<=0)return 0;if(n%2==0)return n+sumEven(n-2);return sumEven(n-1);} printf("%d",sumEven(6));
+ANS:12
+---
+TYPE:OUTPUT
+Q:void printStr(char *s){while(*s){printf("%c",*s);s++;}} printStr("Hi");
+ANS:Hi
+---
+TYPE:OUTPUT
+Q:int addArr(int a[],int n){int s=0;for(int i=0;i<n;i++)s+=a[i];return s;} int arr[]={2,4,6,8}; printf("%d",addArr(arr,4));
+ANS:20
+---
+TYPE:OUTPUT
+Q:int multiplyArr(int a[],int n){int p=1;for(int i=0;i<n;i++)p*=a[i];return p;} int arr[]={1,2,3,4}; printf("%d",multiplyArr(arr,4));
+ANS:24
+---
+TYPE:OUTPUT
+Q:char first(char *s){return s[0];} printf("%c",first("Programming"));
+ANS:P
+---
+TYPE:OUTPUT
+Q:int absVal(int n){return n<0?-n:n;} printf("%d",absVal(-9));
+ANS:9
+---
+TYPE:OUTPUT
+Q:int strLen(char *s){int i=0;while(s[i]!='\0')i++;return i;} printf("%d",strLen("world"));
+ANS:5
+---
+TYPE:OUTPUT
+Q:void print3(int a,int b,int c){printf("%d %d %d",a,b,c);} print3(1,2,3);
+ANS:1 2 3
+---
+TYPE:OUTPUT
+Q:int largest(int a,int b,int c){int m=a;if(b>m)m=b;if(c>m)m=c;return m;} printf("%d",largest(5,9,3));
+ANS:9
+---
+TYPE:OUTPUT
+Q:int f(int n){if(n==0)return 0;if(n==1)return 1;return f(n-1)+f(n-2);} printf("%d",f(5));
+ANS:5
+---
+TYPE:MCQ
+Q:Which of the following is true about passing a 2D array to a function?
+A:Only rows are passed
+B:Size of columns must be specified
+C:All dimensions must be specified
+D:No dimensions are needed
+ANS:B
+---
+TYPE:MCQ
+Q:What is the use of the const keyword with function parameters?
+A:The parameter cannot be changed inside the function
+B:The parameter becomes global
+C:The parameter is returned automatically
+D:The parameter must be a number
+ANS:A
+---
+TYPE:MCQ
+Q:What is a function pointer in C?
+A:A pointer inside a function
+B:A variable that stores the address of a function
+C:A function that returns a pointer
+D:A function using pointer arithmetic
+ANS:B
+---
+TYPE:MCQ
+Q:What type of function is printf()?
+A:User-defined
+B:Recursive
+C:Standard library function
+D:Local function
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following correctly initializes a static local variable?
+A:static int x; (initialized to garbage)
+B:static int x = 0; (initialized once)
+C:static int x = rand();
+D:static int x = input();
+ANS:B
+---
+TYPE:MCQ
+Q:What is the role of arguments in a function call?
+A:Define return type
+B:Supply input values to the function
+C:Declare variables
+D:End the function
+ANS:B
+---
+TYPE:MCQ
+Q:Which operator is used to get the value stored at an address?
+A:&
+B:%
+C:*
+D:->
+ANS:C
+---
+TYPE:MCQ
+Q:What is a nested function call?
+A:A function calling a recursive function
+B:Calling a function as an argument to another function
+C:A function inside a loop
+D:Two functions sharing global variables
+ANS:B
+---
+TYPE:MCQ
+Q:What is the correct way to pass a string to a function?
+A:func(string s)
+B:func(char s)
+C:func(char s[]) or func(char *s)
+D:func(string *s)
+ANS:C
+---
+TYPE:MCQ
+Q:Which function returns the index of first difference between two strings?
+A:strcmp()
+B:strchr()
+C:strpos()
+D:strindex()
+ANS:A
+---
+TYPE:FILL
+Q:When a function is called, control transfers to the ___ of the function.
+ANS:definition/body
+---
+TYPE:FILL
+Q:The C standard library function ___ prints a string followed by newline.
+ANS:puts()
+---
+TYPE:FILL
+Q:When passing a 2D array to a function, the ___ of columns must be provided.
+ANS:number
+---
+TYPE:FILL
+Q:Using functions avoids ___ and promotes code reuse.
+ANS:redundancy/repetition
+---
+TYPE:FILL
+Q:The ___ function in math.h computes the ceiling value.
+ANS:ceil()
+---
+TYPE:FILL
+Q:A function that returns a value must have a non-void ___ type.
+ANS:return
+---
+TYPE:FILL
+Q:Parameters in a function definition are called ___ parameters.
+ANS:formal
+---
+TYPE:FILL
+Q:Each function call places a ___ on the call stack.
+ANS:frame/activation record
+---
+TYPE:FILL
+Q:The prototype void display(int, char); means the function takes an ___ and a ___.
+ANS:int, char
+---
+TYPE:FILL
+Q:When a function finishes execution, its local variables are ___.
+ANS:destroyed/deallocated
+---
+TYPE:OUTPUT
+Q:int fact(int n){if(n<=1)return 1;return n*fact(n-1);} printf("%d",fact(0));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int max3(int a,int b,int c){return a>b?(a>c?a:c):(b>c?b:c);} printf("%d",max3(3,8,5));
+ANS:8
+---
+TYPE:OUTPUT
+Q:void addOne(int *p){(*p)++;} int x=10; addOne(&x); printf("%d",x);
+ANS:11
+---
+TYPE:OUTPUT
+Q:int rev(int n){if(n/10==0)return n;return (n%10)*pow(10,(int)log10(n))+rev(n/10);} printf("%d",rev(123));
+ANS:321
+---
+TYPE:OUTPUT
+Q:void msg(char *s){printf("Message: %s",s);} msg("OK");
+ANS:Message: OK
+---
+TYPE:OUTPUT
+Q:int triNum(int n){if(n==0)return 0;return n+triNum(n-1);} printf("%d",triNum(4));
+ANS:10
+---
+TYPE:OUTPUT
+Q:float avg(int a[],int n){int s=0;for(int i=0;i<n;i++)s+=a[i];return (float)s/n;} int arr[]={10,20,30}; printf("%.1f",avg(arr,3));
+ANS:20.0
+---
+TYPE:OUTPUT
+Q:int strcmp2(char a[],char b[]){int i=0;while(a[i]&&b[i]&&a[i]==b[i])i++;return a[i]-b[i];} printf("%d",strcmp2("abc","abc"));
+ANS:0
+---
+TYPE:OUTPUT
+Q:void caps(char s[]){for(int i=0;s[i];i++)if(s[i]>='a'&&s[i]<='z')s[i]-=32;} char s[]="hello"; caps(s); printf("%s",s);
+ANS:HELLO
+---
+TYPE:OUTPUT
+Q:int prod(int a,int b){if(b==1)return a;return a+prod(a,b-1);} printf("%d",prod(3,4));
+ANS:12
+---
+TYPE:MCQ
+Q:What happens to changes made to a local variable inside a function?
+A:They reflect in the calling function
+B:They affect global variables
+C:They are lost when the function returns
+D:They are stored permanently
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is an example of recursion in real life?
+A:Printing a list
+B:Russian nesting dolls
+C:Adding two numbers
+D:Declaring a variable
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following function types returns a value AND has parameters?
+A:Type 1
+B:Type 2
+C:Type 3
+D:Type 4
+ANS:D
+---
+TYPE:MCQ
+Q:What does the function gets() do?
+A:Returns integer input
+B:Reads a full line of string including spaces
+C:Copies a string
+D:Returns character count
+ANS:B
+---
+TYPE:MCQ
+Q:The function fgets() is safer than gets() because:
+A:It uses pointers
+B:It limits the number of characters read
+C:It converts input
+D:It reads integers too
+ANS:B
+---
+TYPE:MCQ
+Q:What is the main difference between a function definition and declaration?
+A:Definition has a semicolon; declaration has body
+B:Declaration has body; definition has semicolon
+C:Declaration provides function signature; definition has the body
+D:No difference
+ANS:C
+---
+TYPE:MCQ
+Q:What type does a function pointer have?
+A:int*
+B:void*
+C:Return type and parameter types of the function it points to
+D:char*
+ANS:C
+---
+TYPE:MCQ
+Q:Which library function is used to generate a random number seed?
+A:rand()
+B:srand()
+C:seed()
+D:randomize()
+ANS:B
+---
+TYPE:MCQ
+Q:In which section of memory are global variables stored?
+A:Stack
+B:Heap
+C:Data segment
+D:Code segment
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", 10%3)?
+A:3
+B:1
+C:0
+D:2
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function in string.h finds a substring within another string.
+ANS:strstr()
+---
+TYPE:FILL
+Q:The C function ___ reads a character from stdin.
+ANS:getchar()
+---
+TYPE:FILL
+Q:Formal parameters are also called ___ parameters.
+ANS:dummy
+---
+TYPE:FILL
+Q:A function is called ___ if it neither receives nor returns data.
+ANS:standalone/void function with no parameters
+---
+TYPE:FILL
+Q:Recursive functions must have a ___ case and a ___ case.
+ANS:base, recursive
+---
+TYPE:FILL
+Q:The library function ___ generates a pseudo-random number.
+ANS:rand()
+---
+TYPE:FILL
+Q:The return value of a void function is ___.
+ANS:nothing/undefined
+---
+TYPE:FILL
+Q:C allows a maximum of ___ levels of function nesting (calls, not definitions).
+ANS:limited by stack size
+---
+TYPE:FILL
+Q:The ___ function in math.h computes x raised to the power y.
+ANS:pow()
+---
+TYPE:FILL
+Q:The ___ variable in a recursive function holds the intermediate result.
+ANS:return value/accumulator
+---
+TYPE:OUTPUT
+Q:int half2(int *n){return *n/2;} int x=20; printf("%d",half2(&x));
+ANS:10
+---
+TYPE:OUTPUT
+Q:void strCopy(char *dest,char *src){int i=0;while(src[i]){dest[i]=src[i];i++;}dest[i]='\0';} char d[20]; strCopy(d,"World"); printf("%s",d);
+---
+ANS:World
+---
+TYPE:OUTPUT
+Q:int sumOdd(int n){if(n<=0)return 0;if(n%2!=0)return n+sumOdd(n-2);return sumOdd(n-1);} printf("%d",sumOdd(5));
+ANS:9
+---
+TYPE:OUTPUT
+Q:void stars(int n){for(int i=1;i<=n;i++){for(int j=0;j<i;j++)printf("*");printf("\n");}} stars(3);
+ANS:* ** ***
+---
+TYPE:OUTPUT
+Q:int compare(int a,int b){if(a>b)return 1;if(a<b)return -1;return 0;} printf("%d",compare(5,5));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int nthTerm(int n){return n*(n+1)/2;} printf("%d",nthTerm(5));
+ANS:15
+---
+TYPE:OUTPUT
+Q:void multiTable(int n){for(int i=1;i<=3;i++)printf("%d ",n*i);} multiTable(4);
+ANS:4 8 12
+---
+TYPE:OUTPUT
+Q:int findMin(int a[],int n){int m=a[0];for(int i=1;i<n;i++)if(a[i]<m)m=a[i];return m;} int arr[]={5,1,8,3}; printf("%d",findMin(arr,4));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int isAlpha(char c){return (c>='a'&&c<='z')||(c>='A'&&c<='Z');} printf("%d",isAlpha('5'));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int isAlpha(char c){return (c>='a'&&c<='z')||(c>='A'&&c<='Z');} printf("%d",isAlpha('G'));
+ANS:1
+---
+TYPE:MCQ
+Q:A function that takes no parameters is declared with:
+A:(none)
+B:(null)
+C:(void) or ()
+D:(empty)
+ANS:C
+---
+TYPE:MCQ
+Q:What is a side effect of a function?
+A:Return value
+B:Modification of a global variable or memory outside its scope
+C:Local variable usage
+D:Calling printf
+ANS:B
+---
+TYPE:MCQ
+Q:The function strcpy(dest, src) copies string from:
+A:dest to src
+B:src to dest
+C:Both directions
+D:Creates new string
+ANS:B
+---
+TYPE:MCQ
+Q:Which function tests if a character is a digit?
+A:isalpha()
+B:isdigit()
+C:isupper()
+D:isprint()
+ANS:B
+---
+TYPE:MCQ
+Q:What is the return type of getchar()?
+A:char
+B:void
+C:int
+D:string
+ANS:C
+---
+TYPE:MCQ
+Q:What is the role of a return type in function declaration?
+A:Specifies the function name
+B:Specifies what type of value the function returns
+C:Specifies the number of parameters
+D:Specifies where function is called
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a valid function return type in C?
+A:int
+B:float
+C:string
+D:char
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following best describes modular programming?
+A:Using only one function in a program
+B:Dividing a program into independent functions
+C:Using only global variables
+D:Programming using modules from the internet
+ANS:B
+---
+TYPE:MCQ
+Q:Which header file contains the abs() function?
+A:math.h
+B:stdio.h
+C:stdlib.h
+D:string.h
+ANS:C
+---
+TYPE:MCQ
+Q:What is the value of strlen("C programming")?
+A:12
+B:13
+C:14
+D:11
+ANS:B
+---
+TYPE:FILL
+Q:When passing a string to a function, the function receives a ___ to the first character.
+ANS:pointer
+---
+TYPE:FILL
+Q:A function may return control without a value using just the ___ keyword.
+ANS:return
+---
+TYPE:FILL
+Q:The ___ function converts uppercase characters to lowercase.
+ANS:tolower()
+---
+TYPE:FILL
+Q:Functions allow a programmer to reuse code without ___ it.
+ANS:rewriting/duplicating
+---
+TYPE:FILL
+Q:A function receiving a 1D array only needs the ___ of the array.
+ANS:pointer/address (no size required in brackets)
+---
+TYPE:FILL
+Q:The prototype int compute(int, float); tells us the function returns ___ and takes ___ parameters.
+ANS:int, two
+---
+TYPE:FILL
+Q:When using call by reference, the function can ___ the original variable.
+ANS:modify
+---
+TYPE:FILL
+Q:A function prototype placed in a header file can be shared across ___ files.
+ANS:multiple
+---
+TYPE:FILL
+Q:In C, the standard function ___ sorts an array.
+ANS:qsort()
+---
+TYPE:FILL
+Q:The term DRY in programming stands for Don't ___ Yourself, supported by functions.
+ANS:Repeat
+---
+TYPE:OUTPUT
+Q:void hello(int n){if(n==0)return;printf("Hi ");hello(n-1);} hello(3);
+ANS:Hi Hi Hi
+---
+TYPE:OUTPUT
+Q:int total(int a,int b,int c){return a+b+c;} printf("%d",total(10,20,30));
+ANS:60
+---
+TYPE:OUTPUT
+Q:int isVowel(char c){return c=='a'||c=='e'||c=='i'||c=='o'||c=='u';} printf("%d",isVowel('e'));
+ANS:1
+---
+TYPE:OUTPUT
+Q:void neg(int *x){*x=-(*x);} int a=5; neg(&a); printf("%d",a);
+---
+ANS:-5
+---
+TYPE:OUTPUT
+Q:int GCD(int a,int b){return b==0?a:GCD(b,a%b);} printf("%d",GCD(48,18));
+ANS:6
+---
+TYPE:OUTPUT
+Q:int LCM(int a,int b){return a/GCD(a,b)*b;} int GCD(int a,int b){return b==0?a:GCD(b,a%b);} printf("%d",LCM(4,6));
+ANS:12
+---
+TYPE:OUTPUT
+Q:char last(char *s){int i=0;while(s[i+1])i++;return s[i];} printf("%c",last("hello"));
+ANS:o
+---
+TYPE:OUTPUT
+Q:int isLeap(int y){return (y%4==0&&y%100!=0)||(y%400==0);} printf("%d",isLeap(2000));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int isLeap(int y){return (y%4==0&&y%100!=0)||(y%400==0);} printf("%d",isLeap(1900));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int sumBetween(int a,int b){if(a>b)return 0;return a+sumBetween(a+1,b);} printf("%d",sumBetween(1,5));
+ANS:15
+---
+TYPE:MCQ
+Q:Which of these functions changes all lowercase letters in a string to uppercase?
+A:toupper() on string
+B:strupr()
+C:strlower()
+D:capslock()
+ANS:B
+---
+TYPE:MCQ
+Q:What happens to the local variables when a function is called recursively?
+A:Previous ones are overwritten
+B:All calls share one copy
+C:Each recursive call gets its own copies
+D:They become global
+ANS:C
+---
+TYPE:MCQ
+Q:In which order does C evaluate function arguments?
+A:Left to right
+B:Right to left
+C:Random
+D:Alphabetical
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following function has variable number of arguments?
+A:add(int, int)
+B:printf(char*, ...)
+C:display(void)
+D:calc(float, float)
+ANS:B
+---
+TYPE:MCQ
+Q:What is the purpose of the ellipsis (...) in a function declaration?
+A:Marks end of parameter list
+B:Indicates variable number of arguments
+C:Marks optional parameter
+D:Returns multiple values
+ANS:B
+---
+TYPE:MCQ
+Q:What does a function return if no return statement is present in a non-void function?
+A:Zero always
+B:NULL
+C:Undefined/garbage value
+D:Error is thrown
+ANS:C
+---
+TYPE:MCQ
+Q:What is the scope of a formal parameter?
+A:Global
+B:Only within the function body
+C:Entire file
+D:Only in the calling function
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is true about standard functions in C?
+A:They are defined by the programmer
+B:They need to be written from scratch each time
+C:They are pre-defined in libraries
+D:They only work in main()
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is an indirect way of returning multiple values from a function?
+A:Using multiple return statements
+B:Using global variables or pointers
+C:Using printf
+D:Using recursion
+ANS:B
+---
+TYPE:MCQ
+Q:What is the effect of passing a pointer to a function and modifying the value at that address?
+A:No effect
+B:Only local copy is modified
+C:Original variable is modified
+D:Compilation error
+ANS:C
+---
+TYPE:FILL
+Q:To use the qsort() function, you must provide a ___ function as a parameter.
+ANS:comparison
+---
+TYPE:FILL
+Q:The ___ function in string.h converts all characters of a string to lowercase.
+ANS:strlwr()
+---
+TYPE:FILL
+Q:A function that uses ___ allows it to accept any number of arguments.
+ANS:ellipsis (...)
+---
+TYPE:FILL
+Q:The keyword ___ used before a function parameter of type pointer prevents modification of the pointed value.
+ANS:const
+---
+TYPE:FILL
+Q:Functions declared in header files use the extension ___.
+ANS:.h
+---
+TYPE:FILL
+Q:When a C program ends, all ___ variables are destroyed.
+ANS:local
+---
+TYPE:FILL
+Q:A function that modifies an array does not need to return the array because arrays are passed by ___.
+ANS:reference
+---
+TYPE:FILL
+Q:The result of a recursive function builds up through the ___ phase.
+ANS:returning/unwinding
+---
+TYPE:FILL
+Q:The function ___ reads a formatted value from a string.
+ANS:sscanf()
+---
+TYPE:FILL
+Q:Passing large structures by reference avoids unnecessary ___.
+ANS:copying/overhead
+---
+TYPE:OUTPUT
+Q:int countChar(char *s,char c){if(*s=='\0')return 0;return (*s==c)+countChar(s+1,c);} printf("%d",countChar("hello",'l'));
+ANS:2
+---
+TYPE:OUTPUT
+Q:void fillSquare(int n){for(int i=0;i<n;i++){for(int j=0;j<n;j++)printf("* ");printf("\n");}} fillSquare(2);
+ANS:* * \n* *
+---
+TYPE:OUTPUT
+Q:int sumFrom(int a,int b){int s=0;for(;a<=b;a++)s+=a;return s;} printf("%d",sumFrom(1,10));
+ANS:55
+---
+TYPE:OUTPUT
+Q:int bin(int n){if(n==0)return 0;return n%2+10*bin(n/2);} printf("%d",bin(5));
+ANS:101
+---
+TYPE:OUTPUT
+Q:void printRepeat(char c,int n){for(int i=0;i<n;i++)printf("%c",c);} printRepeat('A',4);
+ANS:AAAA
+---
+TYPE:OUTPUT
+Q:int avg2(int a,int b){return (a+b)/2;} printf("%d",avg2(7,9));
+ANS:8
+---
+TYPE:OUTPUT
+Q:int recPow(int b,int e){if(e==0)return 1;return b*recPow(b,e-1);} printf("%d",recPow(3,3));
+ANS:27
+---
+TYPE:OUTPUT
+Q:void swapStr(char *a,char *b){char t[50];strcpy(t,a);strcpy(a,b);strcpy(b,t);} char a[]="cat"; char b[]="dog"; swapStr(a,b); printf("%s %s",a,b);
+ANS:dog cat
+---
+TYPE:OUTPUT
+Q:int arrMax2(int *a,int n){int m=a[0];for(int i=1;i<n;i++)if(a[i]>m)m=a[i];return m;} int arr[]={11,5,33,22}; printf("%d",arrMax2(arr,4));
+ANS:33
+---
+TYPE:OUTPUT
+Q:int mystery(int n){if(n==1)return 0;return 1+mystery(n/2);} printf("%d",mystery(8));
+ANS:3
+---
+TYPE:MCQ
+Q:In C, what are the two methods of passing arguments to a function?
+A:Push and Pop
+B:Call by value and Call by reference
+C:Direct and Indirect
+D:Global and Local
+ANS:B
+---
+TYPE:MCQ
+Q:What is a variadic function?
+A:A function with no parameters
+B:A function with variable number of arguments
+C:A function that varies its return type
+D:A function used in loops
+ANS:B
+---
+TYPE:MCQ
+Q:Which function gets the number of characters in a string not counting null?
+A:sizeof()
+B:length()
+C:strlen()
+D:count()
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following correctly defines a function using a function pointer?
+A:void (*fp)() = myFunc;
+B:void *fp = myFunc();
+C:fp = void myFunc;
+D:(*void) fp = myFunc;
+ANS:A
+---
+TYPE:MCQ
+Q:What does it mean when a function is said to be pure?
+A:It uses only local variables
+B:It returns the same output for same input with no side effects
+C:It has no parameters
+D:It always returns void
+ANS:B
+---
+TYPE:MCQ
+Q:What happens to stack memory when a recursive function unwinds?
+A:It is allocated permanently
+B:It is freed as each call returns
+C:It stays allocated
+D:It is moved to heap
+ANS:B
+---
+TYPE:MCQ
+Q:What does the term function signature mean?
+A:The return value of a function
+B:The name, parameter types and return type of a function
+C:The number of times a function is called
+D:The body of the function
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is an example of a function with argument but no return value?
+A:int add(int a, int b)
+B:void print(int x)
+C:int compute()
+D:void show()
+ANS:B
+---
+TYPE:MCQ
+Q:A function that receives an array of size n and processes each element performs what kind of operation?
+A:Scalar operation
+B:Array traversal
+C:Pointer arithmetic only
+D:String operation
+ANS:B
+---
+TYPE:MCQ
+Q:When can a function be defined after it is called without a prototype?
+A:Never
+B:Always
+C:Only if it returns void
+D:It cannot; a prototype is required in that case
+ANS:D
+---
+TYPE:FILL
+Q:Calling a function that is defined later in the file requires a ___ at the top.
+ANS:prototype/declaration
+---
+TYPE:FILL
+Q:A function used to sort an array using recursion is called ___ sort.
+ANS:quick or merge
+---
+TYPE:FILL
+Q:In function pointer syntax, the asterisk must be inside ___.
+ANS:parentheses
+---
+TYPE:FILL
+Q:A variadic function in C uses the macro ___ to access extra arguments.
+ANS:va_arg
+---
+TYPE:FILL
+Q:The header file needed for variadic functions is ___.
+ANS:stdarg.h
+---
+TYPE:FILL
+Q:Functions make programs easier to ___ by isolating errors to specific blocks.
+ANS:debug
+---
+TYPE:FILL
+Q:The statement return (a > b) ? a : b; in a function returns the ___ of a and b.
+ANS:maximum
+---
+TYPE:FILL
+Q:The address-of operator used with a function to get its pointer is ___.
+ANS:& (or just the function name)
+---
+TYPE:FILL
+Q:When you pass a char array to a function and modify it, the original string ___.
+ANS:changes
+---
+TYPE:FILL
+Q:The function ___ in stdio.h writes a formatted string to a character array.
+ANS:sprintf()
+---
+TYPE:OUTPUT
+Q:int isUpper(char c){return c>='A'&&c<='Z';} printf("%d",isUpper('B'));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int isLower(char c){return c>='a'&&c<='z';} printf("%d",isLower('b'));
+ANS:1
+---
+TYPE:OUTPUT
+Q:void rotate(int a[],int n){int t=a[0];for(int i=0;i<n-1;i++)a[i]=a[i+1];a[n-1]=t;} int arr[]={1,2,3,4}; rotate(arr,4); printf("%d %d %d %d",arr[0],arr[1],arr[2],arr[3]);
+ANS:2 3 4 1
+---
+TYPE:OUTPUT
+Q:int sumSquares(int n){if(n==0)return 0;return n*n+sumSquares(n-1);} printf("%d",sumSquares(3));
+ANS:14
+---
+TYPE:OUTPUT
+Q:void printEven(int n){for(int i=2;i<=n;i+=2)printf("%d ",i);} printEven(8);
+ANS:2 4 6 8
+---
+TYPE:OUTPUT
+Q:int charCount(char *s){int c=0;while(*s++)c++;return c;} printf("%d",charCount("abcde"));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int minArr(int a[],int n){int m=a[0];for(int i=1;i<n;i++)if(a[i]<m)m=a[i];return m;} int arr[]={4,2,7,1,9}; printf("%d",minArr(arr,5));
+ANS:1
+---
+TYPE:OUTPUT
+Q:void addToArr(int a[],int n,int val){for(int i=0;i<n;i++)a[i]+=val;} int arr[]={1,2,3}; addToArr(arr,3,10); printf("%d %d %d",arr[0],arr[1],arr[2]);
+ANS:11 12 13
+---
+TYPE:OUTPUT
+Q:int strEqual(char *a,char *b){int i=0;while(a[i]&&b[i]&&a[i]==b[i])i++;return a[i]==b[i];} printf("%d",strEqual("cat","cat"));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int strEqual(char *a,char *b){int i=0;while(a[i]&&b[i]&&a[i]==b[i])i++;return a[i]==b[i];} printf("%d",strEqual("cat","bat"));
+ANS:0
+---
+TYPE:MCQ
+Q:The function declaration int func(int, int); is placed:
+A:Inside main after variable declarations
+B:Before the function is called, typically before main
+C:At the end of the program
+D:Inside a loop
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly represents a function that takes an integer array?
+A:void func(int a)
+B:void func(int a[])
+C:void func(int[] a)
+D:void func(array int a)
+ANS:B
+---
+TYPE:MCQ
+Q:What is recursion primarily used for?
+A:Sorting variables
+B:Solving problems that can be broken into similar subproblems
+C:Printing output
+D:Reading input
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly demonstrates function chaining?
+A:int x = f(g(h(n)));
+B:int x = f + g + h;
+C:f; g; h;
+D:int x = f, g, h(n);
+ANS:A
+---
+TYPE:MCQ
+Q:In C, when you define int arr[5] and pass arr to a function, the function receives:
+A:5 integers
+B:A copy of arr
+C:A pointer to arr[0]
+D:The size of arr
+ANS:C
+---
+TYPE:MCQ
+Q:Which is NOT an advantage of using functions?
+A:Easier to test individual parts
+B:Better code organization
+C:Always faster execution
+D:Reusability of code
+ANS:C
+---
+TYPE:MCQ
+Q:What is an activation record?
+A:Record of all global variables
+B:Memory block created for each function call containing locals and return address
+C:Return value register
+D:Array of function calls
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is not a property of a recursive function?
+A:It must call itself
+B:It must have a base case
+C:It must always use global variables
+D:It solves the problem in smaller steps
+ANS:C
+---
+TYPE:MCQ
+Q:Which function would you use to write to a string buffer?
+A:scanf()
+B:printf()
+C:sprintf()
+D:fprintf()
+ANS:C
+---
+TYPE:MCQ
+Q:What does the function strtok() do?
+A:Converts string to token/integer
+B:Splits a string into tokens based on delimiters
+C:Combines two strings
+D:Finds length of token
+ANS:B
+---
+TYPE:FILL
+Q:The function ___ in stdio.h reads from a string instead of stdin.
+ANS:sscanf()
+---
+TYPE:FILL
+Q:Recursive functions are less efficient than iterative ones in terms of ___ usage.
+ANS:memory/stack
+---
+TYPE:FILL
+Q:When a function does not modify its string parameter, it should declare the parameter as ___ char*.
+ANS:const
+---
+TYPE:FILL
+Q:A function that accepts and returns arrays of integers typically uses ___ notation.
+ANS:pointer
+---
+TYPE:FILL
+Q:The ___ function in stdlib.h frees dynamically allocated memory.
+ANS:free()
+---
+TYPE:FILL
+Q:A function performing binary search on a sorted array returns the ___ of the element.
+ANS:index/position
+---
+TYPE:FILL
+Q:The return type of a function pointer must match the return type of the ___ function.
+ANS:pointed-to
+---
+TYPE:FILL
+Q:The size of an int parameter passed by value is ___ to the function.
+ANS:copied
+---
+TYPE:FILL
+Q:A recursive function for GCD was first described by ___.
+ANS:Euclid
+---
+TYPE:FILL
+Q:To include the math library when compiling, you use the flag ___ with gcc.
+ANS:-lm
+---
+TYPE:OUTPUT
+Q:int cube2(int *n){return (*n)*(*n)*(*n);} int x=4; printf("%d",cube2(&x));
+ANS:64
+---
+TYPE:OUTPUT
+Q:void printOdd(int n){for(int i=1;i<=n;i+=2)printf("%d ",i);} printOdd(7);
+ANS:1 3 5 7
+---
+TYPE:OUTPUT
+Q:int sumN(int n){int s=0;for(int i=1;i<=n;i++)s+=i;return s;} printf("%d",sumN(10));
+ANS:55
+---
+TYPE:OUTPUT
+Q:int strPalin(char *s){int i=0,j=strlen(s)-1;while(i<j)if(s[i++]!=s[j--])return 0;return 1;} printf("%d",strPalin("racecar"));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int strPalin(char *s){int i=0,j=strlen(s)-1;while(i<j)if(s[i++]!=s[j--])return 0;return 1;} printf("%d",strPalin("hello"));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int diffSq(int a,int b){return (a+b)*(a-b);} printf("%d",diffSq(5,3));
+ANS:16
+---
+TYPE:OUTPUT
+Q:void printLine(char c,int n){for(int i=0;i<n;i++)printf("%c",c);printf("\n");} printLine('-',5);
+ANS:-----
+---
+TYPE:OUTPUT
+Q:int countPos(int a[],int n){int c=0;for(int i=0;i<n;i++)if(a[i]>0)c++;return c;} int arr[]={-1,2,-3,4,5}; printf("%d",countPos(arr,5));
+ANS:3
+---
+TYPE:OUTPUT
+Q:float circle(float r){return 3.14*r*r;} printf("%.2f",circle(2));
+ANS:12.56
+---
+TYPE:OUTPUT
+Q:int sumFact(int n){if(n==0)return 1;return n*sumFact(n-1)+sumFact(n-2);} /* Not standard - just tracing */ int f(int n){if(n<=1)return 1;return n*f(n-1);} printf("%d",f(4));
+ANS:24
+---
+TYPE:MCQ
+Q:If a function does not explicitly return a value in C, what may happen?
+A:Returns 0 by default in all cases
+B:Undefined behavior may occur
+C:Compiler error always
+D:Returns NULL
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is the correct way to declare a pointer to a function returning int with an int parameter?
+A:int *func(int);
+B:int (*func)(int);
+C:int func*(int);
+D:(*int) func(int);
+ANS:B
+---
+TYPE:MCQ
+Q:What is the purpose of strncpy() over strcpy()?
+A:Works on integers
+B:Copies only n characters to prevent buffer overflow
+C:Converts case
+D:Finds substrings
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a recursive approach to compute sum of digits?
+A:while loop
+B:for loop
+C:sumDigits(n) = n%10 + sumDigits(n/10)
+D:sumDigits(n) = n*10 + sumDigits(n/10)
+ANS:C
+---
+TYPE:MCQ
+Q:What happens when two functions have the same name in C?
+A:The second definition is used
+B:It causes a compilation error
+C:Both are called simultaneously
+D:The first is ignored
+ANS:B
+---
+TYPE:MCQ
+Q:Which type of parameter passing in C can change the value of the actual argument?
+A:Call by value
+B:Call by name
+C:Call by reference using pointers
+D:Call by result
+ANS:C
+---
+TYPE:MCQ
+Q:What does fabs() return for fabs(-3.5)?
+A:-3.5
+B:3.5
+C:3
+D:4
+ANS:B
+---
+TYPE:MCQ
+Q:What is the function log10() used for?
+A:Logarithm to base 2
+B:Logarithm to base 10
+C:Natural logarithm
+D:Exponential function
+ANS:B
+---
+TYPE:MCQ
+Q:What does the keyword extern before a function declaration mean?
+A:Function is external to the program
+B:Function is defined in another file
+C:Function cannot return a value
+D:Function is global and static
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a characteristic of recursive functions?
+A:Have a base case
+B:Call themselves
+C:Always use less memory than loops
+D:Solve sub-problems of same type
+ANS:C
+---
+TYPE:FILL
+Q:The header file ___ must be included to use the function isalpha().
+ANS:ctype.h
+---
+TYPE:FILL
+Q:The ___ function in math.h returns the sine of an angle in radians.
+ANS:sin()
+---
+TYPE:FILL
+Q:The function prototype void swap(int *, int *); uses ___ parameters.
+ANS:pointer
+---
+TYPE:FILL
+Q:A function that takes another function as argument uses ___ pointers.
+ANS:function
+---
+TYPE:FILL
+Q:Recursive algorithms for tree traversal use ___ recursion.
+ANS:mutual or nested
+---
+TYPE:FILL
+Q:The function ___ splits a string based on delimiter character.
+ANS:strtok()
+---
+TYPE:FILL
+Q:The storage class ___ makes a global variable invisible outside its file.
+ANS:static
+---
+TYPE:FILL
+Q:When passing a multi-dimensional array, only the ___ dimension can be omitted.
+ANS:first
+---
+TYPE:FILL
+Q:The result of a function can be used directly in another ___ without storing it.
+ANS:expression/function call
+---
+TYPE:FILL
+Q:A function named main() serves as the ___ point of a C program.
+ANS:entry
+---
+TYPE:OUTPUT
+Q:int countdown2(int n){if(n<0)return 0;printf("%d ",n);return countdown2(n-1);} countdown2(4);
+ANS:4 3 2 1 0
+---
+TYPE:OUTPUT
+Q:int sumK(int a[],int n,int k){int s=0;for(int i=0;i<n;i++)if(a[i]%k==0)s+=a[i];return s;} int arr[]={2,3,4,6,8}; printf("%d",sumK(arr,5,2));
+ANS:20
+---
+TYPE:OUTPUT
+Q:void printMatrix(int a[][2],int r){for(int i=0;i<r;i++){for(int j=0;j<2;j++)printf("%d ",a[i][j]);printf("\n");}} int m[][2]={{1,2},{3,4}}; printMatrix(m,2);
+ANS:1 2 \n3 4
+---
+TYPE:OUTPUT
+Q:int expRec(int b,int e){if(e==0)return 1;if(e%2==0)return expRec(b*b,e/2);return b*expRec(b,e-1);} printf("%d",expRec(2,8));
+ANS:256
+---
+TYPE:OUTPUT
+Q:void printBackward(char *s,int len){if(len<0)return;printf("%c",s[len]);printBackward(s,len-1);} char s[]="abcd"; printBackward(s,3);
+ANS:dcba
+---
+TYPE:OUTPUT
+Q:int numOdd(int a[],int n){int c=0;for(int i=0;i<n;i++)if(a[i]%2!=0)c++;return c;} int arr[]={1,2,3,4,5}; printf("%d",numOdd(arr,5));
+ANS:3
+---
+TYPE:OUTPUT
+Q:float power2(float b,int e){if(e==0)return 1;return b*power2(b,e-1);} printf("%.0f",power2(2,10));
+ANS:1024
+---
+TYPE:OUTPUT
+Q:int allPos(int a[],int n){for(int i=0;i<n;i++)if(a[i]<0)return 0;return 1;} int arr[]={1,2,3,4}; printf("%d",allPos(arr,4));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int allPos(int a[],int n){for(int i=0;i<n;i++)if(a[i]<0)return 0;return 1;} int arr[]={1,-2,3}; printf("%d",allPos(arr,3));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int count0(int a[],int n){int c=0;for(int i=0;i<n;i++)if(a[i]==0)c++;return c;} int arr[]={0,1,0,2,0}; printf("%d",count0(arr,5));
+ANS:3
+---
+TYPE:MCQ
+Q:What is the purpose of the va_start macro in C?
+A:Starts the main function
+B:Initializes variable argument list processing
+C:Starts a loop
+D:Begins a recursive call
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is true about static functions in C?
+A:They can be accessed from any file
+B:They are available only within the file they are defined in
+C:They are always recursive
+D:They do not have return types
+ANS:B
+---
+TYPE:MCQ
+Q:Which function is used to search for an element in a sorted array using standard library?
+A:search()
+B:find()
+C:bsearch()
+D:locate()
+ANS:C
+---
+TYPE:MCQ
+Q:What does the function realloc() do?
+A:Reallocates static memory
+B:Resizes previously allocated memory
+C:Releases memory
+D:Duplicates memory
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a correct usage of the function pointer?
+A:int result = *funcPtr(5);
+B:int result = funcPtr(5);
+C:int result = funcPtr->5;
+D:int result = &funcPtr(5);
+ANS:B
+---
+TYPE:MCQ
+Q:What is the return type of the main() function in C99 standard?
+A:void
+B:char
+C:int
+D:float
+ANS:C
+---
+TYPE:MCQ
+Q:Which function from stdlib.h terminates program with a status code?
+A:return()
+B:terminate()
+C:exit()
+D:abort()
+ANS:C
+---
+TYPE:MCQ
+Q:Which concept allows a function to accept different types of arguments in C using macros?
+A:Function overloading
+B:Generic functions using void*
+C:Templates
+D:Inheritance
+ANS:B
+---
+TYPE:MCQ
+Q:The function calloc() differs from malloc() by:
+A:Returning char*
+B:Accepting two arguments and initializing memory to zero
+C:Allocating on the stack
+D:Being available in stdio.h
+ANS:B
+---
+TYPE:MCQ
+Q:A function is said to be reentrant if:
+A:It calls itself recursively
+B:It can be safely called by multiple threads simultaneously
+C:It uses only global variables
+D:It returns multiple times
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function is used to look up an element in a sorted array using binary search.
+ANS:bsearch()
+---
+TYPE:FILL
+Q:A function defined with the static keyword inside a file has ___ scope.
+ANS:file/translation unit
+---
+TYPE:FILL
+Q:The ___ macro in stdarg.h retrieves the next argument in a variable argument list.
+ANS:va_arg
+---
+TYPE:FILL
+Q:The ___ macro ends the variable argument list traversal.
+ANS:va_end
+---
+TYPE:FILL
+Q:A function taking void as parameter means it accepts ___ arguments.
+ANS:no/zero
+---
+TYPE:FILL
+Q:The C standard ___ mandates that main() must return int.
+ANS:C99
+---
+TYPE:FILL
+Q:The ___ function copies n bytes from one memory region to another.
+ANS:memcpy()
+---
+TYPE:FILL
+Q:In bottom-up recursion, the ___ case is reached first.
+ANS:base
+---
+TYPE:FILL
+Q:The ___ function converts a double to its string representation.
+ANS:sprintf() or gcvt()
+---
+TYPE:FILL
+Q:A function that takes another function as argument is called a ___ order function.
+ANS:higher
+---
+TYPE:OUTPUT
+Q:int hailstone(int n){if(n==1)return 0;if(n%2==0)return 1+hailstone(n/2);return 1+hailstone(3*n+1);} printf("%d",hailstone(6));
+ANS:8
+---
+TYPE:OUTPUT
+Q:int bSearch(int a[],int l,int r,int k){if(l>r)return -1;int m=(l+r)/2;if(a[m]==k)return m;if(a[m]<k)return bSearch(a,m+1,r,k);return bSearch(a,l,m-1,k);} int arr[]={1,3,5,7,9}; printf("%d",bSearch(arr,0,4,7));
+ANS:3
+---
+TYPE:OUTPUT
+Q:void hanoi(int n,char a,char b,char c){if(n==1){printf("Move from %c to %c\n",a,c);return;} hanoi(n-1,a,c,b);printf("Move from %c to %c\n",a,c);hanoi(n-1,b,a,c);} hanoi(2,'A','B','C');
+ANS:Move from A to B \nMove from A to C \nMove from B to C
+---
+TYPE:OUTPUT
+Q:int isPerfect(int n){int s=0;for(int i=1;i<n;i++)if(n%i==0)s+=i;return s==n;} printf("%d",isPerfect(6));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int isPerfect(int n){int s=0;for(int i=1;i<n;i++)if(n%i==0)s+=i;return s==n;} printf("%d",isPerfect(12));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int ackermann(int m,int n){if(m==0)return n+1;if(n==0)return ackermann(m-1,1);return ackermann(m-1,ackermann(m,n-1));} printf("%d",ackermann(1,1));
+ANS:3
+---
+TYPE:OUTPUT
+Q:int arrMul(int a[],int n){if(n==1)return a[0];return a[n-1]*arrMul(a,n-1);} int arr[]={1,2,3,4,5}; printf("%d",arrMul(arr,5));
+ANS:120
+---
+TYPE:OUTPUT
+Q:void bubbleSort(int a[],int n){for(int i=0;i<n-1;i++)for(int j=0;j<n-i-1;j++)if(a[j]>a[j+1]){int t=a[j];a[j]=a[j+1];a[j+1]=t;}} int arr[]={3,1,4,1,5}; bubbleSort(arr,5); printf("%d %d %d %d %d",arr[0],arr[1],arr[2],arr[3],arr[4]);
+ANS:1 1 3 4 5
+---
+TYPE:OUTPUT
+Q:int stepsTo1(int n){if(n==1)return 0;if(n%2==0)return 1+stepsTo1(n/2);return 1+stepsTo1(n-1);} printf("%d",stepsTo1(8));
+ANS:3
+---
+TYPE:OUTPUT
+Q:int harmonic(int n){if(n==1)return 1;return harmonic(n-1);} /* simplified */ int sumTo(int n){if(n==0)return 0;return n+sumTo(n-1);} printf("%d",sumTo(6));
+ANS:21
+---
+TYPE:OUTPUT
+Q:int twoExp(int n){if(n==0)return 1;return 2*twoExp(n-1);} printf("%d",twoExp(5));
+ANS:32
+---
+TYPE:MCQ
+Q:Which of the following is a correct use of call by reference?
+A:func(x);
+B:func(&x);
+C:func(*x);
+D:func(x[]);
+ANS:B
+---
+TYPE:MCQ
+Q:What is the result of calling a void function on the right side of an assignment?
+A:Returns 0
+B:Compilation error
+C:Returns garbage
+D:Returns NULL
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a function that returns a pointer to int?
+A:int func*();
+B:int *func();
+C:*int func();
+D:int &func();
+ANS:B
+---
+TYPE:MCQ
+Q:What happens when we pass a structure by value to a function?
+A:Only address is passed
+B:A complete copy of the structure is made
+C:Only first member is passed
+D:Structure cannot be passed
+ANS:B
+---
+TYPE:MCQ
+Q:Which is more efficient: passing large structure by value or by pointer?
+A:By value
+B:By pointer
+C:Both are same
+D:Depends on compiler
+ANS:B
+---
+TYPE:MCQ
+Q:What is the main advantage of recursive functions?
+A:Faster than all loops
+B:Code is shorter and problems are expressed more naturally
+C:No memory usage
+D:No base case needed
+ANS:B
+---
+TYPE:FILL
+Q:A function that returns a pointer to a local variable causes ___ behavior.
+ANS:undefined
+---
+TYPE:FILL
+Q:The process of executing the same function body multiple times with different inputs is called ___.
+ANS:function invocation/calling
+---
+TYPE:FILL
+Q:The stack grows ___ with each recursive function call.
+ANS:deeper/larger
+---
+TYPE:FILL
+Q:A function may be called from within its own ___ statement.
+ANS:return
+---
+TYPE:FILL
+Q:Functions help achieve ___ in large software projects.
+ANS:modularity/separation of concerns
+---
+TYPE:OUTPUT
+Q:int neg2(int x){return -x;} printf("%d",neg2(neg2(5)));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int isZero(int x){return x==0;} printf("%d",isZero(0));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int triple(int x){return 3*x;} printf("%d",triple(triple(2)));
+ANS:18
+---
+TYPE:OUTPUT
+Q:void zeroArr(int a[],int n){for(int i=0;i<n;i++)a[i]=0;} int arr[]={5,6,7}; zeroArr(arr,3); printf("%d %d %d",arr[0],arr[1],arr[2]);
+ANS:0 0 0
+---
+TYPE:OUTPUT
+Q:int succ(int n){return n+1;} int pred(int n){return n-1;} printf("%d",succ(pred(10)));
+ANS:10
+---
+TYPE:OUTPUT
+Q:int between(int x,int a,int b){return x>=a&&x<=b;} printf("%d",between(5,1,10));
+ANS:1
+---
+TYPE:OUTPUT
+Q:int between(int x,int a,int b){return x>=a&&x<=b;} printf("%d",between(15,1,10));
+ANS:0
+---
+TYPE:OUTPUT
+Q:float percent(int part,int total){return (float)part/total*100;} printf("%.1f",percent(25,200));
+ANS:12.5
+---
+TYPE:OUTPUT
+Q:int sumN2(int n){return n*(n+1)/2;} printf("%d",sumN2(100));
+ANS:5050
+---
+TYPE:MCQ
+Q:Which of the following is true about the main() function?
+A:It can be called recursively
+B:It cannot take parameters
+C:It must always be the first function in the file
+D:It cannot return a value
+ANS:A
+---
+TYPE:MCQ
+Q:What is the output of a function call when the return value is ignored?
+A:Compilation error
+B:Warning only, program continues
+C:Program terminates
+D:Return value stored in temp variable
+ANS:B
+---
+TYPE:MCQ
+Q:If a function calls main() recursively, what can happen?
+A:Always infinite recursion
+B:Can work but may cause stack overflow if not handled
+C:Compilation error
+D:Segmentation fault always
+ANS:B
+---
+TYPE:FILL
+Q:A function without a return type in older C standards defaults to type ___.
+ANS:int
+---
+TYPE:FILL
+Q:The ___ function is used to compare two memory regions byte by byte.
+ANS:memcmp()
+---
+TYPE:MCQ
+Q:Which of the following is a correct function prototype for a function that takes no arguments and returns a float?
+A:float func(void);
+B:float func(none);
+C:void func(float);
+D:func(float);
+ANS:A
+---
+TYPE:MCQ
+Q:What is the role of the stack pointer during a function call?
+A:Points to the global variables
+B:Points to the top of the call stack tracking current frame
+C:Points to the heap
+D:Points to the return value
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is true for both call by value and call by reference?
+A:Original variable is modified
+B:A function is called
+C:Address is passed
+D:Copy is always made
+ANS:B
+---
+TYPE:OUTPUT
+Q:int clamp(int x,int lo,int hi){if(x<lo)return lo;if(x>hi)return hi;return x;} printf("%d %d %d",clamp(5,1,10),clamp(-1,1,10),clamp(15,1,10));
+ANS:5 1 10
+---
+TYPE:OUTPUT
+Q:int sign(int x){if(x>0)return 1;if(x<0)return -1;return 0;} printf("%d %d %d",sign(5),sign(-3),sign(0));
+ANS:1 -1 0

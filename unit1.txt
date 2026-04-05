@@ -1,0 +1,3212 @@
+TYPE:MCQ
+Q:What is the first step in program development?
+A:Coding
+B:Testing
+C:Algorithm
+D:Debugging
+ANS:C
+---
+TYPE:MCQ
+Q:Which translator converts high-level language to machine code in one go?
+A:Assembler
+B:Interpreter
+C:Compiler
+D:Loader
+ANS:C
+---
+TYPE:FILL
+Q:Flowchart uses ___ to represent decisions.
+ANS:diamond
+---
+TYPE:MCQ
+Q:Which is a keyword in C?
+A:var
+B:int
+C:define
+D:let
+ANS:B
+---
+TYPE:MCQ
+Q:Which operator is used for assignment in C?
+A:==
+B:=
+C:!=
+D:<=
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 5+3*2);
+ANS:11
+---
+TYPE:MCQ
+Q:Which is NOT a valid data type in C?
+A:int
+B:float
+C:string
+D:char
+ANS:C
+---
+TYPE:FILL
+Q:Preprocessor directive for including a file is ___
+ANS:#include
+---
+TYPE:MCQ
+Q:Debugging means?
+A:Writing code
+B:Finding and fixing errors
+C:Compiling code
+D:Executing a program
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5; printf("%d", a++);
+ANS:5
+---
+TYPE:MCQ
+Q:Which symbol starts a preprocessor directive in C?
+A:@
+B:$
+C:#
+D:&
+ANS:C
+---
+TYPE:MCQ
+Q:An algorithm must be?
+A:Written in C
+B:Finite and unambiguous
+C:Compiled before use
+D:In flowchart form only
+ANS:B
+---
+TYPE:FILL
+Q:The extension of a C source file is ___
+ANS:.c
+---
+TYPE:MCQ
+Q:Which storage class keeps a variable alive throughout the program?
+A:auto
+B:register
+C:static
+D:extern
+ANS:C
+---
+TYPE:MCQ
+Q:Which operator checks equality in C?
+A:=
+B:!=
+C:==
+D:=>
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 10%3);
+ANS:1
+---
+TYPE:MCQ
+Q:The process of translating assembly language to machine code is done by?
+A:Compiler
+B:Interpreter
+C:Assembler
+D:Linker
+ANS:C
+---
+TYPE:FILL
+Q:The ___ operator is used to get address of a variable in C.
+ANS:&
+---
+TYPE:MCQ
+Q:Which of the following is a valid C identifier?
+A:2variable
+B:my_var
+C:int
+D:my-var
+ANS:B
+---
+TYPE:MCQ
+Q:What does the #define directive do?
+A:Includes a file
+B:Defines a macro or constant
+C:Declares a variable
+D:Calls a function
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=7; printf("%d", ++x);
+ANS:8
+---
+TYPE:MCQ
+Q:Which I/O function reads a character in C?
+A:scanf
+B:getchar
+C:gets
+D:printf
+ANS:B
+---
+TYPE:FILL
+Q:The format specifier for a float in printf is ___
+ANS:%f
+---
+TYPE:MCQ
+Q:Which step comes after algorithm development?
+A:Problem analysis
+B:Coding
+C:Testing
+D:Maintenance
+ANS:B
+---
+TYPE:MCQ
+Q:A flowchart oval/ellipse represents?
+A:Decision
+B:Process
+C:Start or End
+D:Input/Output
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 2<<2);
+ANS:8
+---
+TYPE:MCQ
+Q:Which is a logical operator in C?
+A:&
+B:&&
+C:|
+D:^
+ANS:B
+---
+TYPE:FILL
+Q:The ___ keyword declares a constant in C using const.
+ANS:const
+---
+TYPE:MCQ
+Q:What is the size of int on a 32-bit system?
+A:1 byte
+B:2 bytes
+C:4 bytes
+D:8 bytes
+ANS:C
+---
+TYPE:MCQ
+Q:Which header file is required for printf and scanf?
+A:stdlib.h
+B:string.h
+C:stdio.h
+D:math.h
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%c", 65);
+ANS:A
+---
+TYPE:MCQ
+Q:Which type casting is done automatically by the compiler?
+A:Explicit casting
+B:Implicit casting
+C:Manual casting
+D:Forced casting
+ANS:B
+---
+TYPE:FILL
+Q:The ___ loop in C checks the condition at the bottom.
+ANS:do-while
+---
+TYPE:MCQ
+Q:What is the return type of main() in standard C?
+A:void
+B:int
+C:char
+D:float
+ANS:B
+---
+TYPE:MCQ
+Q:Which operator gives the size of a data type?
+A:size
+B:sizeof
+C:length
+D:bytes
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", sizeof(char));
+ANS:1
+---
+TYPE:MCQ
+Q:An interpreter translates code?
+A:All at once before execution
+B:Line by line during execution
+C:After the program ends
+D:Only during debugging
+ANS:B
+---
+TYPE:FILL
+Q:The ___ directive tells the compiler to replace every occurrence of a name with a value.
+ANS:#define
+---
+TYPE:MCQ
+Q:Which of these is NOT a valid storage class in C?
+A:auto
+B:static
+C:dynamic
+D:extern
+ANS:C
+---
+TYPE:MCQ
+Q:The modulus operator % works on?
+A:float only
+B:int only
+C:char only
+D:double only
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=10,b=3; printf("%d",a/b);
+ANS:3
+---
+TYPE:MCQ
+Q:Which step in program development involves checking if the program is correct?
+A:Coding
+B:Testing and debugging
+C:Algorithm design
+D:Documentation
+ANS:B
+---
+TYPE:FILL
+Q:The ___ format specifier is used to print a character.
+ANS:%c
+---
+TYPE:MCQ
+Q:A constant whose value cannot change is declared using?
+A:static
+B:const
+C:extern
+D:volatile
+ANS:B
+---
+TYPE:MCQ
+Q:Which is a bitwise AND operator?
+A:&&
+B:&
+C:|
+D:^
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 5==5);
+ANS:1
+---
+TYPE:MCQ
+Q:What does EOF stand for?
+A:End of File
+B:Error on Function
+C:End of Format
+D:Execution of File
+ANS:A
+---
+TYPE:FILL
+Q:The keyword ___ is used to exit a loop early in C.
+ANS:break
+---
+TYPE:MCQ
+Q:Which function is used for formatted output in C?
+A:puts
+B:putchar
+C:printf
+D:write
+ANS:C
+---
+TYPE:MCQ
+Q:The auto storage class variable is stored in?
+A:Register
+B:Heap
+C:Stack
+D:Data segment
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=5; printf("%d", x>3 ? 1 : 0);
+ANS:1
+---
+TYPE:MCQ
+Q:Which is NOT a step in program development?
+A:Problem analysis
+B:Algorithm design
+C:Hardware repair
+D:Testing
+ANS:C
+---
+TYPE:FILL
+Q:In C, ___ is used to print a newline character.
+ANS:\n
+---
+TYPE:MCQ
+Q:What kind of error occurs when the program runs but gives wrong output?
+A:Syntax error
+B:Logical error
+C:Runtime error
+D:Compile error
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the correct way to declare an integer variable in C?
+A:integer x;
+B:int x;
+C:var x;
+D:num x;
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", !0);
+ANS:1
+---
+TYPE:MCQ
+Q:What is the purpose of a linker?
+A:Translate source code
+B:Link object files into executable
+C:Debug the program
+D:Manage memory during runtime
+ANS:B
+---
+TYPE:FILL
+Q:The ___ specifier in printf prints an integer in octal format.
+ANS:%o
+---
+TYPE:MCQ
+Q:Which of the following represents an invalid variable name?
+A:_count
+B:total1
+C:3score
+D:myVar
+ANS:C
+---
+TYPE:MCQ
+Q:What is a structured programming approach based on?
+A:Random code flow
+B:Sequence, Selection, Iteration
+C:Only functions
+D:Object-based design
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=6,b=4; printf("%d", a&b);
+ANS:4
+---
+TYPE:MCQ
+Q:The register storage class stores variables in?
+A:Stack
+B:Heap
+C:CPU register
+D:Hard disk
+ANS:C
+---
+TYPE:FILL
+Q:The ___ format specifier prints a hexadecimal number.
+ANS:%x
+---
+TYPE:MCQ
+Q:Which function reads a string in C?
+A:scanf with %c
+B:gets
+C:getchar
+D:putchar
+ANS:B
+---
+TYPE:MCQ
+Q:What is the value of sizeof(float)?
+A:1
+B:2
+C:4
+D:8
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 3!=3);
+ANS:0
+---
+TYPE:MCQ
+Q:Data type casting from int to float is called?
+A:Narrowing
+B:Widening
+C:Truncating
+D:Rounding
+ANS:B
+---
+TYPE:FILL
+Q:In C, comments are written using // or ___
+ANS:/* */
+---
+TYPE:MCQ
+Q:Which control structure is used to choose between alternatives?
+A:for
+B:while
+C:if-else
+D:do-while
+ANS:C
+---
+TYPE:MCQ
+Q:What does the extern storage class indicate?
+A:Variable stored in register
+B:Variable defined in another file
+C:Variable stored on heap
+D:Variable that cannot change
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 1||0);
+ANS:1
+---
+TYPE:MCQ
+Q:A flowchart parallelogram represents?
+A:Decision
+B:Process
+C:Start/End
+D:Input/Output
+ANS:D
+---
+TYPE:FILL
+Q:The ___ specifier prints an unsigned integer.
+ANS:%u
+---
+TYPE:MCQ
+Q:Which is a unary operator in C?
+A:+
+B:*
+C:++
+D:/
+ANS:C
+---
+TYPE:MCQ
+Q:What is the output data type when int is divided by float?
+A:int
+B:float
+C:double
+D:char
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=4; printf("%d", x<<1);
+ANS:8
+---
+TYPE:MCQ
+Q:Which preprocessor directive conditionally compiles code?
+A:#define
+B:#include
+C:#ifdef
+D:#pragma
+ANS:C
+---
+TYPE:FILL
+Q:The ___ keyword skips the rest of the current loop iteration.
+ANS:continue
+---
+TYPE:MCQ
+Q:What does \t represent in a string?
+A:Tab character
+B:Terminal
+C:Text
+D:Type
+ANS:A
+---
+TYPE:MCQ
+Q:Which of these is a relational operator?
+A:&&
+B:||
+C:>=
+D:++
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 0&&1);
+ANS:0
+---
+TYPE:MCQ
+Q:What is the first line of a typical C program?
+A:int main()
+B:#include <stdio.h>
+C:void start()
+D:begin
+ANS:B
+---
+TYPE:FILL
+Q:The ___ value is returned from main() to indicate successful execution.
+ANS:0
+---
+TYPE:MCQ
+Q:A variable declared inside a function without any storage class is?
+A:static
+B:extern
+C:auto
+D:register
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is NOT a keyword in C?
+A:for
+B:while
+C:loop
+D:if
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=5; a+=3; printf("%d",a);
+ANS:8
+---
+TYPE:MCQ
+Q:Flowchart rectangles represent?
+A:Decisions
+B:Processes/Operations
+C:Start/End
+D:Input/Output
+ANS:B
+---
+TYPE:FILL
+Q:The ___ operator is used to dereference a pointer.
+ANS:*
+---
+TYPE:MCQ
+Q:Which escape sequence represents a null character?
+A:\n
+B:\t
+C:\0
+D:\\
+ANS:C
+---
+TYPE:MCQ
+Q:What type of language is C considered?
+A:Low-level language
+B:Middle-level language
+C:High-level language
+D:Assembly language
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 5*2+10/2);
+ANS:15
+---
+TYPE:MCQ
+Q:Which is the correct syntax for a single line comment in C?
+A:<!-- comment -->
+B:/* comment
+C:// comment
+D:# comment
+ANS:C
+---
+TYPE:FILL
+Q:In C, the main function must return a value of type ___
+ANS:int
+---
+TYPE:MCQ
+Q:Which function outputs a string followed by a newline?
+A:printf
+B:puts
+C:putchar
+D:write
+ANS:B
+---
+TYPE:MCQ
+Q:The process of finding errors in a program is called?
+A:Compiling
+B:Linking
+C:Debugging
+D:Executing
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=10; printf("%d", x%4);
+ANS:2
+---
+TYPE:MCQ
+Q:Which header includes mathematical functions like sqrt()?
+A:stdio.h
+B:stdlib.h
+C:math.h
+D:ctype.h
+ANS:C
+---
+TYPE:FILL
+Q:The C keyword ___ is used to define a new type alias.
+ANS:typedef
+---
+TYPE:MCQ
+Q:What is an algorithm?
+A:A programming language
+B:Step-by-step solution to a problem
+C:A type of compiler
+D:A hardware component
+ANS:B
+---
+TYPE:MCQ
+Q:Which operator has the highest precedence in C?
+A:+
+B:*
+C:()
+D:==
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", (int)3.9);
+ANS:3
+---
+TYPE:MCQ
+Q:In C, scanf uses ___ before a variable to store input.
+A:%
+B:&
+C:*
+D:#
+ANS:B
+---
+TYPE:FILL
+Q:The size of a double data type is ___ bytes.
+ANS:8
+---
+TYPE:MCQ
+Q:Which statement exits from a switch case?
+A:exit
+B:stop
+C:break
+D:return
+ANS:C
+---
+TYPE:MCQ
+Q:What is an unformatted I/O function?
+A:printf
+B:scanf
+C:getchar
+D:fprintf
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=3,b=5; printf("%d",a>b?a:b);
+ANS:5
+---
+TYPE:MCQ
+Q:The C compiler generates which type of file?
+A:.txt
+B:.exe only
+C:.obj or .o
+D:.cpp
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function in C exits the program immediately.
+ANS:exit()
+---
+TYPE:MCQ
+Q:Which of these is an example of implicit type conversion?
+A:(float)5
+B:int x = 3.5;
+C:(int)'a'
+D:float(3)
+ANS:B
+---
+TYPE:MCQ
+Q:A static variable inside a function retains its value?
+A:Never
+B:Only during the first call
+C:Between function calls
+D:Only in global scope
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d",10>>1);
+ANS:5
+---
+TYPE:MCQ
+Q:Which is correct about the C language?
+A:It is an object-oriented language
+B:It does not support functions
+C:It is a structured procedural language
+D:It cannot handle pointers
+ANS:C
+---
+TYPE:FILL
+Q:The ___ operator performs logical NOT.
+ANS:!
+---
+TYPE:MCQ
+Q:Which function reads formatted input from keyboard?
+A:printf
+B:puts
+C:scanf
+D:gets
+ANS:C
+---
+TYPE:MCQ
+Q:In structured programming, which construct handles repetition?
+A:if-else
+B:switch
+C:loop
+D:typedef
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=5; printf("%d", x--);
+ANS:5
+---
+TYPE:MCQ
+Q:The value of an uninitialized local variable in C is?
+A:0
+B:NULL
+C:Garbage value
+D:-1
+ANS:C
+---
+TYPE:FILL
+Q:To print a percentage sign using printf, you write ___
+ANS:%%
+---
+TYPE:MCQ
+Q:Which keyword makes a variable globally accessible across files?
+A:static
+B:auto
+C:extern
+D:register
+ANS:C
+---
+TYPE:MCQ
+Q:What is the result of dividing two integers in C?
+A:Float result
+B:Integer result (truncated)
+C:Double result
+D:Always 0
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 8/3);
+ANS:2
+---
+TYPE:MCQ
+Q:Which of the following is a valid floating-point literal in C?
+A:3
+B:3.0
+C:'3'
+D:"3"
+ANS:B
+---
+TYPE:FILL
+Q:The ___ symbol is used to end every C statement.
+ANS:;
+---
+TYPE:MCQ
+Q:The conditional (ternary) operator in C is?
+A:if-else
+B:?:
+C:::
+D:switch
+ANS:B
+---
+TYPE:MCQ
+Q:Which is NOT a valid escape sequence in C?
+A:\n
+B:\t
+C:\p
+D:\\
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=2,b=3; printf("%d",a^b);
+ANS:1
+---
+TYPE:MCQ
+Q:Which phase comes right before compiling in program development?
+A:Linking
+B:Testing
+C:Coding
+D:Executing
+ANS:C
+---
+TYPE:FILL
+Q:In C, global variables are stored in the ___ memory segment.
+ANS:data
+---
+TYPE:MCQ
+Q:Which of these correctly casts a float to int?
+A:[int]f
+B:(int)f
+C:int(f)
+D:cast(int,f)
+ANS:B
+---
+TYPE:MCQ
+Q:The %s format specifier is used for?
+A:Short integer
+B:String
+C:Signed integer
+D:Scientific notation
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 4|2);
+ANS:6
+---
+TYPE:MCQ
+Q:Which storage class variable has the fastest access?
+A:auto
+B:extern
+C:static
+D:register
+ANS:D
+---
+TYPE:FILL
+Q:The ___ directive prevents multiple inclusions of the same header file.
+ANS:#ifndef
+---
+TYPE:MCQ
+Q:What is the output of printf("%f", 1.0/3.0) approximately?
+A:0.000000
+B:0.333333
+C:3.000000
+D:1.000000
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is the correct syntax for a multi-line comment?
+A:// this is a comment //
+B:/* this is a comment */
+C:## this is a comment
+D:-- this is a comment
+ANS:B
+---
+TYPE:OUTPUT
+Q:char c='A'; printf("%d",c);
+ANS:65
+---
+TYPE:MCQ
+Q:Which type of error is detected at compile time?
+A:Logical error
+B:Runtime error
+C:Syntax error
+D:Semantic error
+ANS:C
+---
+TYPE:FILL
+Q:The C keyword ___ is used to return a value from a function.
+ANS:return
+---
+TYPE:MCQ
+Q:Implicit conversion from char to int in C is called?
+A:Type casting
+B:Promotion
+C:Truncation
+D:Demotion
+ANS:B
+---
+TYPE:MCQ
+Q:A flowchart arrow represents?
+A:Decision
+B:Process
+C:Flow of control
+D:Start
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=0; printf("%d",!x);
+ANS:1
+---
+TYPE:MCQ
+Q:The #undef directive is used to?
+A:Include a file
+B:Define a macro
+C:Remove a defined macro
+D:End the program
+ANS:C
+---
+TYPE:FILL
+Q:The ___ data type stores a single character in C.
+ANS:char
+---
+TYPE:MCQ
+Q:What happens when you cast float 3.9 to int?
+A:It rounds to 4
+B:It truncates to 3
+C:Error occurs
+D:It becomes 3.0
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a valid C keyword?
+A:print
+B:input
+C:switch
+D:output
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=10; a-=3; printf("%d",a);
+ANS:7
+---
+TYPE:MCQ
+Q:Which operator is right-associative in C?
+A:+
+B:=
+C:*
+D:/
+ANS:B
+---
+TYPE:FILL
+Q:To read a character using scanf, the format specifier is ___
+ANS:%c
+---
+TYPE:MCQ
+Q:The default value of a global integer variable in C is?
+A:-1
+B:Garbage
+C:0
+D:NULL
+ANS:C
+---
+TYPE:MCQ
+Q:Which is a valid declaration of a constant in C?
+A:constant int x=5;
+B:const int x=5;
+C:int const x;
+D:define int x=5;
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",~0);
+ANS:-1
+---
+TYPE:MCQ
+Q:Which of these is NOT an arithmetic operator?
+A:+
+B:-
+C:&&
+D:*
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function prints a character to the screen.
+ANS:putchar()
+---
+TYPE:MCQ
+Q:In C, which keyword starts a loop that always runs at least once?
+A:for
+B:while
+C:do
+D:loop
+ANS:C
+---
+TYPE:MCQ
+Q:What does the %e format specifier print?
+A:Error code
+B:Scientific notation float
+C:Exponential integer
+D:Empty string
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=5,y=2; printf("%d",x%y);
+ANS:1
+---
+TYPE:MCQ
+Q:Which type can hold the widest range of values?
+A:int
+B:float
+C:char
+D:long double
+ANS:D
+---
+TYPE:FILL
+Q:The ___ operator in C evaluates two expressions but returns the value of the last one.
+ANS:,
+---
+TYPE:MCQ
+Q:The compilation process converts source code to?
+A:Binary executable
+B:Object code
+C:Assembly code
+D:Bytecode
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement best describes structured programming?
+A:Using global variables throughout
+B:Avoiding functions
+C:Dividing program into logical blocks using loops, conditions, and functions
+D:Writing all code in main()
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 2*3+4/2);
+ANS:8
+---
+TYPE:MCQ
+Q:Which of the following is a preprocessor directive?
+A:scanf
+B:#include
+C:int
+D:printf
+ANS:B
+---
+TYPE:FILL
+Q:The ___ specifier in printf is used to control minimum width of output.
+ANS:%5d
+---
+TYPE:MCQ
+Q:A syntax error occurs due to?
+A:Wrong logic
+B:Hardware fault
+C:Violation of grammar rules of the language
+D:Memory overflow
+ANS:C
+---
+TYPE:MCQ
+Q:The bitwise OR operator in C is?
+A:||
+B:|
+C:&
+D:^
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5; printf("%d",a*=2);
+ANS:10
+---
+TYPE:MCQ
+Q:Which escape character is used for a backspace?
+A:\n
+B:\t
+C:\b
+D:\r
+ANS:C
+---
+TYPE:FILL
+Q:The ___ directive includes another file's contents.
+ANS:#include
+---
+TYPE:MCQ
+Q:The sizeof operator returns a value of type?
+A:int
+B:float
+C:size_t
+D:long
+ANS:C
+---
+TYPE:MCQ
+Q:What is the range of a char data type?
+A:0 to 255
+B:-128 to 127
+C:0 to 127
+D:-256 to 256
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=3; printf("%d",x+=x);
+ANS:6
+---
+TYPE:MCQ
+Q:The process of removing logical errors from a program is called?
+A:Compiling
+B:Testing
+C:Debugging
+D:Linking
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function reads a single character from stdin without echo.
+ANS:getch()
+---
+TYPE:MCQ
+Q:Which of these is the address-of operator in C?
+A:*
+B:->
+C:&
+D:.
+ANS:C
+---
+TYPE:MCQ
+Q:What is the function of a preprocessor in C?
+A:Converts code to machine language
+B:Processes directives before compilation
+C:Links object files
+D:Executes the program
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", sizeof(int)*2);
+ANS:8
+---
+TYPE:MCQ
+Q:Which is NOT a feature of the C language?
+A:Pointers
+B:Structured programming
+C:Inheritance
+D:Portability
+ANS:C
+---
+TYPE:FILL
+Q:The ___ format specifier prints a long integer.
+ANS:%ld
+---
+TYPE:MCQ
+Q:Which of the following stores a real number?
+A:int
+B:char
+C:double
+D:short
+ANS:C
+---
+TYPE:MCQ
+Q:Which is the correct way to include a user-defined header file?
+A:#include <myfile.h>
+B:#include "myfile.h"
+C:#import "myfile.h"
+D:#header "myfile.h"
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5,b=10; printf("%d",a==b);
+ANS:0
+---
+TYPE:MCQ
+Q:The execution of a C program always starts from?
+A:The first function defined
+B:main()
+C:The first variable declared
+D:The include statement
+ANS:B
+---
+TYPE:FILL
+Q:In C, ___ is used to declare that a variable will not change.
+ANS:const
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a double?
+A:double x = 5;
+B:dbl x = 5.0;
+C:decimal x = 5.0;
+D:float x = 5.0L;
+ANS:A
+---
+TYPE:MCQ
+Q:Which step comes LAST in program development?
+A:Coding
+B:Testing
+C:Maintenance and documentation
+D:Compiling
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=10; printf("%d", x/=3);
+ANS:3
+---
+TYPE:MCQ
+Q:The scope of a local variable in C is?
+A:Entire program
+B:The block it is declared in
+C:Only main function
+D:All functions
+ANS:B
+---
+TYPE:FILL
+Q:The ___ statement in C is used to select among multiple options using an integer.
+ANS:switch
+---
+TYPE:MCQ
+Q:Which of the following is a valid character constant?
+A:"A"
+B:'AB'
+C:'A'
+D:A
+ANS:C
+---
+TYPE:MCQ
+Q:In C, 0 represents?
+A:True
+B:False
+C:Null character
+D:Both B and C
+ANS:D
+---
+TYPE:OUTPUT
+Q:int a=2; printf("%d",a<<3);
+ANS:16
+---
+TYPE:MCQ
+Q:Which of the following best describes a compiler?
+A:Runs code line by line
+B:Translates entire source code to machine code at once
+C:Manages memory only
+D:Loads programs into memory
+ANS:B
+---
+TYPE:FILL
+Q:The C standard library function ___ converts a string to an integer.
+ANS:atoi()
+---
+TYPE:MCQ
+Q:Which data type is used to store a truth value in C?
+A:bool
+B:int (0 or 1)
+C:bit
+D:truth
+ANS:B
+---
+TYPE:MCQ
+Q:The operator -> is used to access structure members through a?
+A:Variable
+B:Array
+C:Pointer
+D:Function
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d", 7&3);
+ANS:3
+---
+TYPE:MCQ
+Q:A runtime error occurs?
+A:Before compilation
+B:During execution
+C:During linking
+D:During loading
+ANS:B
+---
+TYPE:FILL
+Q:The ___ section of a C program contains executable statements.
+ANS:main()
+---
+TYPE:MCQ
+Q:Which is NOT a valid integer type in C?
+A:short
+B:long
+C:huge
+D:unsigned
+ANS:C
+---
+TYPE:MCQ
+Q:Data type casting explicitly is written as?
+A:auto x = (float)y;
+B:float x = (float)y;
+C:float x = convert(y);
+D:x = float(y);
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=-5; printf("%d",x<0?-x:x);
+ANS:5
+---
+TYPE:MCQ
+Q:The puts() function automatically adds which character at the end?
+A:\t
+B:\0
+C:\n
+D:\b
+ANS:C
+---
+TYPE:FILL
+Q:In C, ___ is the wildcard used to match any remaining case in a switch.
+ANS:default
+---
+TYPE:MCQ
+Q:Which operator decrements a value by 1?
+A:+-
+B:--
+C:-=
+D:!
+ANS:B
+---
+TYPE:MCQ
+Q:A C program must always have at least?
+A:A printf statement
+B:A main() function
+C:A header file
+D:At least one variable
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=1; while(x<4){printf("%d",x);x++;} 
+ANS:123
+---
+TYPE:MCQ
+Q:Which is NOT a type of error in programming?
+A:Syntax error
+B:Logical error
+C:Runtime error
+D:Grammar error
+ANS:D
+---
+TYPE:FILL
+Q:The ___ specifier tells printf to print with 2 decimal places.
+ANS:%.2f
+---
+TYPE:MCQ
+Q:Which operator performs a bitwise XOR?
+A:&
+B:|
+C:^
+D:~
+ANS:C
+---
+TYPE:MCQ
+Q:The auto keyword is the default for variables declared?
+A:Outside all functions
+B:Inside a function
+C:As function parameters
+D:In a header file
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5,b=3; printf("%d",a>b&&b>0);
+ANS:1
+---
+TYPE:MCQ
+Q:What is the effect of the static keyword on a local variable?
+A:Makes it global
+B:Stores it in register
+C:Preserves value between calls
+D:Makes it constant
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function in stdio.h clears the input buffer.
+ANS:fflush()
+---
+TYPE:MCQ
+Q:Which of the following is not a valid C data type modifier?
+A:long
+B:short
+C:large
+D:unsigned
+ANS:C
+---
+TYPE:MCQ
+Q:In C, a block of code is enclosed in?
+A:()
+B:[]
+C:{}
+D:<>
+ANS:C
+---
+TYPE:OUTPUT
+Q:int i; for(i=0;i<3;i++) printf("%d",i);
+ANS:012
+---
+TYPE:MCQ
+Q:Which of the following is a formatted I/O function?
+A:getch
+B:gets
+C:printf
+D:putchar
+ANS:C
+---
+TYPE:FILL
+Q:The ___ keyword is used to jump to a label in C.
+ANS:goto
+---
+TYPE:MCQ
+Q:The complement operator ~ in C?
+A:Negates a boolean
+B:Inverts all bits
+C:Subtracts 1
+D:Shifts bits left
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the correct format to read an integer using scanf?
+A:scanf("%f",&x);
+B:scanf("%d",&x);
+C:scanf("%s",&x);
+D:scanf("%c",&x);
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",10!=10);
+ANS:0
+---
+TYPE:MCQ
+Q:Which section is NOT part of a standard C program structure?
+A:Global declarations
+B:main function
+C:Function definitions
+D:Class definitions
+ANS:D
+---
+TYPE:FILL
+Q:The ___ library function converts an integer to a string.
+ANS:itoa()
+---
+TYPE:MCQ
+Q:What is the role of the loader in program execution?
+A:Compile source code
+B:Load the executable into RAM
+C:Link object files
+D:Debug the program
+ANS:B
+---
+TYPE:MCQ
+Q:Which data type would you use to store a price like 99.99?
+A:int
+B:char
+C:float
+D:short
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=2,b=2; printf("%d",a==b&&a>0);
+ANS:1
+---
+TYPE:MCQ
+Q:In which order does C evaluate expressions with same-precedence operators?
+A:Right to left
+B:Left to right
+C:Top to bottom
+D:Random
+ANS:B
+---
+TYPE:FILL
+Q:The ___ type stores whole numbers without a decimal.
+ANS:int
+---
+TYPE:MCQ
+Q:Which of the following is NOT a preprocessor directive?
+A:#define
+B:#include
+C:#print
+D:#ifdef
+ANS:C
+---
+TYPE:MCQ
+Q:An algorithm expressed graphically is called?
+A:Pseudocode
+B:Flowchart
+C:Code
+D:Debugger
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5; a%=3; printf("%d",a);
+ANS:2
+---
+TYPE:MCQ
+Q:Which of the following operators has the lowest precedence?
+A:*
+B:++
+C:=
+D:&&
+ANS:C
+---
+TYPE:FILL
+Q:In C, ___ memory is automatically freed when a function exits.
+ANS:stack
+---
+TYPE:MCQ
+Q:What is pseudocode?
+A:Fake code used to confuse hackers
+B:Informal description of algorithm steps
+C:Code in assembly language
+D:Compiled binary code
+ANS:B
+---
+TYPE:MCQ
+Q:A variable with extern storage class is defined?
+A:Inside the same function
+B:Outside all functions, possibly in another file
+C:In the preprocessor
+D:In the linker
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",(int)'a'-(int)'A');
+ANS:32
+---
+TYPE:MCQ
+Q:Which operator is used to access a struct member using a variable (not pointer)?
+A:->
+B:*
+C:.
+D:&
+ANS:C
+---
+TYPE:FILL
+Q:The header file for string functions is ___
+ANS:string.h
+---
+TYPE:MCQ
+Q:What is a macro in C?
+A:A small hardware unit
+B:A code replacement defined by #define
+C:A global variable
+D:A type of function pointer
+ANS:B
+---
+TYPE:MCQ
+Q:Which is NOT a characteristic of a good algorithm?
+A:Finite
+B:Ambiguous
+C:Input/Output
+D:Effective
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=10,y=5; printf("%d",x>y?x-y:y-x);
+ANS:5
+---
+TYPE:MCQ
+Q:Which format specifier is used for a short integer?
+A:%d
+B:%hd
+C:%ld
+D:%sd
+ANS:B
+---
+TYPE:FILL
+Q:The ___ operator has higher priority than + in C.
+ANS:*
+---
+TYPE:MCQ
+Q:In C, which of the following is true about constants?
+A:They can be changed at runtime
+B:They are stored in registers always
+C:Their value cannot be changed after definition
+D:They must be integers
+ANS:C
+---
+TYPE:MCQ
+Q:Which of these correctly initializes a char variable?
+A:char c = "A";
+B:char c = A;
+C:char c = 'A';
+D:char c = 65.0;
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=3; printf("%d",a*a);
+ANS:9
+---
+TYPE:MCQ
+Q:Which storage class cannot have its address taken?
+A:auto
+B:static
+C:register
+D:extern
+ANS:C
+---
+TYPE:FILL
+Q:In C, the ___ function reads input until a newline and stores it as a string.
+ANS:gets()
+---
+TYPE:MCQ
+Q:Explicit type casting in C can cause?
+A:Data loss if narrowing
+B:Compilation error always
+C:Runtime crash always
+D:No effect
+ANS:A
+---
+TYPE:MCQ
+Q:Which C operator yields 1 only if BOTH conditions are true?
+A:||
+B:!
+C:&&
+D:|
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=5; printf("%d%d",x++,++x);
+ANS:57
+---
+TYPE:MCQ
+Q:Which of the following describes an interpreter?
+A:Converts all code before running
+B:Executes source code line by line
+C:Links object files
+D:Manages disk storage
+ANS:B
+---
+TYPE:FILL
+Q:The ___ statement terminates the program with a status code.
+ANS:exit()
+---
+TYPE:MCQ
+Q:How many bytes does a long double typically occupy?
+A:4
+B:8
+C:10 or 12
+D:2
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is NOT a part of the compilation process?
+A:Lexical analysis
+B:Parsing
+C:Execution
+D:Code generation
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=4; printf("%d",x>0&&x<10);
+ANS:1
+---
+TYPE:MCQ
+Q:The process of converting source code to an object file is?
+A:Compiling
+B:Linking
+C:Loading
+D:Debugging
+ANS:A
+---
+TYPE:FILL
+Q:The ___ operator checks if two values are NOT equal.
+ANS:!=
+---
+TYPE:MCQ
+Q:Which of the following is a valid variable initialization?
+A:int x = 5.5;
+B:int 5x = 5;
+C:int-x = 5;
+D:int x = 5 5;
+ANS:A
+---
+TYPE:MCQ
+Q:In C, which is the correct way to define a symbolic constant?
+A:const PI=3.14;
+B:#define PI 3.14
+C:define PI=3.14;
+D:constant PI 3.14;
+ANS:B
+---
+TYPE:OUTPUT
+Q:char c='z'-'a'; printf("%d",c);
+ANS:25
+---
+TYPE:MCQ
+Q:The keyword void in a function means?
+A:The function returns an integer
+B:The function returns nothing
+C:The function takes no parameters
+D:The function is recursive
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ data type is used to store floating-point values with double precision.
+ANS:double
+---
+TYPE:MCQ
+Q:Which of these is a compound assignment operator?
+A:+=
+B:+
+C:=
+D:==
+ANS:A
+---
+TYPE:MCQ
+Q:Which statement about the register storage class is TRUE?
+A:You can always take its address
+B:It is stored in the CPU register
+C:It persists between calls
+D:It is the default class
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5,b=10,c=15; printf("%d",a+b*c/5);
+ANS:35
+---
+TYPE:MCQ
+Q:What are the steps of the software development life cycle in the correct order?
+A:Code, Test, Design, Debug
+B:Analyze, Design, Code, Test, Maintain
+C:Test, Code, Analyze, Maintain
+D:Design, Code, Analyze, Test
+ANS:B
+---
+TYPE:FILL
+Q:The format specifier ___ reads a float using scanf.
+ANS:%f
+---
+TYPE:MCQ
+Q:Which is a pre-decrement operation?
+A:x--
+B:--x
+C:x-=1
+D:x-1
+ANS:B
+---
+TYPE:MCQ
+Q:In C, what does EOF typically equal?
+A:0
+B:-1
+C:255
+D:1
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=6; printf("%d",x%4+x/4);
+ANS:3
+---
+TYPE:MCQ
+Q:Which header file contains the exit() function?
+A:stdio.h
+B:string.h
+C:stdlib.h
+D:ctype.h
+ANS:C
+---
+TYPE:FILL
+Q:A C function that does not return a value has return type ___
+ANS:void
+---
+TYPE:MCQ
+Q:The associativity of the = operator is?
+A:Left to right
+B:Right to left
+C:Non-associative
+D:Both sides
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT allowed in a variable name?
+A:Underscore
+B:Digits (not at start)
+C:Uppercase letters
+D:Hyphens
+ANS:D
+---
+TYPE:OUTPUT
+Q:int a=3,b=4; printf("%d",a*b-b/a);
+ANS:11
+---
+TYPE:MCQ
+Q:Which is NOT true about global variables?
+A:They are accessible from all functions
+B:They are initialized to 0 by default
+C:They can only be int type
+D:They persist for the program's lifetime
+ANS:C
+---
+TYPE:FILL
+Q:In C, ___ is printed to show an octal number with printf.
+ANS:%o
+---
+TYPE:MCQ
+Q:Which of these is a valid way to declare multiple variables?
+A:int a; b; c;
+B:int a, b, c;
+C:int a int b int c;
+D:declare int a,b,c;
+ANS:B
+---
+TYPE:MCQ
+Q:A flowchart decision box has how many exit paths?
+A:1
+B:2 (Yes/No)
+C:3
+D:4
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",sizeof(double));
+ANS:8
+---
+TYPE:MCQ
+Q:Which type of casting can cause loss of precision?
+A:int to long
+B:float to double
+C:double to int
+D:char to int
+ANS:C
+---
+TYPE:FILL
+Q:In C, ___ is the newline escape sequence.
+ANS:\n
+---
+TYPE:MCQ
+Q:Which of these correctly assigns a value to a variable?
+A:5 = x;
+B:x == 5;
+C:x = 5;
+D:assign x to 5;
+ANS:C
+---
+TYPE:MCQ
+Q:Which operator is the bitwise NOT?
+A:!
+B:~
+C:-
+D:^
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=10; printf("%d",x!=10?1:0);
+ANS:0
+---
+TYPE:MCQ
+Q:What is the output of an algorithm called?
+A:Input
+B:Process
+C:Result
+D:Function
+ANS:C
+---
+TYPE:FILL
+Q:The ___ preprocessor directive ends conditional compilation started by #ifdef.
+ANS:#endif
+---
+TYPE:MCQ
+Q:Which of the following has the highest precedence?
+A:==
+B:&&
+C:+
+D:()
+ANS:D
+---
+TYPE:MCQ
+Q:The char data type in C stores?
+A:Characters and small integers
+B:Strings only
+C:Floating-point values
+D:Large integers
+ANS:A
+---
+TYPE:OUTPUT
+Q:int x=3,y=4; printf("%d",x<y||x>y);
+ANS:1
+---
+TYPE:MCQ
+Q:Which keyword stops the current iteration and moves to the next in a loop?
+A:break
+B:skip
+C:continue
+D:next
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function in C prints output to the standard error stream.
+ANS:fprintf(stderr,)
+---
+TYPE:MCQ
+Q:In C, -1 (all bits set) is the result of?
+A:~0
+B:!0
+C:0-1
+D:~1
+ANS:A
+---
+TYPE:MCQ
+Q:Which is NOT a property of a C identifier?
+A:Can start with a letter
+B:Can contain digits
+C:Can contain spaces
+D:Can contain underscores
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=5,b=2; printf("%d",a/b*b);
+ANS:4
+---
+TYPE:MCQ
+Q:Which type of programming avoids using goto statements?
+A:Modular programming
+B:Structured programming
+C:Object-oriented programming
+D:Functional programming
+ANS:B
+---
+TYPE:FILL
+Q:To declare a variable that stores the address of an int, use int ___ p;
+ANS:*
+---
+TYPE:MCQ
+Q:Which is the result of 5/2 in C?
+A:2.5
+B:3
+C:2
+D:2.0
+ANS:C
+---
+TYPE:MCQ
+Q:The %g format specifier in printf prints?
+A:Long integers
+B:Shortest of %e or %f
+C:Unsigned integers
+D:Golden ratio
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",3<2?3:2);
+ANS:2
+---
+TYPE:MCQ
+Q:What does the term "portability" mean in C?
+A:Programs can run on any OS without change
+B:Programs can be emailed
+C:Programs run faster
+D:Programs use less memory
+ANS:A
+---
+TYPE:FILL
+Q:The ___ keyword specifies that a variable's value may change unexpectedly.
+ANS:volatile
+---
+TYPE:MCQ
+Q:In a C program, which section comes first?
+A:main function
+B:Function definitions
+C:Preprocessor directives
+D:Variable declarations inside main
+ANS:C
+---
+TYPE:MCQ
+Q:How many parameters does putchar() take?
+A:0
+B:1
+C:2
+D:3
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=8; printf("%d",x&(x-1));
+ANS:0
+---
+TYPE:MCQ
+Q:Which of these is a ternary operator?
+A:++
+B:&&
+C?:
+D:sizeof
+ANS:C
+---
+TYPE:FILL
+Q:In C, the ___ specifier in scanf reads a string up to whitespace.
+ANS:%s
+---
+TYPE:MCQ
+Q:The linker produces?
+A:Source code
+B:Object files
+C:An executable file
+D:Assembly code
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is true about the static keyword at file scope?
+A:Makes variable local to the file
+B:Makes variable accessible everywhere
+C:Makes variable register-stored
+D:Makes variable constant
+ANS:A
+---
+TYPE:OUTPUT
+Q:int a=3; printf("%d",a>0?a*2:0);
+ANS:6
+---
+TYPE:MCQ
+Q:Which type of variable has its address fixed throughout the program?
+A:auto
+B:static
+C:register
+D:extern
+ANS:B
+---
+TYPE:FILL
+Q:In a flowchart, the ___ shape is used to represent a process or computation.
+ANS:rectangle
+---
+TYPE:MCQ
+Q:The correct format specifier to read a double using scanf is?
+A:%f
+B:%lf
+C:%d
+D:%Lf
+ANS:B
+---
+TYPE:MCQ
+Q:A C keyword that directs the CPU to execute faster access to a variable?
+A:fast
+B:register
+C:quick
+D:volatile
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=4,y=6; printf("%d",x<y?(y-x):(x-y));
+ANS:2
+---
+TYPE:MCQ
+Q:Which is the correct definition of an expression in C?
+A:A statement ending with ;
+B:A combination of operators and operands that evaluates to a value
+C:A block of code in {}
+D:A function call
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function converts a string to a float in C.
+ANS:atof()
+---
+TYPE:MCQ
+Q:In C, what does %ld print?
+A:Long double
+B:Long integer
+C:Left-aligned double
+D:Last digit
+ANS:B
+---
+TYPE:MCQ
+Q:The #error directive in C is used to?
+A:Handle runtime errors
+B:Cause compilation to stop with a message
+C:Print errors to screen
+D:Suppress warnings
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5; printf("%d", a==5 && a!=0);
+ANS:1
+---
+TYPE:MCQ
+Q:Which of these is an example of narrowing conversion?
+A:char to int
+B:int to long
+C:float to double
+D:long to int
+ANS:D
+---
+TYPE:FILL
+Q:The ___ operator in C is used to shift bits to the right.
+ANS:>>
+---
+TYPE:MCQ
+Q:Which C statement is used to jump unconditionally to a label?
+A:break
+B:continue
+C:goto
+D:jump
+ANS:C
+---
+TYPE:MCQ
+Q:A good algorithm must have?
+A:At least two outputs
+B:Written in a specific language
+C:Definite and unambiguous steps
+D:More than 10 steps
+ANS:C
+---
+TYPE:OUTPUT
+Q:int i=1; do{printf("%d",i);i*=2;}while(i<=4);
+ANS:124
+---
+TYPE:MCQ
+Q:Which is NOT a type of I/O in C?
+A:Formatted
+B:Unformatted
+C:Binary formatted
+D:Console I/O
+ANS:C
+---
+TYPE:FILL
+Q:The ___ macro in stdio.h represents the end of file condition.
+ANS:EOF
+---
+TYPE:MCQ
+Q:Which function in C reads a block of characters including spaces?
+A:scanf
+B:gets
+C:getchar
+D:putchar
+ANS:B
+---
+TYPE:MCQ
+Q:An algorithm written in English-like language is called?
+A:Flowchart
+B:Source code
+C:Pseudocode
+D:Assembly
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=3,y=3; printf("%d",x>=y&&y>=x);
+ANS:1
+---
+TYPE:MCQ
+Q:Which is the correct way to increment x by 1?
+A:x+1;
+B:++x;
+C:x=x-(-1);
+D:Both B and C
+ANS:B
+---
+TYPE:FILL
+Q:The ___ of a variable refers to how long it stays in memory.
+ANS:lifetime
+---
+TYPE:MCQ
+Q:A preprocessor macro defined with parameters is called a?
+A:Function
+B:Macro with arguments / function-like macro
+C:Constant
+D:Typedef
+ANS:B
+---
+TYPE:MCQ
+Q:Which is an example of an output statement in C?
+A:scanf("%d",&x);
+B:int x=5;
+C:printf("%d",x);
+D:x=5;
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=10,b=4; printf("%d",a-b*2);
+ANS:2
+---
+TYPE:MCQ
+Q:Which of the following about auto variables is FALSE?
+A:Default storage class inside functions
+B:Stored on the stack
+C:Initialized to 0 by default
+D:Destroyed when function exits
+ANS:C
+---
+TYPE:FILL
+Q:In C, the keyword ___ is used to skip a single iteration of a loop.
+ANS:continue
+---
+TYPE:MCQ
+Q:Which best describes the scope of a variable?
+A:Its data type
+B:The region of the program where it is accessible
+C:Its storage size
+D:Its initial value
+ANS:B
+---
+TYPE:MCQ
+Q:The #pragma directive in C is used for?
+A:Including standard headers
+B:Compiler-specific instructions
+C:Defining macros
+D:Conditional compilation
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=1,y=2,z=3; printf("%d",x+y*z-z);
+ANS:4
+---
+TYPE:MCQ
+Q:Widening conversion refers to?
+A:Reducing data size
+B:Losing data
+C:Expanding to a wider type without data loss
+D:Changing data type forcefully
+ANS:C
+---
+TYPE:FILL
+Q:The function ___ in C converts a double to a long integer by truncating.
+ANS:(long)
+---
+TYPE:MCQ
+Q:In C, an integer constant in hexadecimal starts with?
+A:0b
+B:0x
+C:0o
+D:H
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following represents a binary left shift?
+A:>>
+B:<<
+C:&
+D:^
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",100/10/2);
+ANS:5
+---
+TYPE:MCQ
+Q:Which of these is an unformatted output function?
+A:printf
+B:fprintf
+C:puts
+D:sprintf
+ANS:C
+---
+TYPE:FILL
+Q:A C program that is stored but not yet compiled is called ___ code.
+ANS:source
+---
+TYPE:MCQ
+Q:Which keyword prevents a function from changing a passed variable's value in C?
+A:static
+B:const
+C:volatile
+D:extern
+ANS:B
+---
+TYPE:MCQ
+Q:The integer type that uses the least memory is?
+A:int
+B:long
+C:short
+D:unsigned
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=4; printf("%d",~a);
+ANS:-5
+---
+TYPE:MCQ
+Q:The term "debugging" was popularized after a real bug was found where?
+A:In a network cable
+B:In a computer relay (Harvard Mark II)
+C:In a CPU chip
+D:In a punch card
+ANS:B
+---
+TYPE:FILL
+Q:The ___ operator in C does integer division.
+ANS:/
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", 'A')?
+A:A
+B:65
+C:97
+D:1
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is a valid C statement?
+A:int x = y + = 5;
+B:x = y = 5;
+C:x =+ 5;
+D:int = x 5;
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5; printf("%d",a/2*2);
+ANS:4
+---
+TYPE:MCQ
+Q:When is memory allocated to a static variable?
+A:At runtime
+B:At function call time
+C:At program start (compile/link time)
+D:When assigned a value
+ANS:C
+---
+TYPE:FILL
+Q:The C standard requires that identifiers be significant up to ___ characters.
+ANS:31
+---
+TYPE:MCQ
+Q:Which escape sequence produces a carriage return?
+A:\n
+B:\t
+C:\r
+D:\b
+ANS:C
+---
+TYPE:MCQ
+Q:In C, which operator has lower precedence than arithmetic operators but higher than assignment?
+A:()
+B:Relational operators
+C:++
+D:&
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=2; printf("%d",x*x*x);
+ANS:8
+---
+TYPE:MCQ
+Q:Which of the following is an iterative construct?
+A:if
+B:switch
+C:while
+D:return
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function in C outputs a character to stdout.
+ANS:putchar()
+---
+TYPE:MCQ
+Q:What does signed mean in signed int?
+A:Always positive
+B:Can hold both positive and negative values
+C:Has a sign bit set to 1
+D:Has a larger range
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these correctly represents 8 in binary?
+A:0110
+B:1000
+C:0100
+D:1100
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",0x0F);
+ANS:15
+---
+TYPE:MCQ
+Q:In C, a variable must be declared before it is?
+A:Printed
+B:Used
+C:Compiled
+D:Linked
+ANS:B
+---
+TYPE:FILL
+Q:The ___ segment of memory is used for dynamically allocated memory.
+ANS:heap
+---
+TYPE:MCQ
+Q:The format specifier %i in scanf is equivalent to?
+A:%f
+B:%d
+C:%c
+D:%s
+ANS:B
+---
+TYPE:MCQ
+Q:A program that is free of syntax errors but still produces wrong results has?
+A:Syntax errors
+B:Runtime errors
+C:Logical errors
+D:Memory errors
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=2,b=3,c=4; printf("%d",a<b?b<c?c:b:a);
+ANS:4
+---
+TYPE:MCQ
+Q:The process of converting machine code to run on a CPU is done by?
+A:Compiler
+B:Linker
+C:Loader
+D:Preprocessor
+ANS:C
+---
+TYPE:FILL
+Q:A preprocessor directive always starts on a new line beginning with ___
+ANS:#
+---
+TYPE:MCQ
+Q:Which is the correct type specifier for unsigned long int in printf?
+A:%ul
+B:%lu
+C:%ulo
+D:%unsigned
+ANS:B
+---
+TYPE:MCQ
+Q:In C, 0x1A represents which decimal value?
+A:18
+B:26
+C:10
+D:16
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=10; printf("%d",x>5 && x<20);
+ANS:1
+---
+TYPE:MCQ
+Q:What does the comma operator do in C?
+A:Separates function arguments only
+B:Evaluates both expressions and returns the right one
+C:Adds values
+D:Is used for comparison
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function in C converts uppercase to lowercase.
+ANS:tolower()
+---
+TYPE:MCQ
+Q:Which of the following is NOT a characteristic of structured programming?
+A:Use of sequence
+B:Use of goto
+C:Use of loops
+D:Use of decision making
+ANS:B
+---
+TYPE:MCQ
+Q:Which data type is typically used for Boolean operations in C89?
+A:bool
+B:int
+C:bit
+D:boolean
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d",1<<4);
+ANS:16
+---
+TYPE:MCQ
+Q:A local variable declared inside an if block is accessible?
+A:Everywhere in the function
+B:Only inside that if block
+C:In the entire program
+D:In all files
+ANS:B
+---
+TYPE:FILL
+Q:In C, an octal integer constant starts with ___
+ANS:0
+---
+TYPE:MCQ
+Q:Which of the following is NOT part of standard I/O?
+A:stdin
+B:stdout
+C:stderr
+D:stdnet
+ANS:D
+---
+TYPE:MCQ
+Q:The %p format specifier is used to print?
+A:Percentage
+B:Pointer address
+C:Packed value
+D:Power
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=5,b=3; printf("%d",a>b?a:b);
+ANS:5
+---
+TYPE:MCQ
+Q:What is the purpose of the return 0; statement in main()?
+A:Returns the integer 0 to the variable
+B:Signals successful program completion to the OS
+C:Skips to the end of main
+D:Terminates only one thread
+ANS:B
+---
+TYPE:FILL
+Q:The ___ header provides the bool type in C99.
+ANS:stdbool.h
+---
+TYPE:MCQ
+Q:Which operator produces 0 if both bits are 0, and 1 otherwise in bitwise OR?
+A:&
+B:|
+C:^
+D:~
+ANS:B
+---
+TYPE:MCQ
+Q:Program documentation is done?
+A:Before coding only
+B:After the program fails
+C:Throughout the development process
+D:Only by the tester
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=7; printf("%d",x/2+x%2);
+ANS:4
+---
+TYPE:MCQ
+Q:Which is a correct example of explicit type casting?
+A:int x = 3.5;
+B:float f = (float)5;
+C:double d = 5;
+D:char c = 70;
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function converts a character to uppercase.
+ANS:toupper()
+---
+TYPE:MCQ
+Q:In C, which operator has the lowest overall precedence?
+A:()
+B:=
+C:,
+D:||
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following about the char type is TRUE?
+A:Always unsigned
+B:Can store integer values -128 to 127
+C:Is 2 bytes in size
+D:Cannot be used in arithmetic
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=9; printf("%d",a>>1);
+ANS:4
+---
+TYPE:MCQ
+Q:In C, which header is used for character handling functions?
+A:stdio.h
+B:string.h
+C:ctype.h
+D:math.h
+ANS:C
+---
+TYPE:FILL
+Q:The ___ directive in C is used to mark the start of a conditional compilation block.
+ANS:#if
+---
+TYPE:MCQ
+Q:What does the linker do with multiple object files?
+A:Compiles each one separately
+B:Combines them and resolves references to produce an executable
+C:Debugs each one
+D:Formats them for the OS
+ANS:B
+---
+TYPE:MCQ
+Q:Which format specifier reads a character using scanf?
+A:%s
+B:%d
+C:%c
+D:%i
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=5; a++; printf("%d",a);
+ANS:6
+---
+TYPE:MCQ
+Q:A flowchart is used to represent?
+A:The source code of a program
+B:Logic and flow of an algorithm visually
+C:The memory layout of a program
+D:Network diagrams
+ANS:B
+---
+TYPE:FILL
+Q:In C, ___ means the function definition appears in another file linked at compile time.
+ANS:extern
+---
+TYPE:MCQ
+Q:The getch() function is declared in which header file (in older compilers)?
+A:stdio.h
+B:conio.h
+C:stdlib.h
+D:string.h
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following cannot be used as an array index?
+A:Integer variable
+B:Integer constant
+C:Float variable
+D:Character
+ANS:C
+---
+TYPE:OUTPUT
+Q:printf("%d",5+3==8);
+ANS:1
+---
+TYPE:MCQ
+Q:Which of the following is the correct printf format for double?
+A:%d
+B:%f
+C:%lf
+D:%Lf
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function in stdlib.h allocates memory dynamically.
+ANS:malloc()
+---
+TYPE:MCQ
+Q:Which C operator evaluates to 1 if either condition is true?
+A:&&
+B:||
+C:!
+D:&
+ANS:B
+---
+TYPE:MCQ
+Q:In C, a constant integer value written directly in code is called?
+A:Variable
+B:Identifier
+C:Literal
+D:Macro
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=3; printf("%d",x*=x+1);
+ANS:12
+---
+TYPE:MCQ
+Q:A C program without a main() function will?
+A:Compile and run fine
+B:Produce a compilation warning only
+C:Fail to link/compile correctly
+D:Produce random output
+ANS:C
+---
+TYPE:FILL
+Q:The full form of IDE is ___
+ANS:Integrated Development Environment
+---
+TYPE:MCQ
+Q:Which of the following is true about the C language?
+A:It has automatic garbage collection
+B:It uses manual memory management
+C:It does not support recursion
+D:It is object-oriented
+ANS:B
+---
+TYPE:MCQ
+Q:Which phase comes before linking?
+A:Loading
+B:Compiling
+C:Executing
+D:Debugging
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=7,b=2; printf("%d %d",a/b,a%b);
+ANS:3 1
+---
+TYPE:MCQ
+Q:In C, clrscr() is used to?
+A:Close the program
+B:Clear the screen (in DOS)
+C:Clear a variable
+D:Clear keyboard buffer
+ANS:B
+---
+TYPE:FILL
+Q:The ___ specifier is used in printf to print a long double.
+ANS:%Lf
+---
+TYPE:MCQ
+Q:Which of the following is an unformatted input function?
+A:scanf
+B:printf
+C:getch
+D:fprintf
+ANS:C
+---
+TYPE:MCQ
+Q:In C, short int is typically how many bytes?
+A:1
+B:2
+C:4
+D:8
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=3; printf("%d",x<<2);
+ANS:12
+---
+TYPE:MCQ
+Q:The step "problem analysis" in software development involves?
+A:Writing functions
+B:Understanding what the problem requires
+C:Finding syntax errors
+D:Generating machine code
+ANS:B
+---
+TYPE:FILL
+Q:In C, ___ is the format specifier for scientific notation.
+ANS:%e
+---
+TYPE:MCQ
+Q:Which of these is a valid string literal in C?
+A:'Hello'
+B:`Hello`
+C:"Hello"
+D:(Hello)
+ANS:C
+---
+TYPE:MCQ
+Q:The bitwise AND of 5 (101) and 3 (011) is?
+A:6
+B:1
+C:7
+D:4
+ANS:B
+---
+TYPE:OUTPUT
+Q:printf("%d", 9%4+9/4);
+ANS:3
+---
+TYPE:MCQ
+Q:Which storage class should be used for a variable shared among multiple files?
+A:auto
+B:register
+C:static
+D:extern
+ANS:D
+---
+TYPE:FILL
+Q:In C, assigning ___ to a pointer means it points to nothing.
+ANS:NULL
+---
+TYPE:MCQ
+Q:The header <limits.h> contains?
+A:Math functions
+B:Range limits for integer types
+C:String manipulation
+D:File operations
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these correctly declares a float with value 3.14?
+A:float x = 3.14;
+B:float x = "3.14";
+C:float x = 3.14d;
+D:float x = '3.14';
+ANS:A
+---
+TYPE:OUTPUT
+Q:int a=2,b=3; a=b; b=a; printf("%d %d",a,b);
+ANS:3 3
+---
+TYPE:MCQ
+Q:In C, using an undefined variable will cause?
+A:Runtime error
+B:Garbage output
+C:Compilation error
+D:Logical error only
+ANS:C
+---
+TYPE:FILL
+Q:The operator ___ returns the remainder of integer division.
+ANS:%
+---
+TYPE:MCQ
+Q:Which is NOT a goal of structured programming?
+A:Improving readability
+B:Reducing complexity
+C:Using goto freely
+D:Easier maintenance
+ANS:C
+---
+TYPE:MCQ
+Q:Which value does 'a' + 1 evaluate to in C?
+A:b
+B:97
+C:98
+D:a1
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=5,y=5; printf("%d",x==y&&!(x!=y));
+ANS:1
+---
+TYPE:MCQ
+Q:Which is the correct output of printf("%05d", 42)?
+A:42
+B:00042
+C:42000
+D:  042
+ANS:B
+---
+TYPE:FILL
+Q:The ___ storage class is used when you want a variable's value to be preserved across function calls inside the same function.
+ANS:static
+---
+TYPE:MCQ
+Q:The getchar() function returns?
+A:A char directly
+B:An int representing the character read
+C:A string
+D:A pointer
+ANS:B
+---
+TYPE:MCQ
+Q:A C program's output statement uses which function primarily?
+A:scanf
+B:gets
+C:printf
+D:input
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=10; printf("%-5d|",x);
+ANS:10   |
+---
+TYPE:MCQ
+Q:In algorithm design, what does "definiteness" mean?
+A:The algorithm has a definite number of variables
+B:Each step is precisely and unambiguously defined
+C:It always produces the same result
+D:It can be written in C
+ANS:B
+---
+TYPE:FILL
+Q:The ___ function in C checks if a character is a digit.
+ANS:isdigit()
+---
+TYPE:MCQ
+Q:Which of the following statements about the C language is FALSE?
+A:C supports pointers
+B:C is case-sensitive
+C:C supports classes natively
+D:C has a preprocessor
+ANS:C
+---
+TYPE:MCQ
+Q:The initialization in a for loop happens?
+A:Every iteration
+B:Once before the loop starts
+C:After each iteration
+D:After the loop ends
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a=6,b=4; printf("%d",a|b);
+ANS:6
+---
+TYPE:MCQ
+Q:Which of these correctly represents an octal constant in C?
+A:8
+B:0x8
+C:08
+D:010
+ANS:D
+---
+TYPE:FILL
+Q:The keyword ___ in C indicates a type cannot be modified after initialization.
+ANS:const
+---
+TYPE:MCQ
+Q:In C, a string is stored as an array of?
+A:int
+B:float
+C:char ending with '\0'
+D:char only
+ANS:C
+---
+TYPE:MCQ
+Q:The output of printf("%d", (float)5 / 2) is closest to?
+A:2
+B:2.5
+C:2 (as integer)
+D:Error
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=5; printf("%d",a>3?a>4?2:1:0);
+ANS:2
+---
+TYPE:MCQ
+Q:Which is the correct way to include the math library when compiling with GCC?
+A:gcc file.c
+B:gcc file.c -lm
+C:gcc file.c -math
+D:gcc -lib file.c
+ANS:B
+---
+TYPE:FILL
+Q:The ___ character terminates a string in C.
+ANS:\0
+---
+TYPE:MCQ
+Q:Which of these does NOT affect program flow?
+A:if
+B:while
+C:typedef
+D:for
+ANS:C
+---
+TYPE:MCQ
+Q:In C, long double has more precision than?
+A:int
+B:float
+C:double
+D:Both B and C
+ANS:D
+---
+TYPE:OUTPUT
+Q:int x=0; x=x||5; printf("%d",x);
+ANS:1
+---
+TYPE:MCQ
+Q:Which is the correct way to swap two variables without a temp variable?
+A:a=b; b=a;
+B:a=a+b; b=a-b; a=a-b;
+C:b=a; a=b;
+D:a==b;
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ function checks if a character is alphabetic.
+ANS:isalpha()
+---
+TYPE:MCQ
+Q:The & operator when used with a variable name gives?
+A:Value of the variable
+B:Double the value
+C:Memory address of the variable
+D:Bit complement
+ANS:C
+---
+TYPE:MCQ
+Q:Which is NOT a valid way to end a C program?
+A:return 0 in main
+B:Reaching end of main
+C:Calling exit()
+D:Using stop;
+ANS:D
+---
+TYPE:OUTPUT
+Q:int a=5,b=3; printf("%d",a%b==2);
+ANS:1
+---
+TYPE:MCQ
+Q:Which of the following is the correct storage duration of an auto variable?
+A:Permanent
+B:Until end of the block
+C:Until program ends
+D:Until the function file is closed
+ANS:B
+---
+TYPE:FILL
+Q:In C, ___ is used to specify field width in printf, e.g., "%10d".
+ANS:width
+---
+TYPE:MCQ
+Q:The difference between pre-increment and post-increment is?
+A:Pre-increment adds 2, post adds 1
+B:Pre-increment increments before using the value, post after
+C:Post-increment is faster
+D:There is no difference
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a property of a well-written algorithm?
+A:Correctness
+B:Efficiency
+C:Ambiguity
+D:Finiteness
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=10; printf("%d",a>5 && a<15 ? a : 0);
+ANS:10
+---
+TYPE:MCQ
+Q:In C, which function moves the cursor to the beginning of the same line?
+A:\n
+B:\b
+C:\r
+D:\t
+ANS:C
+---
+TYPE:FILL
+Q:The ___ loop is best when the number of iterations is known in advance.
+ANS:for
+---
+TYPE:MCQ
+Q:Which header is needed for isdigit() in C?
+A:stdio.h
+B:string.h
+C:ctype.h
+D:math.h
+ANS:C
+---
+TYPE:MCQ
+Q:What type of variable has its scope limited to the file it is declared in?
+A:extern variable
+B:auto variable
+C:static global variable
+D:register variable
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=3,y=5; x=x+y; y=x-y; x=x-y; printf("%d %d",x,y);
+ANS:5 3
+---
+TYPE:MCQ
+Q:Which of the following is correct about C keywords?
+A:They can be used as variable names
+B:They are user-defined
+C:They are reserved and have predefined meanings
+D:They change with the OS
+ANS:C
+---
+TYPE:FILL
+Q:The ___ function writes a character to a file in C.
+ANS:fputc()
+---
+TYPE:MCQ
+Q:In C, the % operator cannot be applied to?
+A:int
+B:char
+C:long
+D:float
+ANS:D
+---
+TYPE:MCQ
+Q:Which concept ensures that variables are accessible only where they are needed?
+A:Portability
+B:Encapsulation
+C:Scope
+D:Abstraction
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=5,b=6,c=7; printf("%d",a<b&&b<c?1:0);
+ANS:1
+---
+TYPE:MCQ
+Q:A compiler produces what when compilation fails?
+A:Executable
+B:Error messages
+C:Warnings only
+D:Bytecode
+ANS:B
+---
+TYPE:FILL
+Q:In C, the ___ is the step where the compiler checks the code for syntax errors.
+ANS:compilation
+---
+TYPE:MCQ
+Q:Which of the following correctly reads a float from user?
+A:scanf("%d",&f);
+B:scanf("%f",&f);
+C:scanf("%lf",&f);
+D:scanf("%Lf",&f);
+ANS:B
+---
+TYPE:MCQ
+Q:When is an extern variable's memory allocated?
+A:Each function call
+B:Once at program start
+C:Only when used
+D:On the heap
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=7; printf("%d",x&4);
+ANS:4
+---
+TYPE:MCQ
+Q:Which of the following about signed and unsigned int is correct?
+A:Both store the same range
+B:Unsigned has higher maximum positive value
+C:Signed has higher maximum positive value
+D:Both can store negative values
+ANS:B
+---
+---
+TYPE:MCQ
+Q:Which of the following is NOT a valid integer constant in C?
+A:100
+B:0100
+C:0x64
+D:100.0
+ANS:D
+---
+TYPE:FILL
+Q:The ___ function in C checks if a character is a whitespace.
+ANS:isspace()
+---
+TYPE:MCQ
+Q:In C, the expression a = b = c = 5 assigns 5 to?
+A:Only a
+B:Only c
+C:a, b, and c
+D:b and c only
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following makes code easier to understand and maintain?
+A:Using goto freely
+B:Using descriptive variable names
+C:Avoiding comments
+D:Writing everything in main()
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=2,y=3; printf("%d",x>y||x==y-1);
+ANS:1
+---
+TYPE:MCQ
+Q:Which keyword in C is used to define a structure?
+A:class
+B:record
+C:struct
+D:object
+ANS:C
+---
+TYPE:FILL
+Q:In C, the size of a pointer depends on the ___ of the system.
+ANS:architecture
+---
+TYPE:MCQ
+Q:The expression (int)3.7 + (int)2.9 evaluates to?
+A:6
+B:5
+C:6.0
+D:5.6
+ANS:B
+---
+TYPE:MCQ
+Q:Which concept in programming means breaking a large problem into smaller sub-problems?
+A:Iteration
+B:Selection
+C:Modular programming
+D:Casting
+ANS:C
+---
+TYPE:OUTPUT
+Q:int a=4,b=5; printf("%d",a==4&&b==5);
+ANS:1
+---
+TYPE:MCQ
+Q:The expression 5 > 3 > 1 in C evaluates to?
+A:1
+B:0
+C:True
+D:Error
+ANS:B
+---
+TYPE:FILL
+Q:The ___ operator in C has the form: condition ? expr1 : expr2
+ANS:ternary
+---
+TYPE:MCQ
+Q:Which of the following prints the address of an integer variable x?
+A:printf("%d",&x);
+B:printf("%p",&x);
+C:printf("%s",x);
+D:printf("%a",x);
+ANS:B
+---
+TYPE:MCQ
+Q:In C, which expression correctly computes x raised to the power y?
+A:x^y
+B:x**y
+C:pow(x,y)
+D:power(x,y)
+ANS:C
+---
+TYPE:OUTPUT
+Q:int x=5; printf("%d",x/2*2+x%2);
+ANS:5
+---
+TYPE:MCQ
+Q:In C, the keyword for a type that holds only two states (C99) is?
+A:bit
+B:binary
+C:bool
+D:boolean
+ANS:C
+---
+TYPE:FILL
+Q:The ___ directive in C is used to include code only if a macro is NOT defined.
+ANS:#ifndef
+---
+TYPE:MCQ
+Q:Which of the following is a side effect of the ++ operator?
+A:It only reads the value
+B:It modifies the variable it is applied to
+C:It creates a new variable
+D:It converts type
+ANS:B
+---
+TYPE:MCQ
+Q:In C, what does the void* type represent?
+A:A function with no return
+B:A generic pointer to any type
+C:A null value
+D:An empty array
+ANS:B

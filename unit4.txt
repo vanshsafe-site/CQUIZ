@@ -1,0 +1,2968 @@
+TYPE:MCQ
+Q:Array stores?
+A:Single value
+B:Multiple values
+C:Functions
+D:Pointers
+ANS:B
+---
+TYPE:FILL
+Q:Array index starts from ___
+ANS:0
+---
+TYPE:MCQ
+Q:strlen returns?
+A:String
+B:Length
+C:Character
+D:Array
+ANS:B
+---
+TYPE:MCQ
+Q:strcmp compares?
+A:Numbers
+B:Strings
+C:Arrays
+D:Pointers
+ANS:B
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; printf("%d",a[1]);
+ANS:2
+---
+TYPE:MCQ
+Q:Pointer stores?
+A:Value
+B:Address
+C:Function
+D:String
+ANS:B
+---
+TYPE:FILL
+Q:Address operator is ___
+ANS:&
+---
+TYPE:MCQ
+Q:* is used for?
+A:Multiply
+B:Dereference
+C:Add
+D:Divide
+ANS:B
+---
+TYPE:OUTPUT
+Q:int x=5; int *p=&x; printf("%d",*p);
+ANS:5
+---
+TYPE:MCQ
+Q:2D array is?
+A:Single dimension
+B:Matrix
+C:String
+D:Pointer
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly declares an array in C?
+A:int a(10);
+B:int a[10];
+C:int a{10};
+D:array int a[10];
+ANS:B
+---
+TYPE:MCQ
+Q:What is the index of the last element in an array of size n?
+A:n
+B:n+1
+C:n-1
+D:0
+ANS:C
+---
+TYPE:MCQ
+Q:Which header file is required for string functions like strlen?
+A:stdlib.h
+B:math.h
+C:string.h
+D:stdio.h
+ANS:C
+---
+TYPE:MCQ
+Q:What does strcpy do?
+A:Compares two strings
+B:Copies one string to another
+C:Finds string length
+D:Concatenates strings
+ANS:B
+---
+TYPE:MCQ
+Q:What value does strcmp return when two strings are equal?
+A:1
+B:-1
+C:0
+D:2
+ANS:C
+---
+TYPE:MCQ
+Q:A pointer variable holds?
+A:A character
+B:A memory address
+C:A float value
+D:An array
+ANS:B
+---
+TYPE:MCQ
+Q:Which symbol is used to declare a pointer?
+A:&
+B:@
+C:*
+D:#
+ANS:C
+---
+TYPE:MCQ
+Q:What does the & operator return?
+A:Value of variable
+B:Address of variable
+C:Size of variable
+D:Type of variable
+ANS:B
+---
+TYPE:MCQ
+Q:Dynamic memory allocation in C is done using?
+A:alloc()
+B:malloc()
+C:new()
+D:create()
+ANS:B
+---
+TYPE:MCQ
+Q:Which function frees dynamically allocated memory?
+A:delete()
+B:remove()
+C:free()
+D:dealloc()
+ANS:C
+---
+TYPE:FILL
+Q:The null character at the end of a string is ___
+ANS:\0
+---
+TYPE:FILL
+Q:To declare a pointer to int: int ___ p;
+ANS:*
+---
+TYPE:FILL
+Q:The function used to copy a string is ___
+ANS:strcpy
+---
+TYPE:FILL
+Q:A 2D array is also called a ___ array
+ANS:multidimensional
+---
+TYPE:FILL
+Q:malloc stands for ___
+ANS:memory allocation
+---
+TYPE:FILL
+Q:The size of an array can be found using the ___ operator
+ANS:sizeof
+---
+TYPE:FILL
+Q:String is an array of ___
+ANS:characters
+---
+TYPE:FILL
+Q:A pointer that points to nothing is called a ___ pointer
+ANS:null
+---
+TYPE:FILL
+Q:strlen("hello") returns ___
+ANS:5
+---
+TYPE:FILL
+Q:int a[5] has ___ elements
+ANS:5
+---
+TYPE:OUTPUT
+Q:int a[5]={10,20,30,40,50}; printf("%d",a[0]);
+ANS:10
+---
+TYPE:OUTPUT
+Q:int a[5]={10,20,30,40,50}; printf("%d",a[4]);
+ANS:50
+---
+TYPE:OUTPUT
+Q:char s[]="hello"; printf("%d",strlen(s));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int x=10; int *p=&x; *p=20; printf("%d",x);
+ANS:20
+---
+TYPE:OUTPUT
+Q:int a[3]={5,10,15}; printf("%d",a[2]);
+ANS:15
+---
+TYPE:OUTPUT
+Q:char s1[10]="abc"; char s2[10]="abc"; printf("%d",strcmp(s1,s2));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int x=7; int *p=&x; printf("%d",*p+3);
+ANS:10
+---
+TYPE:OUTPUT
+Q:int a[4]={2,4,6,8}; printf("%d",a[1]+a[2]);
+ANS:10
+---
+TYPE:OUTPUT
+Q:char s[10]; strcpy(s,"world"); printf("%s",s);
+ANS:world
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; int *p=a; printf("%d",*p);
+ANS:1
+---
+TYPE:MCQ
+Q:How are array elements stored in memory?
+A:Randomly
+B:In contiguous memory locations
+C:In linked nodes
+D:In a stack
+ANS:B
+---
+TYPE:MCQ
+Q:What is the default value of a global array element in C?
+A:Garbage
+B:1
+C:0
+D:-1
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a valid way to initialize an array?
+A:int a[] = {1,2,3};
+B:int a[3] = (1,2,3);
+C:int a = [1,2,3];
+D:array a[3] = {1,2,3};
+ANS:A
+---
+TYPE:MCQ
+Q:Passing an array to a function means passing its?
+A:All values
+B:First element value
+C:Base address
+D:Last element
+ANS:C
+---
+TYPE:MCQ
+Q:Which is the correct way to access the 3rd element of array a?
+A:a(3)
+B:a[2]
+C:a[3]
+D:a{3}
+ANS:B
+---
+TYPE:MCQ
+Q:A string in C is terminated by?
+A:A space
+B:A newline
+C:A null character \0
+D:A period
+ANS:C
+---
+TYPE:MCQ
+Q:What does strlen("") return?
+A:1
+B:-1
+C:0
+D:Error
+ANS:C
+---
+TYPE:MCQ
+Q:Which function is used to compare two strings in C?
+A:stringcmp()
+B:compare()
+C:strcmp()
+D:strcomp()
+ANS:C
+---
+TYPE:MCQ
+Q:strcpy(dest, src) copies?
+A:dest into src
+B:src into dest
+C:Length of src
+D:Address of src
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output type of strlen()?
+A:int
+B:float
+C:size_t
+D:char
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following declares a pointer to a char?
+A:char p;
+B:char &p;
+C:char *p;
+D:pointer char p;
+ANS:C
+---
+TYPE:MCQ
+Q:NULL pointer in C has value?
+A:1
+B:-1
+C:0
+D:Undefined
+ANS:C
+---
+TYPE:MCQ
+Q:What is pointer arithmetic?
+A:Adding two pointers
+B:Performing arithmetic on pointer addresses
+C:Multiplying pointers
+D:Dividing addresses
+ANS:B
+---
+TYPE:MCQ
+Q:If int *p points to an int, p++ moves p by?
+A:1 byte
+B:2 bytes
+C:4 bytes (size of int)
+D:8 bytes
+ANS:C
+---
+TYPE:MCQ
+Q:calloc() differs from malloc() because it?
+A:Allocates less memory
+B:Initializes memory to zero
+C:Frees memory faster
+D:Does not require a header
+ANS:B
+---
+TYPE:MCQ
+Q:realloc() is used to?
+A:Free memory
+B:Resize previously allocated memory
+C:Allocate read-only memory
+D:Declare a pointer
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the correct declaration of a 2D array?
+A:int a[3,3];
+B:int a[3][3];
+C:int a(3)(3);
+D:int a{3}{3};
+ANS:B
+---
+TYPE:MCQ
+Q:For a 2D array a[2][3], total elements are?
+A:2
+B:3
+C:5
+D:6
+ANS:D
+---
+TYPE:MCQ
+Q:An array name in C acts as?
+A:A variable
+B:A constant pointer to the first element
+C:A value
+D:A function
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is not a string function in C?
+A:strlen
+B:strcmp
+C:strcpy
+D:strnum
+ANS:D
+---
+TYPE:FILL
+Q:The function to get the length of a string is ___
+ANS:strlen
+---
+TYPE:FILL
+Q:int a[10]; The valid index range is 0 to ___
+ANS:9
+---
+TYPE:FILL
+Q:A pointer to the beginning of an array holds the ___ address
+ANS:base
+---
+TYPE:FILL
+Q:int *p = NULL; p points to ___
+ANS:nothing
+---
+TYPE:FILL
+Q:Dynamic memory allocation returns a pointer of type ___
+ANS:void*
+---
+TYPE:FILL
+Q:To access value at pointer p, we write ___
+ANS:*p
+---
+TYPE:FILL
+Q:2D array a[i][j]: i is the ___ index
+ANS:row
+---
+TYPE:FILL
+Q:2D array a[i][j]: j is the ___ index
+ANS:column
+---
+TYPE:FILL
+Q:strcmp returns a negative value if first string is ___ than second
+ANS:less
+---
+TYPE:FILL
+Q:The header file for malloc and free is ___
+ANS:stdlib.h
+---
+TYPE:OUTPUT
+Q:int a[5]={1,2,3,4,5}; int i; for(i=0;i<5;i++) printf("%d ",a[i]);
+ANS:1 2 3 4 5
+---
+TYPE:OUTPUT
+Q:char s[]="C Language"; printf("%d",strlen(s));
+ANS:10
+---
+TYPE:OUTPUT
+Q:int x=100; int *p=&x; printf("%d",*p);
+ANS:100
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{1,2},{3,4}}; printf("%d",a[0][0]);
+ANS:1
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{1,2},{3,4}}; printf("%d",a[1][1]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int a[3]={0}; printf("%d %d %d",a[0],a[1],a[2]);
+ANS:0 0 0
+---
+TYPE:OUTPUT
+Q:int a[]={3,6,9}; printf("%d",sizeof(a)/sizeof(a[0]));
+ANS:3
+---
+TYPE:OUTPUT
+Q:int n=5; int *p=(int*)malloc(sizeof(int)); *p=n; printf("%d",*p);
+ANS:5
+---
+TYPE:OUTPUT
+Q:char s1[]="hello"; char s2[10]; strcpy(s2,s1); printf("%s",s2);
+ANS:hello
+---
+TYPE:OUTPUT
+Q:int a[3]={10,20,30}; int *p=a; printf("%d",*(p+1));
+ANS:20
+---
+TYPE:MCQ
+Q:What happens when you access an array out of its bounds?
+A:Compile error always
+B:Undefined behavior
+C:Returns 0
+D:Program stops
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following reads a string with spaces?
+A:scanf("%s",s);
+B:gets(s);
+C:getchar();
+D:scanf("%c",s);
+ANS:B
+---
+TYPE:MCQ
+Q:A character array of size 10 can store a string of at most how many characters?
+A:10
+B:11
+C:9
+D:8
+ANS:C
+---
+TYPE:MCQ
+Q:int a[5]; What is the address expression for a[2]?
+A:a+1
+B:a+2
+C:a+3
+D:a+4
+ANS:B
+---
+TYPE:MCQ
+Q:Which is true about pointers?
+A:Two pointers can be multiplied
+B:Two pointers can be subtracted
+C:Two pointers can be added
+D:Pointers cannot be compared
+ANS:B
+---
+TYPE:MCQ
+Q:What is the size of a pointer on a 64-bit system?
+A:2 bytes
+B:4 bytes
+C:8 bytes
+D:16 bytes
+ANS:C
+---
+TYPE:MCQ
+Q:Dereferencing a NULL pointer causes?
+A:Returns 0
+B:Segmentation fault
+C:Compile error
+D:Warning only
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following initializes a pointer correctly?
+A:int *p = 10;
+B:int *p = &x;
+C:int *p = x;
+D:int p* = &x;
+ANS:B
+---
+TYPE:MCQ
+Q:An array of characters used as a string must end with?
+A:'.'
+B:' '
+C:'\0'
+D:'\n'
+ANS:C
+---
+TYPE:MCQ
+Q:Which function is used to print a string?
+A:printf with %d
+B:printf with %s
+C:printf with %c
+D:printf with %f
+ANS:B
+---
+TYPE:MCQ
+Q:What does *(a+i) equal?
+A:a+i
+B:a[i]
+C:&a[i]
+D:a*i
+ANS:B
+---
+TYPE:MCQ
+Q:malloc() returns?
+A:int
+B:char
+C:void pointer
+D:float
+ANS:C
+---
+TYPE:MCQ
+Q:Which is correct about static memory allocation?
+A:Done at runtime
+B:Done at compile time
+C:Uses malloc
+D:Uses calloc
+ANS:B
+---
+TYPE:MCQ
+Q:Which is correct about dynamic memory allocation?
+A:Done at compile time
+B:Done at runtime
+C:Uses arrays only
+D:Cannot be freed
+ANS:B
+---
+TYPE:MCQ
+Q:What does free(p) do?
+A:Sets p to NULL
+B:Releases memory pointed to by p
+C:Deletes the pointer variable
+D:Resets memory to zero
+ANS:B
+---
+TYPE:FILL
+Q:char name[20]="John"; name is stored as an array of ___
+ANS:characters
+---
+TYPE:FILL
+Q:If p is an int pointer, *(p+2) is equivalent to ___
+ANS:p[2]
+---
+TYPE:FILL
+Q:The function that resizes allocated memory is ___
+ANS:realloc
+---
+TYPE:FILL
+Q:int a[3][4] has ___ rows
+ANS:3
+---
+TYPE:FILL
+Q:int a[3][4] has ___ columns
+ANS:4
+---
+TYPE:FILL
+Q:The base address of an array is stored in ___
+ANS:array name
+---
+TYPE:FILL
+Q:To pass a 2D array to a function, we pass its ___
+ANS:base address
+---
+TYPE:FILL
+Q:strlen counts characters until it finds ___
+ANS:\0
+---
+TYPE:FILL
+Q:int *p; *p=5; Without initialization this causes ___
+ANS:undefined behavior
+---
+TYPE:FILL
+Q:The function calloc takes ___ arguments
+ANS:2
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; printf("%d",a[0]+a[1]+a[2]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[2][3]={{1,2,3},{4,5,6}}; printf("%d",a[1][2]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[2][3]={{1,2,3},{4,5,6}}; printf("%d",a[0][1]);
+ANS:2
+---
+TYPE:OUTPUT
+Q:char s[]="abcde"; printf("%c",s[2]);
+ANS:c
+---
+TYPE:OUTPUT
+Q:int x=42; int *p=&x; printf("%d",*p-2);
+ANS:40
+---
+TYPE:OUTPUT
+Q:int a[]={5,10,15,20}; int *p=a; printf("%d",*(p+3));
+ANS:20
+---
+TYPE:OUTPUT
+Q:char s1[]="hello"; char s2[]="hello"; printf("%d",strcmp(s1,s2));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int a[4]={1,3,5,7}; printf("%d",a[3]);
+ANS:7
+---
+TYPE:OUTPUT
+Q:int a[3]={100,200,300}; int *p=&a[1]; printf("%d",*p);
+ANS:200
+---
+TYPE:OUTPUT
+Q:int x=8; int *p=&x; *p=*p*2; printf("%d",x);
+ANS:16
+---
+TYPE:MCQ
+Q:What is the correct format specifier for printing an address?
+A:%d
+B:%s
+C:%p
+D:%a
+ANS:C
+---
+TYPE:MCQ
+Q:int a[10]; sizeof(a) gives?
+A:10
+B:40
+C:Size of one element
+D:Number of elements
+ANS:B
+---
+TYPE:MCQ
+Q:What does a[i] mean internally?
+A:a-i
+B:*(a+i)
+C:&a+i
+D:a/i
+ANS:B
+---
+TYPE:MCQ
+Q:A pointer to an array points to?
+A:Last element
+B:Middle element
+C:First element
+D:Random element
+ANS:C
+---
+TYPE:MCQ
+Q:If p=&a[0], then p+1 points to?
+A:a[0]
+B:a[1]
+C:a[2]
+D:a[-1]
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is not a valid pointer operation?
+A:p++
+B:p--
+C:p+2
+D:p*2
+ANS:D
+---
+TYPE:MCQ
+Q:Strings in C are stored as arrays of?
+A:int
+B:float
+C:char
+D:double
+ANS:C
+---
+TYPE:MCQ
+Q:Which is the correct way to declare a string?
+A:string s="hello";
+B:char s[]="hello";
+C:char s="hello";
+D:str s="hello";
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of printf("%s","hello")?
+A:h
+B:5
+C:hello
+D:hello\0
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following correctly declares a 3D array?
+A:int a[2][3][4];
+B:int a(2)(3)(4);
+C:int a{2}{3}{4};
+D:int a[2,3,4];
+ANS:A
+---
+TYPE:MCQ
+Q:What is the return type of malloc()?
+A:int*
+B:void*
+C:char*
+D:float*
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement about arrays in C is true?
+A:Array size can change at runtime
+B:Array size is fixed at compile time
+C:Arrays can store mixed types
+D:Array index starts from 1
+ANS:B
+---
+TYPE:MCQ
+Q:How many bytes does malloc(5 * sizeof(int)) allocate on a system where int=4?
+A:5
+B:10
+C:20
+D:40
+ANS:C
+---
+TYPE:MCQ
+Q:int *p = (int*)calloc(5, sizeof(int)); The values are initialized to?
+A:Random
+B:1
+C:0
+D:-1
+ANS:C
+---
+TYPE:FILL
+Q:The operator used to get the value at an address is ___
+ANS:*
+---
+TYPE:FILL
+Q:int arr[5]; The data type of arr is ___
+ANS:int*
+---
+TYPE:FILL
+Q:A string without \0 at the end is called an ___ string
+ANS:unterminated
+---
+TYPE:FILL
+Q:Pointers that store addresses of other pointers are called ___ pointers
+ANS:double
+---
+TYPE:FILL
+Q:The function strcmp returns ___ if first string > second string
+ANS:positive
+---
+TYPE:FILL
+Q:Memory leak occurs when allocated memory is not ___
+ANS:freed
+---
+TYPE:FILL
+Q:int a[3]={1,2,3}; &a[0] gives the ___ of first element
+ANS:address
+---
+TYPE:FILL
+Q:char str[6]="hello"; str[5] contains ___
+ANS:\0
+---
+TYPE:FILL
+Q:An array passed to a function can be ___ inside the function
+ANS:modified
+---
+TYPE:FILL
+Q:p++ on a pointer increments it by the ___ of the pointed type
+ANS:size
+---
+TYPE:OUTPUT
+Q:int a[5]={2,4,6,8,10}; printf("%d",a[2]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:char s[]="Programming"; printf("%d",strlen(s));
+ANS:11
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; int *p=a; p++; printf("%d",*p);
+ANS:2
+---
+TYPE:OUTPUT
+Q:int x=15; int *p=&x; printf("%d",(*p)/3);
+ANS:5
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{5,10},{15,20}}; printf("%d",a[1][0]);
+ANS:15
+---
+TYPE:OUTPUT
+Q:char s[]="test"; s[0]='b'; printf("%s",s);
+ANS:best
+---
+TYPE:OUTPUT
+Q:int a[]={1,2,3,4,5}; printf("%d",sizeof(a)/sizeof(int));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int x=3,y=4; int *p=&x,*q=&y; printf("%d",*p+*q);
+ANS:7
+---
+TYPE:OUTPUT
+Q:int a[3]={9,18,27}; int *p=a+2; printf("%d",*p);
+ANS:27
+---
+TYPE:OUTPUT
+Q:char s1[10]="cat"; char s2[10]="dog"; printf("%d",strcmp(s1,s2));
+ANS:-1
+---
+TYPE:MCQ
+Q:Which is the correct syntax to allocate memory for 10 integers?
+A:malloc(10);
+B:malloc(10 * sizeof(int));
+C:malloc(sizeof(10));
+D:alloc(10,int);
+ANS:B
+---
+TYPE:MCQ
+Q:In C, array indices must be?
+A:float
+B:char
+C:integer
+D:double
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a multidimensional array?
+A:int a[5];
+B:int a[2][3];
+C:int *a;
+D:char a[10];
+ANS:B
+---
+TYPE:MCQ
+Q:A dangling pointer points to?
+A:A valid memory location
+B:NULL
+C:A freed or invalid memory location
+D:A string
+ANS:C
+---
+TYPE:MCQ
+Q:Which operator has higher precedence: * or []?
+A:*
+B:[]
+C:Both equal
+D:Depends on context
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]={1}; What are the values of a[1] to a[4]?
+A:Garbage
+B:1
+C:0
+D:-1
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a void pointer?
+A:int *p;
+B:void *p;
+C:char *p;
+D:float *p;
+ANS:B
+---
+TYPE:MCQ
+Q:What does *(arr) give for an array arr?
+A:Address of first element
+B:Value of first element
+C:Size of array
+D:Address of last element
+ANS:B
+---
+TYPE:MCQ
+Q:Which is used to scan a string?
+A:scanf("%d",&s);
+B:scanf("%s",s);
+C:scanf("%c",&s);
+D:scanf("%p",s);
+ANS:B
+---
+TYPE:MCQ
+Q:Arrays of characters in C are called?
+A:Integer arrays
+B:Pointer arrays
+C:String arrays or character arrays
+D:Float arrays
+ANS:C
+---
+TYPE:MCQ
+Q:If int *p=a where a is an array, then a[2] is same as?
+A:p[1]
+B:*(p+2)
+C:*(p+3)
+D:p+2
+ANS:B
+---
+TYPE:MCQ
+Q:What does strcat() do?
+A:Copies a string
+B:Compares strings
+C:Concatenates two strings
+D:Finds length
+ANS:C
+---
+TYPE:MCQ
+Q:sizeof operator returns?
+A:Number of elements
+B:Size in bytes
+C:Address
+D:Value
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly initializes a pointer to NULL?
+A:int *p=0;
+B:int *p=NULL;
+C:Both A and B
+D:int *p=-1;
+ANS:C
+---
+TYPE:FILL
+Q:The subscript operator used to access array elements is ___
+ANS:[]
+---
+TYPE:FILL
+Q:Declaring int a[5] allocates memory for ___ integers
+ANS:5
+---
+TYPE:FILL
+Q:In a 2D array a[r][c], elements are stored in ___ major order
+ANS:row
+---
+TYPE:FILL
+Q:int *p; p=NULL; Checking p before use avoids ___
+ANS:segmentation fault
+---
+TYPE:FILL
+Q:*(a+0) is same as ___
+ANS:a[0]
+---
+TYPE:FILL
+Q:char s[5]="abcd"; s has ___ characters plus null
+ANS:4
+---
+TYPE:FILL
+Q:gets() reads until it finds a ___
+ANS:newline
+---
+TYPE:FILL
+Q:The number of bytes allocated by calloc(n,s) is ___
+ANS:n*s
+---
+TYPE:FILL
+Q:When we write int arr[], it means arr is a pointer to ___
+ANS:int
+---
+TYPE:FILL
+Q:To declare a pointer to a pointer: int ___ p;
+ANS:**
+---
+TYPE:OUTPUT
+Q:int a[4]={4,3,2,1}; printf("%d",a[0]-a[3]);
+ANS:3
+---
+TYPE:OUTPUT
+Q:int a[3][2]={{1,2},{3,4},{5,6}}; printf("%d",a[2][1]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int n=10; int *p=(int*)malloc(sizeof(int)); *p=n*2; printf("%d",*p);
+ANS:20
+---
+TYPE:OUTPUT
+Q:char s[]="Hello"; printf("%c",s[1]);
+ANS:e
+---
+TYPE:OUTPUT
+Q:int a[5]={10,20,30,40,50}; int *p=a+3; printf("%d",*p);
+ANS:40
+---
+TYPE:OUTPUT
+Q:int a=5,b=10; int *p=&a; *p=b; printf("%d",a);
+ANS:10
+---
+TYPE:OUTPUT
+Q:char s1[]="abc"; char s2[5]; strcpy(s2,s1); printf("%d",strcmp(s1,s2));
+ANS:0
+---
+TYPE:OUTPUT
+Q:int a[3]={2,4,8}; printf("%d",a[0]*a[1]);
+ANS:8
+---
+TYPE:OUTPUT
+Q:int x=0; int *p=&x; *p=*p+1; *p=*p+1; printf("%d",x);
+ANS:2
+---
+TYPE:OUTPUT
+Q:char s[]="Array"; printf("%c",s[0]);
+ANS:A
+---
+TYPE:MCQ
+Q:An array can hold elements of?
+A:Different data types
+B:Same data type
+C:Only integers
+D:Only characters
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the correct way to pass an array to a function?
+A:func(a[]);
+B:func(&a);
+C:func(a);
+D:func(*a[]);
+ANS:C
+---
+TYPE:MCQ
+Q:In C, strings are compared using?
+A:==
+B:equals()
+C:strcmp()
+D:compare()
+ANS:C
+---
+TYPE:MCQ
+Q:What is the size of char data type in C?
+A:2 bytes
+B:4 bytes
+C:1 byte
+D:8 bytes
+ANS:C
+---
+TYPE:MCQ
+Q:What is a wild pointer in C?
+A:A pointer initialized to NULL
+B:A pointer to an array
+C:An uninitialized pointer
+D:A void pointer
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following correctly accesses element at row 1, col 2 of array a?
+A:a[2][1]
+B:a[1][2]
+C:a(1,2)
+D:a{1}{2}
+ANS:B
+---
+TYPE:MCQ
+Q:When is static memory allocated?
+A:When function runs
+B:When program loads
+C:When malloc is called
+D:When pointer is declared
+ANS:B
+---
+TYPE:MCQ
+Q:The first index of a 2D array represents?
+A:Column
+B:Row
+C:Depth
+D:Diagonal
+ANS:B
+---
+TYPE:MCQ
+Q:p-- on a pointer?
+A:Decrements address by 1 byte
+B:Decrements address by size of type
+C:Sets p to NULL
+D:Frees memory
+ANS:B
+---
+TYPE:MCQ
+Q:strncpy copies at most how many characters?
+A:Entire string
+B:A specified number n
+C:First character
+D:Last character
+ANS:B
+---
+TYPE:MCQ
+Q:printf("%p",p) prints?
+A:Value at p
+B:Memory address stored in p
+C:Pointer type
+D:NULL
+ANS:B
+---
+TYPE:MCQ
+Q:Which is NOT a way to initialize an array?
+A:int a[3]={1,2,3};
+B:int a[]={1,2,3};
+C:int a[3]; a={1,2,3};
+D:int a[3]={0};
+ANS:C
+---
+TYPE:MCQ
+Q:What does p[0] mean for pointer p?
+A:Same as *(p)
+B:Same as p+0
+C:Address of first element
+D:NULL
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the correct way to free allocated memory?
+A:delete(p);
+B:free(p);
+C:remove(p);
+D:dealloc(p);
+ANS:B
+---
+TYPE:FILL
+Q:Accessing a[5] when array has 5 elements (a[0] to a[4]) is ___ behavior
+ANS:undefined
+---
+TYPE:FILL
+Q:int a[5]={1,2,3}; a[3] and a[4] are initialized to ___
+ANS:0
+---
+TYPE:FILL
+Q:The address of a[0] is same as ___
+ANS:a
+---
+TYPE:FILL
+Q:A pointer to char is written as ___
+ANS:char*
+---
+TYPE:FILL
+Q:If p points to a[0], then p[3] is same as ___
+ANS:a[3]
+---
+TYPE:FILL
+Q:strcat(s1,s2) appends s2 at the ___ of s1
+ANS:end
+---
+TYPE:FILL
+Q:The return value of malloc on failure is ___
+ANS:NULL
+---
+TYPE:FILL
+Q:int a[2][3]; Total elements = ___
+ANS:6
+---
+TYPE:FILL
+Q:void* pointer must be ___ before dereferencing
+ANS:cast
+---
+TYPE:FILL
+Q:Pointer subtraction gives the ___ between two addresses
+ANS:difference
+---
+TYPE:OUTPUT
+Q:int a[5]={5,4,3,2,1}; printf("%d",a[4]);
+ANS:1
+---
+TYPE:OUTPUT
+Q:int x=25; int *p=&x; printf("%d",(*p)*2);
+ANS:50
+---
+TYPE:OUTPUT
+Q:int a[3]={7,14,21}; int *p=a; printf("%d",*(p+2));
+ANS:21
+---
+TYPE:OUTPUT
+Q:char s[]="hello world"; printf("%d",strlen(s));
+ANS:11
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{10,20},{30,40}}; printf("%d",a[0][1]+a[1][0]);
+ANS:50
+---
+TYPE:OUTPUT
+Q:int x=6; int *p=&x; (*p)++; printf("%d",x);
+ANS:7
+---
+TYPE:OUTPUT
+Q:int a[4]={0,0,0,0}; a[2]=5; printf("%d",a[2]);
+ANS:5
+---
+TYPE:OUTPUT
+Q:char s1[]="World"; char s2[]="Hello"; printf("%d",strcmp(s2,s1));
+ANS:-1
+---
+TYPE:OUTPUT
+Q:int a[]={3,1,4,1,5}; printf("%d",a[2]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int *p=(int*)calloc(3,sizeof(int)); printf("%d",p[1]);
+ANS:0
+---
+TYPE:MCQ
+Q:sizeof(int) on most 32-bit systems returns?
+A:1
+B:2
+C:4
+D:8
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is used to read a full line including spaces?
+A:scanf
+B:gets
+C:getchar
+D:putchar
+ANS:B
+---
+TYPE:MCQ
+Q:An array name without index gives?
+A:First element value
+B:Last element value
+C:Base address
+D:Garbage
+ANS:C
+---
+TYPE:MCQ
+Q:Which is correct about pointer initialization?
+A:int *p=5;
+B:int *p=&x;
+C:int *p=x;
+D:int p=&x;
+ANS:B
+---
+TYPE:MCQ
+Q:For char *p="hello", p[0] gives?
+A:hello
+B:h
+C:5
+D:Address
+ANS:B
+---
+TYPE:MCQ
+Q:Which statement is true about 2D arrays?
+A:They are stored as linked lists
+B:They are stored as a single block of memory
+C:Rows can have different sizes
+D:Columns are stored separately
+ANS:B
+---
+TYPE:MCQ
+Q:Pointer incremented by 1 actually increments by?
+A:1 byte always
+B:Size of pointed data type
+C:Size of pointer
+D:Random value
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is correct about strlen?
+A:It includes the null character
+B:It excludes the null character
+C:It counts only alphabets
+D:It returns -1 for empty string
+ANS:B
+---
+TYPE:MCQ
+Q:A function returning a pointer to a local variable is?
+A:Valid and safe
+B:A dangling pointer situation
+C:Recommended practice
+D:Handled by C automatically
+ANS:B
+---
+TYPE:MCQ
+Q:What is the value of *(&x) if x=10?
+A:Address of x
+B:10
+C:0
+D:Garbage
+ANS:B
+---
+TYPE:MCQ
+Q:char s[3]="abc"; This is wrong because?
+A:No space for null terminator
+B:Wrong data type
+C:Wrong syntax
+D:Array too large
+ANS:A
+---
+TYPE:MCQ
+Q:Which is the correct way to declare a pointer to a 2D array?
+A:int *p[5];
+B:int (*p)[5];
+C:int p[*5];
+D:int **p[5];
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", 'A') in C?
+A:A
+B:65
+C:1
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a valid string operation in C?
+A:s1=s2;
+B:s1==s2;
+C:strcpy(s1,s2);
+D:s1+s2;
+ANS:C
+---
+TYPE:FILL
+Q:The address stored in a pointer is a ___ bit value on 64-bit systems
+ANS:64
+---
+TYPE:FILL
+Q:scanf("%s",s) reads until a ___ is found
+ANS:whitespace
+---
+TYPE:FILL
+Q:int a[5]; a is of type ___
+ANS:int*
+---
+TYPE:FILL
+Q:Memory allocated with malloc is from the ___
+ANS:heap
+---
+TYPE:FILL
+Q:Local variables are stored in the ___
+ANS:stack
+---
+TYPE:FILL
+Q:*(p+i) is equivalent to ___
+ANS:p[i]
+---
+TYPE:FILL
+Q:int a[4]; sizeof(a) = ___ (assuming int=4 bytes)
+ANS:16
+---
+TYPE:FILL
+Q:Pointer comparison uses operators like ___ and ===
+ANS:==
+---
+TYPE:FILL
+Q:To initialize all elements of an array to 0: int a[5]=___
+ANS:{0}
+---
+TYPE:FILL
+Q:p=p+1 for a pointer is same as ___
+ANS:p++
+---
+TYPE:OUTPUT
+Q:int a[3]={4,5,6}; printf("%d %d",a[0],a[2]);
+ANS:4 6
+---
+TYPE:OUTPUT
+Q:int x=9; int *p=&x; printf("%d",*p%4);
+ANS:1
+---
+TYPE:OUTPUT
+Q:char s[]="Pointer"; printf("%c",s[3]);
+ANS:n
+---
+TYPE:OUTPUT
+Q:int a[2][3]={{6,7,8},{9,10,11}}; printf("%d",a[0][2]);
+ANS:8
+---
+TYPE:OUTPUT
+Q:int a[5]={1,2,3,4,5}; int *p=a+4; printf("%d",*p);
+ANS:5
+---
+TYPE:OUTPUT
+Q:int x=100,y=200; int *p=&x; p=&y; printf("%d",*p);
+ANS:200
+---
+TYPE:OUTPUT
+Q:char s[]="abcdef"; printf("%d",strlen(s));
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[3]={5,5,5}; int *p=a; printf("%d",p[0]+p[1]+p[2]);
+ANS:15
+---
+TYPE:OUTPUT
+Q:int a=3,b=7; int *p=&a,*q=&b; printf("%d",*q-*p);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; int *p=a+1; printf("%d %d",*p,*(p+1));
+ANS:2 3
+---
+TYPE:MCQ
+Q:For an array int a[5], which of the following is out of bounds?
+A:a[0]
+B:a[4]
+C:a[5]
+D:a[3]
+ANS:C
+---
+TYPE:MCQ
+Q:What does int *p[5] declare?
+A:Pointer to array of 5 ints
+B:Array of 5 int pointers
+C:2D array
+D:Pointer to pointer
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following copies a string safely with size limit?
+A:strcpy
+B:strncpy
+C:strcmp
+D:strlen
+ANS:B
+---
+TYPE:MCQ
+Q:The expression &a[i] is equivalent to?
+A:a+i-1
+B:a-i
+C:a+i
+D:*(a+i)
+ANS:C
+---
+TYPE:MCQ
+Q:A pointer can be typecast using?
+A:(type)pointer
+B:[type]pointer
+C:{type}pointer
+D:type->pointer
+ANS:A
+---
+TYPE:MCQ
+Q:What type of error results from writing int a[3]; a[3]=5;?
+A:Syntax error
+B:Logical error or undefined behavior
+C:Type mismatch error
+D:Declaration error
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following initializes a char array as a string?
+A:char s[6]={'h','e','l','l','o','\0'};
+B:char s[5]={'h','e','l','l','o'};
+C:char s=hello;
+D:char s("hello");
+ANS:A
+---
+TYPE:MCQ
+Q:Which function finds a character in a string?
+A:strfind
+B:strchr
+C:findstr
+D:charfind
+ANS:B
+---
+TYPE:MCQ
+Q:Pointer arithmetic is valid for?
+A:void pointers only
+B:Arrays and dynamically allocated memory
+C:Function pointers only
+D:NULL pointers
+ANS:B
+---
+TYPE:MCQ
+Q:An array with no elements specified has?
+A:0 elements
+B:Size determined by initializer
+C:1 element
+D:Infinite size
+ANS:B
+---
+TYPE:MCQ
+Q:What happens when you free a pointer twice?
+A:No error
+B:Double free error or undefined behavior
+C:Memory is reallocated
+D:Pointer set to NULL automatically
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]={1,2,3,4,5}; &a[0] equals?
+A:a[0]
+B:a
+C:*a
+D:a+1
+ANS:B
+---
+TYPE:MCQ
+Q:Which is used to read a character from input?
+A:scanf("%s")
+B:getchar()
+C:gets()
+D:getstring()
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following computes the number of elements in an array arr of int?
+A:sizeof(arr)
+B:sizeof(arr)/sizeof(int)
+C:length(arr)
+D:count(arr)
+ANS:B
+---
+TYPE:FILL
+Q:printf("%p",&x) prints the ___ of x
+ANS:address
+---
+TYPE:FILL
+Q:int a[10]={0}; All elements are initialized to ___
+ANS:0
+---
+TYPE:FILL
+Q:char *p="hello"; p points to a string ___
+ANS:literal
+---
+TYPE:FILL
+Q:The concept of using pointers to traverse an array is called pointer ___
+ANS:arithmetic
+---
+TYPE:FILL
+Q:int a[3]; a+1 gives address of ___
+ANS:a[1]
+---
+TYPE:FILL
+Q:A 2D array of 3 rows and 4 columns has ___ elements total
+ANS:12
+---
+TYPE:FILL
+Q:After free(p), p becomes a ___ pointer
+ANS:dangling
+---
+TYPE:FILL
+Q:char s[10]; scanf("%s",s); reads into s without ___
+ANS:&
+---
+TYPE:FILL
+Q:int *p=malloc(4); This stores address of allocated memory in ___
+ANS:p
+---
+TYPE:FILL
+Q:The dereference operator is also called the ___ operator
+ANS:indirection
+---
+TYPE:OUTPUT
+Q:int a[]={10,20,30,40}; printf("%d",a[1]+a[3]);
+ANS:60
+---
+TYPE:OUTPUT
+Q:int x=5; int *p=&x; int **q=&p; printf("%d",**q);
+ANS:5
+---
+TYPE:OUTPUT
+Q:int a[3]={3,6,9}; int *p=a; printf("%d",p[2]);
+ANS:9
+---
+TYPE:OUTPUT
+Q:char s[]="C is fun"; printf("%c",s[5]);
+ANS:f
+---
+TYPE:OUTPUT
+Q:int a[4]={1,2,3,4}; printf("%d",*(a+0)+*(a+1));
+ANS:3
+---
+TYPE:OUTPUT
+Q:int x=20; int *p=&x; *p+=5; printf("%d",x);
+ANS:25
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{1,0},{0,1}}; printf("%d",a[0][0]+a[1][1]);
+ANS:2
+---
+TYPE:OUTPUT
+Q:char s[20]; strcpy(s,"Hello"); strcat(s," World"); printf("%d",strlen(s));
+ANS:11
+---
+TYPE:OUTPUT
+Q:int a[5]={10,20,30,40,50}; int *p=a; printf("%d",*(p+2));
+ANS:30
+---
+TYPE:OUTPUT
+Q:int a[3]; a[0]=1; a[1]=2; a[2]=3; printf("%d",a[0]+a[1]+a[2]);
+ANS:6
+---
+TYPE:MCQ
+Q:Which allows traversing all elements of an array using a pointer?
+A:pointer = array_name; pointer++ for each element
+B:pointer = &array_name; pointer-- for each element
+C:pointer = array_name[0]; pointer* for each element
+D:pointer = NULL; pointer++ for each element
+ANS:A
+---
+TYPE:MCQ
+Q:What is the role of \0 in a C string?
+A:Separates words
+B:Marks the end of the string
+C:Acts as a space
+D:Increases string length
+ANS:B
+---
+TYPE:MCQ
+Q:Multidimensional arrays in C are stored in?
+A:Column major order
+B:Row major order
+C:Diagonal order
+D:Random order
+ANS:B
+---
+TYPE:MCQ
+Q:Which is correct about the name of a 2D array?
+A:It points to element a[0][0]
+B:It is a pointer to the first row
+C:It stores all values
+D:It is a null pointer
+ANS:B
+---
+TYPE:MCQ
+Q:A void pointer can point to?
+A:Only integers
+B:Only characters
+C:Any data type
+D:Only pointers
+ANS:C
+---
+TYPE:MCQ
+Q:What is the effect of *p++ ?
+A:Increments the value at p
+B:Increments p after dereferencing
+C:Decrements p
+D:Sets p to NULL
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following creates memory on the heap?
+A:int a[10];
+B:int *p=malloc(10*sizeof(int));
+C:int a=10;
+D:char c='a';
+ANS:B
+---
+TYPE:MCQ
+Q:The correct prototype to receive an array in function is?
+A:void f(int a)
+B:void f(int a[])
+C:void f(int &a)
+D:void f(int *a[])
+ANS:B
+---
+TYPE:MCQ
+Q:Which function finds the length of a string without counting \0?
+A:sizeof
+B:strlen
+C:strlength
+D:count
+ANS:B
+---
+TYPE:MCQ
+Q:What is true about pointer to array?
+A:It stores all array elements
+B:It stores only the address of the first element
+C:It is the same as a 2D pointer
+D:It cannot be used in arithmetic
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following declares an array of pointers?
+A:int (*a)[5];
+B:int *a[5];
+C:int a*[5];
+D:pointer int a[5];
+ANS:B
+---
+TYPE:MCQ
+Q:The expression a[i][j] for 2D array is internally?
+A:*(a[i]+j)
+B:a+i+j
+C:*(a+i+j)
+D:a[i*j]
+ANS:A
+---
+TYPE:MCQ
+Q:After p=malloc(n), which check should you do?
+A:if(p==1)
+B:if(p==NULL)
+C:if(p>0)
+D:if(*p==NULL)
+ANS:B
+---
+TYPE:MCQ
+Q:Which is true about passing arrays to functions?
+A:Array is copied entirely
+B:Only base address is passed
+C:Only last element is passed
+D:Array cannot be passed
+ANS:B
+---
+TYPE:FILL
+Q:The correct way to check if pointer p is NULL: if(p == ___)
+ANS:NULL
+---
+TYPE:FILL
+Q:An integer pointer on 32-bit system occupies ___ bytes
+ANS:4
+---
+TYPE:FILL
+Q:int a[3][3]; a[1] points to the ___ row
+ANS:second
+---
+TYPE:FILL
+Q:int *p=a; p[i] is same as ___
+ANS:a[i]
+---
+TYPE:FILL
+Q:char *s="hello"; s is a pointer to a string ___
+ANS:literal
+---
+TYPE:FILL
+Q:Function returning void* needs ___ before use
+ANS:casting
+---
+TYPE:FILL
+Q:Declaring int a[] = {1,2,3} makes array of size ___
+ANS:3
+---
+TYPE:FILL
+Q:p-q for two pointers gives the ___ between them in elements
+ANS:difference
+---
+TYPE:FILL
+Q:strncmp compares at most ___ characters
+ANS:n
+---
+TYPE:FILL
+Q:int *p; *p=5; This is dangerous because p is ___
+ANS:uninitialized
+---
+TYPE:OUTPUT
+Q:int a[4]={8,4,2,1}; printf("%d",a[0]/a[2]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int a[3]={10,20,30}; int *p=a+1; p++; printf("%d",*p);
+ANS:30
+---
+TYPE:OUTPUT
+Q:char s[]="Code"; s[2]='r'; printf("%s",s);
+ANS:Core
+---
+TYPE:OUTPUT
+Q:int a=4,b=5; int *p=&a; printf("%d",*p+b);
+ANS:9
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{2,3},{4,5}}; printf("%d",a[0][0]*a[1][1]);
+ANS:10
+---
+TYPE:OUTPUT
+Q:int x=1; while(x<=3){printf("%d ",x); x++;} 
+ANS:1 2 3
+---
+TYPE:OUTPUT
+Q:int a[5]={0,1,2,3,4}; printf("%d",a[4]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int *p=(int*)malloc(sizeof(int)); *p=99; printf("%d",*p); free(p);
+ANS:99
+---
+TYPE:OUTPUT
+Q:char s[]="ABCDE"; printf("%d",strlen(s));
+ANS:5
+---
+TYPE:OUTPUT
+Q:int a[3]={5,10,15}; int *p=a; printf("%d",*p * *(p+1));
+ANS:50
+---
+TYPE:MCQ
+Q:Which is the correct way to traverse an array using pointer?
+A:for(p=a; p<a+n; p++) printf("%d",*p);
+B:for(p=a; p>a+n; p++) printf("%d",*p);
+C:for(p=a; p<=n; p++) printf("%d",*p);
+D:for(p=a; p<n; p++) printf("%d",p);
+ANS:A
+---
+TYPE:MCQ
+Q:char *p = "hello"; Can you modify p[0]?
+A:Yes
+B:No, string literals are read-only
+C:Only if p is const
+D:Yes but with warning
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following causes a memory leak?
+A:Calling free(p) after malloc
+B:Not calling free after malloc
+C:Initializing pointer to NULL
+D:Using calloc instead of malloc
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]; The elements of this uninitialized local array contain?
+A:0
+B:1
+C:Garbage values
+D:NULL
+ANS:C
+---
+TYPE:MCQ
+Q:For int a[][3]={{1,2,3},{4,5,6}}, what is a[1][1]?
+A:2
+B:4
+C:5
+D:6
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is not valid for strings in C?
+A:char s[]="hello";
+B:char *s="hello";
+C:char s[6]="hello";
+D:char s="hello";
+ANS:D
+---
+TYPE:MCQ
+Q:After int *p=(int*)malloc(sizeof(int)*5), how many integers can p hold?
+A:1
+B:4
+C:5
+D:20
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is a correct string comparison?
+A:if(s1==s2)
+B:if(strcmp(s1,s2)==0)
+C:if(s1 equals s2)
+D:if(s1.equals(s2))
+ANS:B
+---
+TYPE:MCQ
+Q:What does printf("%s", "hello\0world") print?
+A:hello\0world
+B:helloworld
+C:hello
+D:world
+ANS:C
+---
+TYPE:MCQ
+Q:For int a[3][4], a[2] is?
+A:Single element
+B:Pointer to first element of 3rd row
+C:Last element
+D:Entire 2D array
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is valid pointer initialization?
+A:int *p=1000;
+B:int *p=(int*)1000;
+C:int *p=0;
+D:int *p='a';
+ANS:C
+---
+TYPE:MCQ
+Q:What is the result of strlen("") + strlen("ab")?
+A:0
+B:2
+C:3
+D:1
+ANS:B
+---
+TYPE:MCQ
+Q:In C, array size must be a?
+A:Float
+B:String
+C:Positive integer constant (or variable in C99+)
+D:Pointer
+ANS:C
+---
+TYPE:MCQ
+Q:What is the difference between array and pointer?
+A:No difference
+B:Array size is fixed; pointer can point to different locations
+C:Pointer size is fixed; array can grow
+D:Both are same data type
+ANS:B
+---
+TYPE:FILL
+Q:int a[3][3]; a[0] is a pointer to ___
+ANS:first row
+---
+TYPE:FILL
+Q:int *p; sizeof(p) gives size of the ___ not the pointed type
+ANS:pointer
+---
+TYPE:FILL
+Q:char s[10]="Hi"; s[2] contains ___
+ANS:\0
+---
+TYPE:FILL
+Q:malloc(0) returns either NULL or a unique ___ pointer
+ANS:non-null
+---
+TYPE:FILL
+Q:*(a+i) and a[i] are ___
+ANS:equivalent
+---
+TYPE:FILL
+Q:int a[5]; a+3 gives address of element ___
+ANS:a[3]
+---
+TYPE:FILL
+Q:To scan an integer using pointer: scanf("%d", ___);
+ANS:p
+---
+TYPE:FILL
+Q:A pointer to float is declared as ___
+ANS:float*
+---
+TYPE:FILL
+Q:Pointer p+n moves p forward by ___ elements
+ANS:n
+---
+TYPE:FILL
+Q:strcmp(s1,s2) returns positive if s1 is ___ than s2 lexicographically
+ANS:greater
+---
+TYPE:OUTPUT
+Q:int a[]={1,2,3,4,5}; printf("%d",a[4]-a[0]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:char s1[]="Hello"; char s2[]="World"; printf("%d",strcmp(s1,s2));
+ANS:-1
+---
+TYPE:OUTPUT
+Q:int a[3][2]={{1,2},{3,4},{5,6}}; printf("%d",a[1][1]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int x=7,y=3; int *p=&x,*q=&y; printf("%d",*p % *q);
+ANS:1
+---
+TYPE:OUTPUT
+Q:int a[5]={2,4,6,8,10}; int *p=a; printf("%d",p[4]);
+ANS:10
+---
+TYPE:OUTPUT
+Q:char s[]="hello"; s[4]='\0'; printf("%s",s);
+ANS:hell
+---
+TYPE:OUTPUT
+Q:int *p=(int*)calloc(5,sizeof(int)); p[2]=10; printf("%d",p[2]);
+ANS:10
+---
+TYPE:OUTPUT
+Q:int a[3]={100,200,300}; printf("%d",*(a+0)+*(a+2));
+ANS:400
+---
+TYPE:OUTPUT
+Q:int x=10; int *p=&x; int *q=p; *q=50; printf("%d",x);
+ANS:50
+---
+TYPE:OUTPUT
+Q:char s[]="Strings"; printf("%c",s[strlen(s)-1]);
+ANS:s
+---
+TYPE:MCQ
+Q:What is an array of arrays called in C?
+A:Pointer array
+B:Multidimensional array
+C:Char array
+D:Void array
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a valid operation on pointers?
+A:Increment
+B:Decrement
+C:Addition with integer
+D:Multiplication with another pointer
+ANS:D
+---
+TYPE:MCQ
+Q:If p and q are pointers to the same array, p-q gives?
+A:Address difference in bytes
+B:Number of elements between them
+C:Sum of addresses
+D:NULL
+ANS:B
+---
+TYPE:MCQ
+Q:For char *p = "abc", what does *(p+1) give?
+A:a
+B:b
+C:c
+D:\0
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", sizeof("hello"))?
+A:5
+B:6
+C:4
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:How do you declare a constant pointer?
+A:int *const p;
+B:const int *p;
+C:int const p;
+D:pointer const int p;
+ANS:A
+---
+TYPE:MCQ
+Q:How do you declare a pointer to a constant?
+A:int *const p;
+B:const int *p;
+C:int constant *p;
+D:const *int p;
+ANS:B
+---
+TYPE:MCQ
+Q:What does int (*p)[5] declare?
+A:Array of 5 int pointers
+B:Pointer to an array of 5 integers
+C:Pointer to pointer
+D:5 element int array
+ANS:B
+---
+TYPE:MCQ
+Q:Which is the safest string copy function?
+A:strcpy
+B:strncpy
+C:memcpy
+D:stringcopy
+ANS:B
+---
+TYPE:MCQ
+Q:What does the expression a == &a[0] evaluate to for any array a?
+A:0 (false)
+B:1 (true)
+C:Undefined
+D:Error
+ANS:B
+---
+TYPE:MCQ
+Q:In C, function arguments are passed by?
+A:Reference
+B:Value
+C:Pointer only
+D:Address always
+ANS:B
+---
+TYPE:MCQ
+Q:char a[] = "hello"; What is sizeof(a)?
+A:5
+B:6
+C:4
+D:7
+ANS:B
+---
+TYPE:MCQ
+Q:char *p = "hello"; What is sizeof(p) on 64-bit?
+A:5
+B:6
+C:8
+D:1
+ANS:C
+---
+TYPE:MCQ
+Q:int a[5]={1,2,3,4,5}; What does a+2 represent?
+A:Value 3
+B:Address of a[2]
+C:Value of a[0]+2
+D:a[2]+2
+ANS:B
+---
+TYPE:FILL
+Q:char s[]={'h','i','\0'}; strlen(s) = ___
+ANS:2
+---
+TYPE:FILL
+Q:A pointer that has been freed but not set to NULL is called ___
+ANS:dangling pointer
+---
+TYPE:FILL
+Q:int a[3]={1,2,3}; *(a+1) = ___
+ANS:2
+---
+TYPE:FILL
+Q:When a function modifies array elements, changes are ___ in the caller
+ANS:visible
+---
+TYPE:FILL
+Q:sizeof("C") returns ___
+ANS:2
+---
+TYPE:FILL
+Q:char *p; *p='A'; This is unsafe because p is ___
+ANS:uninitialized
+---
+TYPE:FILL
+Q:p=realloc(p, newsize); changes the ___ of allocated memory
+ANS:size
+---
+TYPE:FILL
+Q:int a[5]; a has ___ as its first element index
+ANS:0
+---
+TYPE:FILL
+Q:A const pointer cannot be made to point to a ___ memory location
+ANS:different
+---
+TYPE:FILL
+Q:strcpy(s1, s2) returns ___
+ANS:s1
+---
+TYPE:OUTPUT
+Q:int a[5]={1,2,3,4,5}; int sum=0; int i; for(i=0;i<5;i++) sum+=a[i]; printf("%d",sum);
+ANS:15
+---
+TYPE:OUTPUT
+Q:char s[]="test"; printf("%c%c",s[0],s[3]);
+ANS:tt
+---
+TYPE:OUTPUT
+Q:int x=2; int *p=&x; printf("%d",*p**p);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int a[4]={3,6,9,12}; int *p=a+1; printf("%d",p[1]);
+ANS:9
+---
+TYPE:OUTPUT
+Q:int a[2][3]={{1,2,3},{4,5,6}}; printf("%d",a[0][0]+a[1][2]);
+ANS:7
+---
+TYPE:OUTPUT
+Q:char s[]="hello"; printf("%s",s+2);
+ANS:llo
+---
+TYPE:OUTPUT
+Q:int a[]={5,10,15,20,25}; printf("%d",a[2]+a[4]);
+ANS:40
+---
+TYPE:OUTPUT
+Q:int x=3; int *p=&x; printf("%d",*p+*p+*p);
+ANS:9
+---
+TYPE:OUTPUT
+Q:int a[3]={7,8,9}; int *p=&a[2]; printf("%d",*p);
+ANS:9
+---
+TYPE:OUTPUT
+Q:char s[]="Array"; printf("%c",*(s+2));
+ANS:r
+---
+TYPE:MCQ
+Q:What does int *p=a mean for array a?
+A:p holds value of a[0]
+B:p holds address of a[0]
+C:p is a copy of a
+D:p holds last element of a
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following prints the address of variable x?
+A:printf("%d",&x);
+B:printf("%p",&x);
+C:printf("%s",&x);
+D:printf("%a",x);
+ANS:B
+---
+TYPE:MCQ
+Q:For int a[10], what does a[10] access?
+A:Last valid element
+B:Out of bounds - undefined behavior
+C:First element
+D:NULL
+ANS:B
+---
+TYPE:MCQ
+Q:What is the output of sizeof(int *)?
+A:Size of int
+B:Size of a pointer
+C:1
+D:0
+ANS:B
+---
+TYPE:MCQ
+Q:Which of these is correct for dynamic array of n integers?
+A:int a[n]; (only in C99+)
+B:int *a=malloc(n*sizeof(int));
+C:Both A and B
+D:Neither
+ANS:C
+---
+TYPE:MCQ
+Q:What does *(a+0) equal for array a?
+A:a+1
+B:a[1]
+C:a[0]
+D:&a[0]
+ANS:C
+---
+TYPE:MCQ
+Q:How are strings compared alphabetically using strcmp?
+A:By memory address
+B:By ASCII values of characters
+C:By length
+D:By first character only
+ANS:B
+---
+TYPE:MCQ
+Q:What value is stored in p after p = malloc(100) if memory is available?
+A:0
+B:NULL
+C:Address of allocated block
+D:100
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following is the correct way to declare a string pointer?
+A:string *p;
+B:char *p;
+C:str *p;
+D:text *p;
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]; Which loop correctly traverses all elements?
+A:for(i=1;i<=5;i++)
+B:for(i=0;i<5;i++)
+C:for(i=0;i<=5;i++)
+D:for(i=1;i<5;i++)
+ANS:B
+---
+TYPE:MCQ
+Q:Where are global variables stored in C memory?
+A:Stack
+B:Heap
+C:Data segment
+D:Code segment
+ANS:C
+---
+TYPE:MCQ
+Q:Which is true about the relationship between arrays and pointers?
+A:They are completely different
+B:An array name is a constant pointer to its first element
+C:A pointer cannot point to an array
+D:Arrays are pointers to functions
+ANS:B
+---
+TYPE:MCQ
+Q:strlen counts until it finds?
+A:Space
+B:Newline
+C:Null character \0
+D:End of file
+ANS:C
+---
+TYPE:MCQ
+Q:What is the type of the expression a+1 for int a[]?
+A:int
+B:int*
+C:int&
+D:void*
+ANS:B
+---
+TYPE:FILL
+Q:int *p=NULL; if(p) evaluates to ___
+ANS:false
+---
+TYPE:FILL
+Q:char *p="abc"; p[1] gives ___
+ANS:b
+---
+TYPE:FILL
+Q:int a[5]={1,2,3,4,5}; a[2] = ___
+ANS:3
+---
+TYPE:FILL
+Q:To make a pointer safe after free, set it to ___
+ANS:NULL
+---
+TYPE:FILL
+Q:int a[3]; a+2 and &a[2] are ___
+ANS:equal
+---
+TYPE:FILL
+Q:int *p=(int*)malloc(n*sizeof(int)); allocates n ___
+ANS:integers
+---
+TYPE:FILL
+Q:strcmp("abc","abc") returns ___
+ANS:0
+---
+TYPE:FILL
+Q:Array name cannot be used as ___ operand in assignment
+ANS:left
+---
+TYPE:FILL
+Q:char s[50]; scanf("%s",s); s does not need ___ operator
+ANS:&
+---
+TYPE:FILL
+Q:int a[5]; a++ would cause a ___ error
+ANS:compile
+---
+TYPE:OUTPUT
+Q:int a[5]={1,2,3,4,5}; printf("%d",a[3]);
+ANS:4
+---
+TYPE:OUTPUT
+Q:int x=3,y=5; int *p=&x; p=&y; (*p)++; printf("%d",y);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[4]={2,2,2,2}; int *p=a; int i; int s=0; for(i=0;i<4;i++) s+=p[i]; printf("%d",s);
+ANS:8
+---
+TYPE:OUTPUT
+Q:char s[]="Hello"; printf("%c",*(s+4));
+ANS:o
+---
+TYPE:OUTPUT
+Q:int a[2][3]={{0,1,2},{3,4,5}}; printf("%d",a[0][2]+a[1][0]);
+ANS:5
+---
+TYPE:OUTPUT
+Q:int x=12; int *p=&x; printf("%d",*p/4);
+ANS:3
+---
+TYPE:OUTPUT
+Q:char s[]="arrays"; printf("%d",strlen(s));
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; int *p=a; printf("%d",*(p)+*(p+1)+*(p+2));
+ANS:6
+---
+TYPE:OUTPUT
+Q:int x=5; int *p=&x; *p=*p-3; printf("%d",*p);
+ANS:2
+---
+TYPE:OUTPUT
+Q:char s[]="Pointer"; printf("%c%c",s[0],s[6]);
+ANS:Pr
+---
+TYPE:MCQ
+Q:Which of the following is valid in C99 but not in C89?
+A:Variable length arrays (VLA)
+B:sizeof arrays
+C:Pointer arithmetic
+D:Static arrays
+ANS:A
+---
+TYPE:MCQ
+Q:Passing a large array to a function by value would?
+A:Be efficient
+B:Not be possible; only base address is passed
+C:Copy the entire array
+D:Return NULL
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]={0}; What does this do?
+A:Sets a[0]=0, rest garbage
+B:Sets all elements to 0
+C:Only a[0] to a[4] = 0 (same as above)
+D:Both B and C
+ANS:D
+---
+TYPE:MCQ
+Q:What is the value of *p if int p=NULL?
+A:0
+B:Undefined behavior (cannot dereference NULL)
+C:-1
+D:Garbage
+ANS:B
+---
+TYPE:MCQ
+Q:For char s[10]="hello", what is s[5]?
+A:o
+B:Space
+C:\0
+D:Garbage
+ANS:C
+---
+TYPE:MCQ
+Q:What happens to a dynamically allocated memory when a function returns?
+A:It is automatically freed
+B:It remains until explicitly freed
+C:It is moved to stack
+D:It becomes NULL
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following finds last occurrence of char in string?
+A:strchr
+B:strrchr
+C:strlast
+D:strend
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]={1,2,3,4,5}; What is *(a+4)?
+A:4
+B:5
+C:a[5]
+D:1
+ANS:B
+---
+TYPE:MCQ
+Q:Which declaration makes all characters of a string unmodifiable?
+A:char s[] = "hello";
+B:const char *s = "hello";
+C:char const s = "hello";
+D:string s = "hello";
+ANS:B
+---
+TYPE:MCQ
+Q:What is a string literal in C?
+A:A variable string
+B:A constant string stored in read-only memory
+C:A dynamic string
+D:A char array on heap
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following correctly finds total bytes of a 2D array int a[3][4]?
+A:sizeof(a[0])
+B:sizeof(a)
+C:3*4
+D:sizeof(int)*3
+ANS:B
+---
+TYPE:MCQ
+Q:What is the use of realloc?
+A:Reset allocated memory
+B:Resize already allocated memory
+C:Release memory
+D:Reallocate new memory only
+ANS:B
+---
+TYPE:MCQ
+Q:int a[3]={1,2,3}; a=a+1; This causes?
+A:a to point to a[1]
+B:Compile error: array name is not an lvalue
+C:a[0] to become 2
+D:No change
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following reads input until newline including spaces?
+A:scanf("%s",s)
+B:scanf("%c",s)
+C:fgets(s,n,stdin)
+D:getchar()
+ANS:C
+---
+TYPE:FILL
+Q:int *p=a; printf("%d",p[2]); is equivalent to printf("%d", ___)
+ANS:a[2]
+---
+TYPE:FILL
+Q:int a[3]={1,2,3}; *(a+2) = ___
+ANS:3
+---
+TYPE:FILL
+Q:char s[]="hello"; s[0] = ___
+ANS:h
+---
+TYPE:FILL
+Q:Allocating memory for a 2D array dynamically uses ___ of pointers
+ANS:array
+---
+TYPE:FILL
+Q:int a[10]; a occupies ___ bytes (assuming int=4)
+ANS:40
+---
+TYPE:FILL
+Q:After char *p="hello"; p[0]='H' causes ___ behavior
+ANS:undefined
+---
+TYPE:FILL
+Q:strcmp("apple","banana") returns a ___ value
+ANS:negative
+---
+TYPE:FILL
+Q:int *p=NULL; *p=5; causes ___
+ANS:segmentation fault
+---
+TYPE:FILL
+Q:In int a[3]={1}; a[1] and a[2] are both ___
+ANS:0
+---
+TYPE:FILL
+Q:printf format specifier for pointer is ___
+ANS:%p
+---
+TYPE:OUTPUT
+Q:int a[5]={0,2,4,6,8}; printf("%d",a[1]+a[3]);
+ANS:8
+---
+TYPE:OUTPUT
+Q:int x=10; int y=20; int *p=&x; int *q=&y; printf("%d",*q-*p);
+ANS:10
+---
+TYPE:OUTPUT
+Q:int a[3][1]={{1},{2},{3}}; printf("%d",a[2][0]);
+ANS:3
+---
+TYPE:OUTPUT
+Q:char s[]="language"; printf("%c",s[4]);
+ANS:u
+---
+TYPE:OUTPUT
+Q:int a[]={1,2,3,4,5,6}; printf("%d",a[5]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int x=4; int *p=&x; printf("%d",(*p)*(*p));
+ANS:16
+---
+TYPE:OUTPUT
+Q:char s[20]="Hello"; strcat(s," C"); printf("%s",s);
+ANS:Hello C
+---
+TYPE:OUTPUT
+Q:int a[4]={10,20,30,40}; int *p=a; p=p+2; printf("%d",*p);
+ANS:30
+---
+TYPE:OUTPUT
+Q:char s[]="abcde"; printf("%c",s[strlen(s)-1]);
+ANS:e
+---
+TYPE:OUTPUT
+Q:int a[3]={3,2,1}; int *p=a+2; printf("%d",*p);
+ANS:1
+---
+TYPE:MCQ
+Q:The concept of allocating memory at runtime is called?
+A:Static allocation
+B:Dynamic allocation
+C:Stack allocation
+D:Compile-time allocation
+ANS:B
+---
+TYPE:MCQ
+Q:int a[10]; What is a[0] for a global array?
+A:Garbage
+B:0
+C:1
+D:-1
+ANS:B
+---
+TYPE:MCQ
+Q:For int *p=a, incrementing p by 3 means p now points to?
+A:a[0]
+B:a[2]
+C:a[3]
+D:a[4]
+ANS:C
+---
+TYPE:MCQ
+Q:What is the correct way to print all elements of array a[5] using pointer?
+A:for(p=a;p<a+5;p++) printf("%d ",*p);
+B:for(p=a;p>a+5;p--) printf("%d ",*p);
+C:for(p=&a[5];p>=a;p++) printf("%d ",*p);
+D:for(p=a;p==a+5;p++) printf("%d ",*p);
+ANS:A
+---
+TYPE:MCQ
+Q:A string stored in a character array can be modified?
+A:No
+B:Yes
+C:Only partially
+D:Only first character
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is NOT a memory segment in C?
+A:Stack
+B:Heap
+C:Queue
+D:Data segment
+ANS:C
+---
+TYPE:MCQ
+Q:What does int **p mean?
+A:Pointer to int
+B:Double int pointer
+C:Pointer to pointer to int
+D:Array of pointers
+ANS:C
+---
+TYPE:MCQ
+Q:Which function searches for a substring in a string?
+A:strfind
+B:strstr
+C:substr
+D:findstr
+ANS:B
+---
+TYPE:MCQ
+Q:Pointer difference p2 - p1 is valid only if?
+A:Both pointers point to the same array
+B:p2 > p1 always
+C:Both are NULL
+D:Both are void pointers
+ANS:A
+---
+TYPE:MCQ
+Q:Which of the following is a correct function declaration to accept 2D array?
+A:void f(int a[][])
+B:void f(int a[][3])
+C:void f(int a[3][])
+D:void f(int *a[])
+ANS:B
+---
+TYPE:MCQ
+Q:int a[5]; a[i]=a[i]*2 for all i doubles?
+A:Only a[0]
+B:All elements
+C:Array size
+D:Base address
+ANS:B
+---
+TYPE:MCQ
+Q:What does the name of a 2D array decay to in most expressions?
+A:int*
+B:int**
+C:Pointer to first row (int(*)[cols])
+D:void*
+ANS:C
+---
+TYPE:MCQ
+Q:Which of the following can cause buffer overflow?
+A:strcpy without length check
+B:strlen
+C:strcmp
+D:printf with %s
+ANS:A
+---
+TYPE:MCQ
+Q:What is the output of printf("%d", (int)sizeof(char))?
+A:2
+B:4
+C:1
+D:8
+ANS:C
+---
+TYPE:FILL
+Q:To get address of array element a[2], write ___
+ANS:&a[2]
+---
+TYPE:FILL
+Q:char s[]="Hi!"; s[3] is ___
+ANS:\0
+---
+TYPE:FILL
+Q:int a[5]; The last valid index is ___
+ANS:4
+---
+TYPE:FILL
+Q:int *p; p=(int*)malloc(5*sizeof(int)); Allocates space for ___ ints
+ANS:5
+---
+TYPE:FILL
+Q:Two pointers to the same array can be ___
+ANS:compared
+---
+TYPE:FILL
+Q:strlen("abcde\0fg") = ___
+ANS:5
+---
+TYPE:FILL
+Q:For pointer p, p[0] is same as ___
+ANS:*p
+---
+TYPE:FILL
+Q:int a[5]; Accessing a[-1] results in ___ behavior
+ANS:undefined
+---
+TYPE:FILL
+Q:Increment operator on pointer: p++ increases p by ___ of pointed type
+ANS:size
+---
+TYPE:FILL
+Q:The function used to search a character in string is ___
+ANS:strchr
+---
+TYPE:OUTPUT
+Q:int a[5]={1,1,1,1,1}; int *p=a; int s=0,i; for(i=0;i<5;i++) s+=*(p+i); printf("%d",s);
+ANS:5
+---
+TYPE:OUTPUT
+Q:int x=8; int *p=&x; printf("%d",*p>>1);
+ANS:4
+---
+TYPE:OUTPUT
+Q:char s[]="Hello World"; printf("%c",s[6]);
+ANS:W
+---
+TYPE:OUTPUT
+Q:int a[4]={1,2,3,4}; int *p=a+3; p--; printf("%d",*p);
+ANS:3
+---
+TYPE:OUTPUT
+Q:int a[2][2]={{3,3},{3,3}}; printf("%d",a[0][1]+a[1][0]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int x=5; int *p=&x; printf("%d",*p==5);
+ANS:1
+---
+TYPE:OUTPUT
+Q:char s1[]="abc"; char s2[]="abd"; printf("%d",strcmp(s1,s2)<0);
+ANS:1
+---
+TYPE:OUTPUT
+Q:int a[3]={4,4,4}; int *p=a; printf("%d",p[0]+p[1]+p[2]);
+ANS:12
+---
+TYPE:OUTPUT
+Q:int x=0; int *p=&x; while(*p<3) (*p)++; printf("%d",x);
+ANS:3
+---
+TYPE:OUTPUT
+Q:char s[]="cstring"; printf("%c",*(s+1));
+ANS:s
+---
+TYPE:MCQ
+Q:Which is the correct syntax for pointer to array of 5 ints?
+A:int *p[5];
+B:int (*p)[5];
+C:int *(p[5]);
+D:int p*[5];
+ANS:B
+---
+TYPE:MCQ
+Q:After int *p=a; p[i] and *(p+i) are?
+A:Different
+B:Equivalent
+C:Only equivalent for i=0
+D:Undefined
+ANS:B
+---
+TYPE:MCQ
+Q:Which segment of memory holds the code of a program?
+A:Heap
+B:Stack
+C:Text segment
+D:Data segment
+ANS:C
+---
+TYPE:MCQ
+Q:Which is NOT true about dynamic memory in C?
+A:Allocated at runtime
+B:On the heap
+C:Automatically freed when out of scope
+D:Must be freed manually
+ANS:C
+---
+TYPE:MCQ
+Q:int a[5]; What is the address stored in a?
+A:Value of a[0]
+B:Address of a[0]
+C:Size of array
+D:NULL
+ANS:B
+---
+TYPE:MCQ
+Q:char *p; p="hello"; Is this valid?
+A:No
+B:Yes
+C:Only in C++
+D:Depends on compiler
+ANS:B
+---
+TYPE:MCQ
+Q:What does strtok() do?
+A:Converts string to token length
+B:Splits string into tokens
+C:Finds string length
+D:Reverses a string
+ANS:B
+---
+TYPE:MCQ
+Q:Which of the following is a correct multi-level pointer?
+A:int ***p;
+B:int p***;
+C:int *p[3];
+D:int p[3]*;
+ANS:A
+---
+TYPE:MCQ
+Q:What happens to the original array when passed to a function?
+A:It is copied
+B:Only the address is passed; changes affect the original
+C:It becomes NULL
+D:It is protected from changes
+ANS:B
+---
+TYPE:MCQ
+Q:int a[3]={1,2,3}; printf("%d",2[a]); What does 2[a] mean?
+A:Syntax error
+B:a[2] which is 3
+C:2*a[0]
+D:Pointer to a
+ANS:B
+---
+TYPE:MCQ
+Q:What is the type returned by calloc?
+A:int*
+B:char*
+C:void*
+D:size_t
+ANS:C
+---
+TYPE:MCQ
+Q:Which is NOT a string function in <string.h>?
+A:strlen
+B:strcmp
+C:strcpy
+D:printf
+ANS:D
+---
+TYPE:MCQ
+Q:Which of the following correctly uses a pointer to modify a variable?
+A:int *p=&x; p=5;
+B:int *p=&x; *p=5;
+C:int *p=x; *p=5;
+D:int p=&x; p=5;
+ANS:B
+---
+TYPE:MCQ
+Q:For pointer p pointing to int, what does p+1 point to?
+A:Next byte
+B:Next integer (4 bytes ahead)
+C:Previous integer
+D:Same location
+ANS:B
+---
+TYPE:FILL
+Q:To print string s: printf("___",s);
+ANS:%s
+---
+TYPE:FILL
+Q:int a[3]={5,10,15}; a[1] = ___
+ANS:10
+---
+TYPE:FILL
+Q:A NULL pointer check: if(p != ___) before dereferencing
+ANS:NULL
+---
+TYPE:FILL
+Q:int a[5]; a is constant, you cannot do a = ___
+ANS:a+1
+---
+TYPE:FILL
+Q:The process of getting value from address a pointer holds is called ___
+ANS:dereferencing
+---
+TYPE:FILL
+Q:char s[10]; fgets(s,10,stdin) reads at most ___ characters
+ANS:9
+---
+TYPE:FILL
+Q:For dynamic memory: include header ___
+ANS:stdlib.h
+---
+TYPE:FILL
+Q:int a[5]; memory is allocated on the ___
+ANS:stack
+---
+TYPE:FILL
+Q:int *p=malloc(sizeof(int)*3); p[0]=1; p[1]=2; p[2]=3; This is a dynamic array of size ___
+ANS:3
+---
+TYPE:FILL
+Q:int a[5]={1,2,3,4,5}; a[0] is at lowest ___ compared to a[4]
+ANS:address
+---
+TYPE:OUTPUT
+Q:int a[]={2,4,6,8,10}; int *p=&a[2]; printf("%d",*p);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int x=15; int *p=&x; printf("%d",(*p)%4);
+ANS:3
+---
+TYPE:OUTPUT
+Q:char s[]="HELLO"; int i; for(i=0;i<5;i++) printf("%c",s[i]);
+ANS:HELLO
+---
+TYPE:OUTPUT
+Q:int a[3]={1,2,3}; printf("%d",a[0]+a[1]+a[2]);
+ANS:6
+---
+TYPE:OUTPUT
+Q:int a[4]={10,20,30,40}; int *p=a; printf("%d %d",*p,*(p+3));
+ANS:10 40
+---
+TYPE:OUTPUT
+Q:int x=6,y=4; int *p=&x,*q=&y; printf("%d",*p * *q);
+ANS:24
+---
+TYPE:OUTPUT
+Q:char s[]="abcde"; s[2]='X'; printf("%s",s);
+ANS:abXde
+---
+TYPE:OUTPUT
+Q:int a[5]={5,4,3,2,1}; int *p=a+2; printf("%d %d",*(p-1),*(p+1));
+ANS:4 2
+---
+TYPE:OUTPUT
+Q:int a[3]={100,200,300}; printf("%d",*a+*(a+1));
+ANS:300
+---
+TYPE:OUTPUT
+Q:char s[]="pointer"; printf("%c",s[strlen(s)-2]);
+ANS:e
+---
